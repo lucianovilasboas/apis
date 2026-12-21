@@ -1099,6 +1099,8 @@ def write_readme(con, rows, cats, n_dest, novas_hist):
     L.append('python3 scripts/apisearch.py buscar "gerar qr code" --sem-chave')
     L.append('python3 scripts/apisearch.py detalhe brasilapi.com.br')
     L.append('python3 scripts/apisearch.py stats')
+    L.append('python3 scripts/apisearch.py snippet brasilapi.com.br            # chamada pronta')
+    L.append('python3 scripts/apisearch.py snippet pncp.gov.br --bruno ~/bruno # coleção de teste')
     L.append('```')
     L.append('\nRegra: só entra como primeira recomendação o que está `VERIFICADA`/`NOVA`/`MUDOU`; '
              '`--verificar` testa as top-5 na hora.\n')

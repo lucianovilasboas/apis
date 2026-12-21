@@ -1,6 +1,6 @@
 # Transporte & Logística
 
-138 APIs · atualizado em 21/12/2026 10:11
+138 APIs · atualizado em 21/12/2026 10:20
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|

@@ -2,7 +2,7 @@
 
 Repositório privado com a coleta contínua de APIs públicas gratuitas, organizada por categoria, com telemetria de saúde e histórico de mudanças.
 
-**3164 APIs** catalogadas · **150** destaques curados · atualizado em 21/12/2026 10:11.
+**3164 APIs** catalogadas · **150** destaques curados · atualizado em 21/12/2026 10:20.
 
 
 ## Como está montado
@@ -121,6 +121,8 @@ python3 scripts/apisearch.py sugerir "painel de chuva com alerta no telegram" --
 python3 scripts/apisearch.py buscar "gerar qr code" --sem-chave
 python3 scripts/apisearch.py detalhe brasilapi.com.br
 python3 scripts/apisearch.py stats
+python3 scripts/apisearch.py snippet brasilapi.com.br            # chamada pronta
+python3 scripts/apisearch.py snippet pncp.gov.br --bruno ~/bruno # coleção de teste
 ```
 
 Regra: só entra como primeira recomendação o que está `VERIFICADA`/`NOVA`/`MUDOU`; `--verificar` testa as top-5 na hora.
@@ -130,10 +132,10 @@ Regra: só entra como primeira recomendação o que está `VERIFICADA`/`NOVA`/`M
 
 | Quando | Total na fonte | No banco | Novas | Alterações |
 |---|---|---|---|---|
+| 2026-12-21 10:20 | 3146 | 3164 | 40 | 0 |
 | 2026-12-21 10:11 | 3146 | 3164 | 40 | 0 |
 | 2026-12-21 09:50 | 3146 | 3164 | 40 | 0 |
 | 2026-12-21 09:49 | 3146 | 3164 | 40 | 3 |
-| 2026-12-21 09:39 | 3146 | 3163 | 40 | 0 |
 | 2026-12-21 09:39 | 3146 | 3163 | 40 | 0 |
 | 2026-12-21 09:39 | 3146 | 3163 | 40 | 0 |
 

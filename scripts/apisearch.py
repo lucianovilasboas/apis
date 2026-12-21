@@ -535,6 +535,143 @@ def estatisticas():
     }
 
 
+# ---------------------------------------------------------------- snippets
+# Chamadas reais, testadas, para as APIs mais recomendadas. Renderizadas em
+# Python (requests) e curl a partir da mesma definição — sem duplicar texto.
+SNIPPETS = {
+    'brasilapi.com.br': dict(
+        metodo='GET', url='https://brasilapi.com.br/api/cep/v2/01001000',
+        nota='CEP 01001000 (Praça da Sé/SP). Troque pelo CEP desejado; '
+             'cnpj: /api/cnpj/v1/19131243000197; feriados: /api/feriados/v1/2027.'),
+    'viacep.com.br': dict(
+        metodo='GET', url='https://viacep.com.br/ws/01001000/json/',
+        nota='Aceita /json/, /xml/ e /pint/; busca por logradouro: '
+             '/ws/MG/Ponte%20Nova/Rua%20Sao%20Jose/json/'),
+    'api.open-meteo.com': dict(
+        metodo='GET',
+        url='https://api.open-meteo.com/v1/forecast?latitude=-20.4164&longitude=-42.9086'
+            '&daily=precipitation_sum,temperature_2m_max,temperature_2m_min'
+            '&timezone=America%2FSao_Paulo&forecast_days=7',
+        nota='Ponte Nova/MG, 7 dias. hourly=precipitation para alerta de chuva por hora.'),
+    'docs.awesomeapi.com.br': dict(
+        metodo='GET', url='https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL,BTC-BRL',
+        nota='Câmbio BRL sem chave. /json/last/USD-BRL retorna bid/ask e timestamp.'),
+    'pncp.gov.br': dict(
+        metodo='GET',
+        url='https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao'
+            '?dataInicial=20261201&dataFinal=20261207&codigoModalidadeContratacao=6&pagina=1',
+        nota='Contratações publicadas na semana. codigoModalidadeContratacao: 6=pregão '
+             'eletrônico, 8=dispensa. Paginação por pagina=1,2,3...'),
+    'publica.cnpj.ws': dict(
+        metodo='GET', url='https://publica.cnpj.ws/cnpj/19131243000197',
+        nota='CNPJ da USP como exemplo. Retorna sócios, CNAE e situação cadastral.'),
+    'servicodados.ibge.gov.br': dict(
+        metodo='GET', url='https://servicodados.ibge.gov.br/api/v1/localidades/municipios/3152105',
+        nota='Município de Ponte Nova/MG (código IBGE 3152105). /estados, /mesorregioes e /municipios?orderBy=nome '
+             'também disponíveis; agregados ficam em /api/v3/agregados.'),
+    'api.qrserver.com': dict(
+        metodo='GET', modo='bytes',
+        url='https://api.qrserver.com/v1/create-qr-code/?data=IFMG-Ponte-Nova&size=300x300',
+        nota='Resposta é image/png — salve os bytes, não faça json().'),
+    'musicbrainz.org': dict(
+        metodo='GET', url='https://musicbrainz.org/ws/2/artist?query=nirvana&fmt=json&limit=3',
+        headers={'User-Agent': 'apis-catalog/1.0 (lucianovilasboas@gmail.com)'},
+        nota='Exige User-Agent identificando a aplicação e máx. 1 req/s. Pode responder 200 com '
+             '{"error": "The MusicBrainz web server is currently busy"} — valide o corpo.'),
+    'api.crossref.org': dict(
+        metodo='GET', url='https://api.crossref.org/works/10.1038/nature12373',
+        nota='Metadados por DOI. Para busca: /works?query.bibliographic=...&rows=5'),
+    'info.arxiv.org': dict(
+        metodo='GET', modo='text',
+        url='http://export.arxiv.org/api/query?search_query=all:transformer&max_results=3',
+        nota='Resposta em Atom/XML, não JSON.'),
+    'openlibrary.org': dict(
+        metodo='GET', url='https://openlibrary.org/isbn/9780140328721.json',
+        nota='Capa: https://covers.openlibrary.org/b/isbn/9780140328721-M.jpg'),
+    'frankfurter.dev': dict(
+        metodo='GET', url='https://api.frankfurter.app/latest?from=USD&to=BRL',
+        nota='Câmbio do BCE (referência diária), sem chave.'),
+    'ip-api.com': dict(
+        metodo='GET', url='http://ip-api.com/json/8.8.8.8?fields=status,country,city,isp,query',
+        nota='Plano livre é HTTP (não HTTPS) e 45 req/min.'),
+    'nominatim.openstreetmap.org': dict(
+        metodo='GET', url='https://nominatim.openstreetmap.org/search?q=Ponte+Nova,MG&format=json&limit=1',
+        headers={'User-Agent': 'apis-catalog/1.0 (lucianovilasboas@gmail.com)'},
+        nota='Exige User-Agent próprio e máx. 1 req/s.'),
+    'ntfy.sh': dict(
+        metodo='POST', url='https://ntfy.sh/hermes-alerta-teste',
+        corpo='Alerta de teste do catálogo',
+        headers={'Title': 'Teste do catálogo', 'Tags': 'white_check_mark'},
+        nota='POST no tópico; assine o mesmo tópico no app. Self-host troca o host.'),
+    'api.zerotier.com': dict(
+        metodo='GET', url='https://api.zerotier.com/api/v1/status',
+        headers={'Authorization': 'token SEU_TOKEN'},
+        nota='Crie o token no painel; use variável de ambiente.'),
+}
+
+
+def _snippet_def(slug, api=None):
+    """Definição da chamada: template curado ou esqueleto a partir da URL."""
+    d = SNIPPETS.get(slug)
+    if d:
+        return dict(d, tipo='testado')
+    url = (api or {}).get('url') or ''
+    auth = (api or {}).get('auth')
+    headers = {}
+    if auth in ('chave', 'oauth'):
+        headers = {'Authorization': 'Bearer SEU_TOKEN'}
+    return dict(metodo='GET', url=url or 'https://exemplo.com/api', headers=headers,
+                nota='Esqueleto genérico: ajuste endpoint e autenticação conforme a documentação.',
+                tipo='generico')
+
+
+def gerar_snippet(slug, linguagem='python', api=None):
+    """Devolve a chamada pronta (python|curl) para a API indicada."""
+    d = _snippet_def(slug, api)
+    metodo, url = d['metodo'], d['url']
+    headers, corpo = d.get('headers') or {}, d.get('corpo')
+
+    if linguagem == 'curl':
+        partes = ['curl -s', repr(url)]
+        for k, v in headers.items():
+            partes += ['-H', repr(f'{k}: {v}')]
+        if corpo:
+            partes += ['-d', repr(corpo)]
+        codigo = ' '.join(partes) + ' | head -c 600'
+    else:
+        h = 'headers=HEADERS, ' if headers else ''
+        pre = 'HEADERS = ' + repr(headers) + '\n\n' if headers else ''
+        if corpo:
+            chamada = f"requests.post(URL, data={corpo!r}, {h}timeout=15)"
+        else:
+            chamada = f"requests.{metodo.lower()}(URL, {h}timeout=15)"
+        modo = d.get('modo', 'json')
+        final = {'json': 'print(r.json())',
+                 'text': 'print(r.text[:500])',
+                 'bytes': "open('/tmp/resposta.bin','wb').write(r.content); "
+                          "print('bytes:', len(r.content), r.headers.get('content-type'))"}[modo]
+        codigo = (f"import requests\n\n"
+                  f"URL = {url!r}\n{pre}"
+                  f"r = {chamada}\n"
+                  f"r.raise_for_status()\n"
+                  f"{final}\n")
+
+    return {'slug': slug, 'linguagem': linguagem, 'tipo': d['tipo'],
+            'metodo': metodo, 'url': url, 'nota': d.get('nota', ''), 'codigo': codigo}
+
+
+def gerar_bruno(slug, api=None, nome=None):
+    """Coleção Bruno (.bru) com a requisição da API."""
+    d = _snippet_def(slug, api)
+    titulo = nome or slug
+    hdr = ''.join(f'  {k.lower()}: {v}\n' for k, v in (d.get('headers') or {}).items())
+    corpo = f"\nbody:text\n  {d['corpo']}\n" if d.get('corpo') else ''
+    return (f"meta {{\n  name: {titulo}\n  type: http\n  seq: 1\n}}\n\n"
+            f"{d['metodo'].lower()} {{\n  url: {d['url']}\n  body: {'text' if d.get('corpo') else 'none'}\n"
+            f"  auth: none\n}}\n" + (f"\nheaders {{\n{hdr}}}\n" if hdr else '') + corpo)
+
+
+
 # ---------------------------------------------------------------- CLI
 def _imprimir_busca(itens):
     if not itens:
@@ -594,6 +731,12 @@ def main():
     d.add_argument('slug')
     d.add_argument('--json', action='store_true')
 
+    sp = sub.add_parser('snippet', help='chamada pronta (python/curl) para uma API')
+    sp.add_argument('slug')
+    sp.add_argument('--linguagem', choices=['python', 'curl'], default='python')
+    sp.add_argument('--bruno', metavar='DIR', help='grava um arquivo .bru nesse diretório')
+    sp.add_argument('--json', action='store_true')
+
     st = sub.add_parser('stats')
     st.add_argument('--json', action='store_true')
 
@@ -614,6 +757,22 @@ def main():
         print(json.dumps(blocos, ensure_ascii=False, indent=1) if args.json else '', end='')
         if not args.json:
             _imprimir_sugestao(blocos)
+    elif args.cmd == 'snippet':
+        s = gerar_snippet(args.slug, args.linguagem, api=detalhe(args.slug))
+        if args.bruno:
+            os.makedirs(args.bruno, exist_ok=True)
+            nome = detalhe(args.slug).get('nome') or args.slug
+            arq = os.path.join(args.bruno, re.sub(r'[^a-z0-9]+', '-', args.slug.lower()) + '.bru')
+            open(arq, 'w', encoding='utf-8').write(gerar_bruno(args.slug, nome=nome))
+            s['bruno'] = arq
+        if args.json:
+            print(json.dumps(s, ensure_ascii=False, indent=1))
+        else:
+            print(s['codigo'])
+            if s['nota']:
+                print(f"\n# {s['nota']}")
+            if s.get('bruno'):
+                print(f"# arquivo Bruno: {s['bruno']}")
     elif args.cmd == 'detalhe':
         d_ = detalhe(args.slug)
         print(json.dumps(d_, ensure_ascii=False, indent=1) if args.json else _imprimir_ficha(d_))

@@ -38,6 +38,18 @@ O motor lê `db/apis.db` quando existe e cai para `data/apis.csv` (clone limpo f
 | conferir preço de contratação pública + fornecedor | PNCP (livre) + CNPJ.ws (livre), ambos 200 |
 | finanças com câmbio e cripto | ExchangeRate-API / Frankfurter (alternativa livre) |
 
+## Snippet e coleção de teste (concluído em 21/12, depois da 1ª versão)
+
+Depois que a API é escolhida, `snippet_api(slug, linguagem)` devolve a chamada pronta — não junto
+da recomendação, para não poluir a decisão.
+
+- `SNIPPETS` guarda a definição da chamada (método, URL, headers, corpo, modo json/text/bytes) e
+  renderiza Python (`requests`) e curl da mesma fonte.
+- 16 chamadas curadas, **executadas para validar**: 15 passaram. MusicBrainz falhou por sobrecarga
+  do servidor (responde 200 com `{"error": "busy"}`) — a nota do snippet avisa para validar o corpo.
+- APIs fora da lista recebem esqueleto genérico marcado como `tipo: generico`.
+- `--bruno <dir>` grava um `.bru` (coleção Bruno) por API.
+
 ## Uso no dia a dia
 
 No chat: "vou fazer um app de X" → a skill carrega e consulta.
