@@ -1,0 +1,110 @@
+# 🗂️ Catálogo de APIs — curadoria do Luciano
+
+Repositório privado com a coleta contínua de APIs públicas gratuitas, organizada por categoria, com telemetria de saúde e histórico de mudanças.
+
+**3163 APIs** catalogadas · **150** destaques curados · atualizado em 21/12/2026 09:31.
+
+
+## Como está montado
+
+```
+apis/
+├── README.md               este arquivo
+├── catalog/                curadoria legível (1 arquivo por categoria + destaques)
+├── data/apis.csv|jsonl     fonte canônica versionada (diffável)
+├── data/historico.jsonl    o que mudou em cada API, quando
+├── db/schema.sql           esquema SQLite
+└── scripts/sync_catalog.py coleta → SQLite → exports → catálogo → git
+```
+
+O banco `db/apis.db` é gerado localmente (fora do Git, para não engordar o histórico): `python3 scripts/build_db.py` reconstrói a partir de `data/apis.csv`.
+
+
+## Categorias
+
+| Categoria | APIs | Destaques |
+|---|---|---|
+| [Desenvolvimento & DevOps](catalog/01-desenvolvimento-devops.md) | 478 | 18 |
+| [Finanças & Cripto](catalog/02-financas-cripto.md) | 359 | 10 |
+| [Jogos & Cultura Pop](catalog/03-jogos-cultura-pop.md) | 209 | 18 |
+| [IA & LLM](catalog/04-ia-llm.md) | 201 | 12 |
+| [Governo & Dados Públicos](catalog/05-governo-dados-publicos.md) | 168 | 12 |
+| [Imagens, Vídeo & Design](catalog/06-imagens-video-design.md) | 149 | 7 |
+| [Mapas & Geolocalização](catalog/07-mapas-geolocalizacao.md) | 148 | 16 |
+| [Dados Abertos & Analytics](catalog/08-dados-abertos-analytics.md) | 143 | 5 |
+| [Transporte & Logística](catalog/09-transporte-logistica.md) | 138 | 1 |
+| [Documentos & Produtividade](catalog/10-documentos-produtividade.md) | 128 | 3 |
+| [Compras & Produtos](catalog/11-compras-produtos.md) | 124 | 7 |
+| [Ciência & Educação](catalog/12-ciencia-educacao.md) | 123 | 10 |
+| [Segurança & Rede](catalog/13-seguranca-rede.md) | 119 | 7 |
+| [Clima & Meio Ambiente](catalog/14-clima-meio-ambiente.md) | 101 | 6 |
+| [Esportes & Fitness](catalog/15-esportes-fitness.md) | 92 | 4 |
+| [Comunicação & Mensageria](catalog/16-comunicacao-mensageria.md) | 81 | 4 |
+| [Social & Comunidades](catalog/17-social-comunidades.md) | 66 | 0 |
+| [Negócios & Comércio](catalog/18-negocios-comercio.md) | 61 | 0 |
+| [Utilidades & Ferramentas](catalog/19-utilidades-ferramentas.md) | 61 | 1 |
+| [Saúde & Bem-estar](catalog/20-saude-bem-estar.md) | 60 | 2 |
+| [Música & Áudio](catalog/21-musica-audio.md) | 52 | 6 |
+| [Trabalho & Carreira](catalog/22-trabalho-carreira.md) | 44 | 1 |
+| [Notícias & Mídia](catalog/23-noticias-midia.md) | 35 | 0 |
+| [Outros](catalog/24-outros.md) | 23 | 0 |
+
+## Flags (estado de cada API)
+
+| Flag | Significado | APIs |
+|---|---|---|
+| `VERIFICADA` | respondeu 2xx/3xx no último health-check ao vivo | 705 |
+| `BLOQUEADA` | existe e responde, mas exige token ou bloqueia acesso automatizado (401/403) | 4 |
+| `LIMITADA` | respondeu 429 — limite de requisições atingido | 0 |
+| `URL_BASE` | a URL listada é a base/docs, não o endpoint de dados (404/405) | 1 |
+| `NOVA` | apareceu nas listas há menos de 14 dias | 80 |
+| `MUDOU` | descrição/URL/telemetria mudou nos últimos 14 dias (ver tabela historico) | 0 |
+| `INSTAVEL` | health entre 40 e 69 ou confiabilidade abaixo de 60 | 30 |
+| `MORTA` | health abaixo de 40, confiabilidade abaixo de 30 ou 5+ quedas registradas | 17 |
+| `SEM_CHECK` | sem health-check ao vivo e sem telemetria confiável | 2326 |
+| `SUMIDA` | desapareceu das listas de origem na última varredura | 0 |
+
+## Auth
+
+| Tipo | APIs |
+|---|---|
+| livre | 1281 |
+| chave | 1160 |
+| desconhecida | 576 |
+| oauth | 144 |
+| user-agent | 2 |
+
+## Como funciona a atualização semanal
+
+O cron **"Varredura APIs semanal"** (seg 07:15) roda `api_watch.py`, que baixa as listas (`public-apis`, `freepublicapis`), detecta APIs novas por domínio e grava o log de novidades. Em seguida `scripts/sync_catalog.py --push`:
+
+1. lê os CSVs e o log de novidades **sem re-buscar nada na web**;
+2. faz *upsert* no SQLite, comparando com a versão anterior e registrando cada mudança em `historico`;
+3. recalcula flags e destaques;
+4. regenera `data/*.csv|jsonl` e `catalog/*.md`;
+5. commita e dá push neste repositório.
+
+
+### Comandos
+
+```bash
+python3 scripts/sync_catalog.py            # atualiza tudo (sem commit)
+python3 scripts/sync_catalog.py --push     # atualiza + commit + push
+python3 scripts/build_db.py                # reconstrói db/apis.db a partir de data/
+sqlite3 db/apis.db "SELECT categoria, COUNT(*) FROM apis GROUP BY 1 ORDER BY 2 DESC;"
+```
+
+## Últimas varreduras
+
+| Quando | Total na fonte | No banco | Novas | Alterações |
+|---|---|---|---|---|
+| 2026-12-21 09:31 | 3146 | 3163 | 40 | 0 |
+
+## Fontes
+
+- [public-apis](https://github.com/public-apis/public-apis) — ~1.647 APIs com categoria e auth
+- [freepublicapis.com](https://freepublicapis.com) — 645 APIs com health/latência/confiabilidade
+- [apipheny.io](https://apipheny.io/free-api/) — lista curada "top 15 por categoria"
+
+Cada linha traz `origem` e `categoria_origem` para rastrear de onde veio.
+

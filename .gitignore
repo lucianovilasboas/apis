@@ -1,0 +1,9 @@
+# banco gerado localmente (reconstrua com scripts/build_db.py)
+db/apis.db
+db/apis.db-wal
+db/apis.db-shm
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

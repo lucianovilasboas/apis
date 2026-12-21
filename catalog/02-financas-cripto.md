@@ -1,0 +1,365 @@
+# Finanças & Cripto
+
+359 APIs · atualizado em 21/12/2026 09:31
+
+| ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
+|---|-----|-----------|------|-------|------|------|
+| ⭐ | **ExchangeRate-API** | Free currency conversion | chave | 100 | VERIFICADA | [abrir](https://www.exchangerate-api.com) |
+| ⭐ | **FIPE (parallelum)** | Tabela FIPE por marca/modelo/ano, com histórico de preços de veículos. | livre | http 200 | VERIFICADA | [abrir](https://fipe.parallelum.com.br/api/v2/cars/brands) |
+| ⭐ | **UniRate API** | API for currency conversion and exchange rates. It provides endpoints to convert currencies, list available currencies… | desconhecida | 95 | VERIFICADA | [abrir](https://unirateapi.com/apidocs/) |
+| ⭐ | **CoinGecko** | Cryptocurrency Price, Market, and Developer/Social Data | livre | 57 | INSTAVEL | [abrir](http://www.coingecko.com/api) |
+| ⭐ | **Exchange Rates API** | The Exchange Rates API is a developer-friendly data service providing official Reserve Bank of Australia (RBA) exchange… | desconhecida | 95 | VERIFICADA | [abrir](https://docs.exchangeratesapi.com.au/) |
+| ⭐ | **Forex Trading API** | The Forex Trading API allows users to access the foreign exchange market for trading currencies and precious metals. It… | desconhecida | 95 | VERIFICADA | [abrir](https://www.swissquote.com/en-ch/private/trade/products/forex) |
+| ⭐ | **Banco Central — Olinda/PTAX** | Séries do BC em OData: câmbio PTAX, Selic, IPCA, expectativas Focus, inadimplência. | livre | http 200 | VERIFICADA | [abrir](https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata) |
+| ⭐ | **Coinpaprika** | Cryptocurrencies prices, volume and more | livre | 94 | VERIFICADA | [abrir](https://api.coinpaprika.com) |
+| ⭐ | **VATComply.com** | Exchange rates, geolocation and VAT number validation | livre | 94 | VERIFICADA | [abrir](https://www.vatcomply.com/documentation) |
+| ⭐ | **AwesomeAPI — câmbio** | Portuguese free currency prices and conversion with no rate limits | livre | http 200 | VERIFICADA | [abrir](https://docs.awesomeapi.com.br/api-de-moedas) |
+|  | **PNL Trading Data API** | PNL provides social and on-chain crypto trading data, including trader profiles, positions, performance, token activity… | desconhecida | 95 | VERIFICADA | [abrir](https://pnl.social/docs) |
+|  | **Agent Gateway API** | Agent Gateway API provides a unified interface to over 39 production-ready services designed for AI agents. These servic… | desconhecida | 65 | INSTAVEL | [abrir](https://agent-gateway-kappa.vercel.app) |
+|  | **Lone Trail Gear API** | Read-only API for Lone Trail hunting gear that returns product facts, fit checks for binoculars and rangefinders, access… | desconhecida | 95 | VERIFICADA | [abrir](https://lonetrail.co/pages/gear-api) |
+|  | **Taxley Corporation Tax API** | Provides open JSON endpoints, an MCP server and embeddable calculators for UK corporation tax and related company-tax to… | desconhecida | 95 | VERIFICADA | [abrir](https://taxley.co.uk/developers) |
+|  | **Free Tax Data API** | A free JSON API and MCP server that returns state-level tax figures (phone bills, essentials sales tax, alcohol taxes) a… | desconhecida | 95 | VERIFICADA | [abrir](https://www.receiptmakercompany.com/developers) |
+|  | **Copy.top API** | Read-only REST API that returns crypto copy-trading data (leaderboards, trader profiles, trades, and coin flows) from fo… | desconhecida | 86 | VERIFICADA | [abrir](https://copy.top/developers) |
+|  | **FCA Authorisation Fees** | Public dataset of FCA authorisation and registration fee figures for crypto businesses, compiled by FSMACrypto. Data is… | desconhecida | 95 | VERIFICADA | [abrir](https://fsmacrypto.co.uk/datasets/fca-authorisation-fees/) |
+|  | **Licence Fee Table** | A machine-readable dataset of published crypto licence and application fees compiled from regulator pages. Provides down… | desconhecida | 95 | VERIFICADA | [abrir](https://cryptolicencecosts.com/datasets/licence-fee-table/) |
+|  | **Plaxswap Swap API** | Quote and create on-chain crypto swaps from your app or site, with payouts sent directly to users' wallets. The docs cov… | desconhecida | 94 | VERIFICADA | [abrir](https://plaxswap.com/developers) |
+|  | **Sharpe API** | Sharpe provides real-time crypto derivatives and market data through a REST API, MCP server, and CLI. It publishes fundi… | desconhecida | 25 | SEM_CHECK | [abrir](https://www.sharpe.ai/docs) |
+|  | **CoinXview** | Real-time crypto prices aggregated from 22 exchanges, OHLC, market stats, Fear & Greed | livre | 95 | VERIFICADA | [abrir](https://coinxview.com/en/api-mien-phi) |
+|  | **AutoPay24hr API** | A public, keyless REST API for live crypto swaps: list supported coins, get quotes, create swap orders and check order s… | desconhecida | 90 | VERIFICADA | [abrir](https://autopay24hr.com/api-docs) |
+|  | **Degenscan Intel Macro** | U.S. Treasury auctions, stablecoin supply, Brazil crypto-dollar premium vs BCB PTAX; free trial key | chave | – | SEM_CHECK | [abrir](https://intel.degenscan.io/docs) |
+|  | **SLDX** | Brazilian B3 stock quotes, dividends, fundamentals, FIIs, investment funds and exchange rates | chave | – | SEM_CHECK | [abrir](https://api.sldx.com.br/docs/) |
+|  | **XOOMAR** | US market data from SEC, FINRA, CFTC and the Fed: filings, insiders, earnings dates, short interest | livre | 90 | VERIFICADA | [abrir](https://xoomar.com/markets/api) |
+|  | **CryptoKeyhole** | On-chain and market metrics for Bitcoin, Ethereum and more, computed from self-hosted nodes | livre | 90 | VERIFICADA | [abrir](https://cryptokeyhole.com/data-access/) |
+|  | **CurrencyFreaks** | Provides current and historical currency exchange rates with free plan 1K requests/month | chave | 95 | VERIFICADA | [abrir](https://currencyfreaks.com/) |
+|  | **x402 List API** | This API provides programmatic access to the x402 List directory, which includes services, uptime data, and network stat… | desconhecida | 95 | VERIFICADA | [abrir](https://x402-list.com/api) |
+|  | **Mercado Bitcoin API** | The Mercado Bitcoin API provides a comprehensive interface for accessing cryptocurrency market data, managing user accou… | desconhecida | 80 | VERIFICADA | [abrir](https://api.mercadobitcoin.net/api/v4/docs) |
+|  | **CryptoLabel API** | The CryptoLabel API allows users to resolve blockchain addresses, identify their types, and retrieve associated labels a… | desconhecida | 95 | VERIFICADA | [abrir](https://cryptolabel.io/docs) |
+|  | **Crypto Vision** | Free crypto news aggregator with market context, JSON REST and RSS | livre | – | SEM_CHECK | [abrir](https://cryptocurrency.cv/developers) |
+|  | **Alpha (Mossland)** | Korean crypto channel stance + RAG Q&A + canonical entity/topic/event store | livre | – | SEM_CHECK | [abrir](https://alpha.moss.land/developers) |
+|  | **MintMe** | Crypto exchange and token creator: open market summary, ticker, order book and trades | livre | 85 | NOVA | [abrir](https://www.mintme.com/dev/documentation/v2) |
+|  | **SecretPass MCP** | SecretPass MCP exposes a read-only API that lets AI assistants and apps search public shopping offers and voucher listin… | desconhecida | 90 | VERIFICADA | [abrir](https://secretpass.com/mcp-api-docs) |
+|  | **Sugra** | One API for market data, economics, commodities, climate, and global news. LLM-ready JSON | chave | – | SEM_CHECK | [abrir](https://sugra.ai) |
+|  | **Boleto.Cloud** | A api to generate boletos in Brazil | chave | – | SEM_CHECK | [abrir](https://boleto.cloud/) |
+|  | **Gasrent** | TRON energy and bandwidth rental aggregator with public price and health endpoints | chave | – | SEM_CHECK | [abrir](https://gasrent.click/api.html) |
+|  | **Factoring Price Index** | Provides the Factoring Price Index for UK invoice finance, with median rates, source rows and breakdowns. Data is availa… | desconhecida | 95 | VERIFICADA | [abrir](https://invoicefactoringcost.co.uk/datasets/factoring-price-index/) |
+|  | **FinEdge API** | FinEdge provides Indian-market financial data — company financial statements, ratios, real-time and historical stock pri… | desconhecida | 95 | VERIFICADA | [abrir](https://www.finedgeapi.com/) |
+|  | **Bitcoin Barometer** | Provides Nakamoto Notes' Bitcoin Barometer — a composite heat score (0–100) and zone that describes Bitcoin's market-cyc… | desconhecida | 95 | VERIFICADA | [abrir](https://nakamotonotes.com/open) |
+|  | **Ticker Logos** | Ticker Logos is a free CDN that serves high-quality company logos by website domain or stock ticker. You get a direct im… | desconhecida | 95 | VERIFICADA | [abrir](https://www.allinvestview.com/tools/ticker-logos/) |
+|  | **Zornado Crypto Swap** | Zornado provides keyless HTTP cross-chain cryptocurrency swaps and live rate feeds across many assets (Monero, Zcash, BT… | desconhecida | 95 | VERIFICADA | [abrir](https://zornado.cash/openapi.json) |
+|  | **SentimentFeed** | Hourly machine-readable stock-market sentiment feed that scores news coverage for tickers, sectors and themes and publis… | desconhecida | 95 | VERIFICADA | [abrir](https://sentimentfeed.com/feed.json) |
+|  | **Godric Bitcoin Data** | Programmatic JSON and CSV endpoints for Bitcoin market indicators, price history, network activity and derivatives. Fixe… | desconhecida | 95 | VERIFICADA | [abrir](https://godric.io/data.json) |
+|  | **FXpeek** | Source-linked historical reference exchange rates with CSV, JSON and an MCP server | livre | – | SEM_CHECK | [abrir](https://fxpeek.com/en/api) |
+|  | **IP Geo Currency API** | This API provides geolocation information and currency data based on a user's IP address. It allows developers to retrie… | desconhecida | 25 | SEM_CHECK | [abrir](https://apip.cc/docs.html) |
+|  | **ScriptMasterLabs MCP** | Model Context Protocol server with web search, social search & LLM chat paid via x402 | chave | – | SEM_CHECK | [abrir](https://mcp-x402.onrender.com) |
+|  | **GCC Corporate Tax** | Machine-readable dataset publishing corporate tax rates across GCC countries. Provides JSON and CSV downloads with each… | desconhecida | 95 | VERIFICADA | [abrir](https://uaecorporatetaxcalculator.com/datasets/gcc-corporate-tax-comparison/) |
+|  | **School Choice Compass** | Read-only JSON files of U.S. private school choice programs, participating schools, published tuition figures, and the f… | desconhecida | 95 | VERIFICADA | [abrir](https://schoolchoicecompass.com/open-data/) |
+|  | **UK CGT Rates** | Public, machine-readable dataset of UK Capital Gains Tax rates, annual exempt amounts and related allowances by tax year… | desconhecida | 95 | VERIFICADA | [abrir](https://exitvaluecalculator.com/datasets/uk-cgt-rates-allowances/) |
+|  | **SettleDate** | SettleDate returns trading-day calendars, session hours and settlement dates for exchanges, countries and payment rails… | desconhecida | 95 | VERIFICADA | [abrir](https://settledate.dev/docs) |
+|  | **UK Tax Rates API** | Free static JSON and CSV endpoints with UK tax figures (income tax, National Insurance, student loans, dividends, VAT, m… | desconhecida | 95 | VERIFICADA | [abrir](https://straightsums.co.uk/uk-tax-rates-api) |
+|  | **Bitpont Market Data** | Public DeFi market data API from Bitpont that exposes market catalogs, order books, charts and other read-only resources… | desconhecida | 84 | VERIFICADA | [abrir](https://www.bitpont.com/developers/free-access/) |
+|  | **ReceiptEdit Sales Tax** | Free public JSON API and embeddable calculator that returns U.S. state sales tax rates and guidance. Covers all 50 state… | desconhecida | 91 | VERIFICADA | [abrir](https://receiptedit.com/developers) |
+|  | **SurgeFlow Member API** | Read-only stock research API that serves market snapshots, hotlists, factor and macro indicators across four equity mark… | desconhecida | 81 | VERIFICADA | [abrir](https://surgeflows.capital/membership/api) |
+|  | **Numbers, Singapore** | Singapore SORA, T-bills, COE, CPF, tax and SGD exchange rates, each with its source and date | livre | – | SEM_CHECK | [abrir](https://numbers.sg/developers/) |
+|  | **KmalServico Gold Price Dataset** | Current gold price per gram at 6 purities for 188 countries, JSON, no auth | livre | – | SEM_CHECK | [abrir](https://www.kmalservico.com/data) |
+|  | **SoloLuck** | Bitcoin solo mining pool stats, per-address miner stats and an open dataset of solo-mined blocks | livre | – | SEM_CHECK | [abrir](https://sololuck.io/api) |
+|  | **US Freelancer Tax** | 2026 US self-employment tax, quarterly estimates, QBI, mileage and home office deductions | livre | 95 | VERIFICADA | [abrir](https://narwhalthepong.github.io/gumroad-license-check/free-tax-finance-api) |
+|  | **Exchangerate.dev** | Live & historical FX, 168 pairs back to 1999, Frankfurter-compatible, free 10k/mo | livre | 95 | VERIFICADA | [abrir](https://exchangerate.dev/docs) |
+|  | **Quotelinks SEC Fundamentals** | Standardized financial statements, profiles and filings for 21,000+ companies from SEC EDGAR | livre | 94 | VERIFICADA | [abrir](https://www.quotelinks.com/api/sec-fundamentals/) |
+|  | **Yahoo Finance** | Real time low latency Yahoo Finance API for stock market, crypto currencies, and currency exchange | chave | – | SEM_CHECK | [abrir](https://www.yahoofinanceapi.com/) |
+|  | **IEX Cloud** | Realtime & Historical Stock and Market Data | chave | – | SEM_CHECK | [abrir](https://iexcloud.io/docs/api/) |
+|  | **Banco do Brasil** | All Banco do Brasil financial transaction APIs | oauth | – | SEM_CHECK | [abrir](https://developers.bb.com.br/home) |
+|  | **Valinvo API** | Turns a single JSON invoice into validated EU e-invoice files and validates existing invoice XML or PDF files against of… | desconhecida | 95 | VERIFICADA | [abrir](https://valinvo.bmk-hub.com/openapi.json) |
+|  | **Euro Rates API** | This API provides free access to real-time exchange rates for EUR from the European Central Bank. It allows developers t… | desconhecida | 25 | SEM_CHECK | [abrir](https://euroratesapi.dev/documentation) |
+|  | **Financial Evidence API** | Open, read-only financial research API that returns bank funding, capital markets, liquidity and related dataset views… | desconhecida | 80 | VERIFICADA | [abrir](https://beepboop2025.github.io/financial-evidence-skills/api/) |
+|  | **Frankfurter** | Exchange rates, currency conversion and time series | livre | – | SEM_CHECK | [abrir](https://frankfurter.dev) |
+|  | **Central Bank of Uzbekistan** | Official exchange rates and currency conversion | livre | – | SEM_CHECK | [abrir](https://cbu.uz/uz/arkhiv-kursov-valyut/) |
+|  | **Bank of Russia** | Exchange rates and currency conversion | livre | – | SEM_CHECK | [abrir](https://www.cbr.ru/development/SXML/) |
+|  | **TronEnergyFrog** | TRON Energy rental prices with 7-day history and the TRX burn they replace | livre | – | NOVA | [abrir](https://api.tronenergyfrog.com/v1/docs) |
+|  | **TWZRD Agent Intel** | Solana on-chain agent trust scoring via MCP; 4 free tools to score, resolve and verify AI agent wallets | livre | – | SEM_CHECK | [abrir](https://intel.twzrd.xyz) |
+|  | **Financial Data API** | This API provides access to a wide range of financial data including market data, company fundamentals, and alternative… | desconhecida | 25 | SEM_CHECK | [abrir](https://financialdata.net/documentation) |
+|  | **Currency Exchange API** | Provides daily currency exchange rates and performs conversions between a wide range of global currencies and cryptos. T… | desconhecida | 25 | SEM_CHECK | [abrir](https://www.juheapi.com/api-catalog/exchange-rate) |
+|  | **Kekkai Currency API** | Kekkai is an open-source API that allows you to collect and save historical currency data from various sources. It suppo… | desconhecida | 25 | SEM_CHECK | [abrir](https://kekkai.redume.su/docs) |
+|  | **EstimateTax** | US federal, state and local income tax calculation for 2026, with the source of every figure | livre | 85 | VERIFICADA | [abrir](https://estimatetax.net/api/) |
+|  | **AllRatesToday** | Official exchange rates published by 121 central banks and tax authorities, keyless latest table | livre | 78 | VERIFICADA | [abrir](https://allratestoday.com/central-bank-rates-api/) |
+|  | **Pink Agentic AI Payments** | Approval layer for AI agent payments: per-agent budgets, rules, single-use credentials, sandbox | chave | – | SEM_CHECK | [abrir](https://pinkwallet.com/agentic/developers/) |
+|  | **NORTH7 Agent** | Trading signals, market analysis and geopolitical intelligence | chave | – | SEM_CHECK | [abrir](https://north7.ai/v1/docs) |
+|  | **Narwhal** | Sourced figures across economics, markets, companies and calendars, over REST and MCP | chave | – | SEM_CHECK | [abrir](https://narwhalapi.com/docs) |
+|  | **FarmDash** | DeFi intelligence, protocol risk, yield simulation plus 84 MCP agent tools, free Scout tier | chave | – | SEM_CHECK | [abrir](https://www.farmdash.one/agents) |
+|  | **EconPulse** | Live economic data — CPI, PPI, energy, treasury rates, BTC premium | chave | – | SEM_CHECK | [abrir](https://econpulse.io) |
+|  | **Fixer** | Exchange rates and currency conversion | chave | – | SEM_CHECK | [abrir](https://fixer.io?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers) |
+|  | **Exchangeratesapi.io** | Exchange rates with currency conversion | chave | – | SEM_CHECK | [abrir](https://exchangeratesapi.io?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers) |
+|  | **Currencylayer** | Exchange rates and currency conversion | chave | – | SEM_CHECK | [abrir](https://currencylayer.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers) |
+|  | **2026 Tax Figures API** | This API provides access to the 2026 US retirement and tax figures, including contribution limits for various retirement… | desconhecida | 95 | VERIFICADA | [abrir](https://planomy.net/data/) |
+|  | **US Freelancer Tax API** | Calculates US self-employment and quarterly estimated taxes for freelancers and contractors. Also provides mileage, home… | desconhecida | 95 | VERIFICADA | [abrir](https://us-freelancer-tax-api.narwhalapis.workers.dev) |
+|  | **Invoice Payment Validator** | Validates IBANs and returns parsed IBAN parts plus a boolean validity check. The endpoint is a keyless demo with daily l… | desconhecida | 95 | VERIFICADA | [abrir](https://invoice-validator.mohamed-bahaa53000.workers.dev/demo/v1/iban?value=DE89370400440532013000) |
+|  | **Merchant Cleanup API** | Cleans raw payment descriptors into standardized merchant names and assigns a spending category with a confidence score… | desconhecida | 95 | VERIFICADA | [abrir](https://merchantcleanup.pages.dev/docs) |
+|  | **RestroCart Catalogue API** | Read-only catalogue data from RestroCart (New Delhi) about their restaurant uniforms, menus, coasters, merchandise and p… | desconhecida | 95 | VERIFICADA | [abrir](https://restrocart.com/openapi.json) |
+|  | **Municipal Finance API** | This API provides access to current and historical financial data from South African municipalities, enabling users to g… | desconhecida | 82 | VERIFICADA | [abrir](https://municipaldata.treasury.gov.za/docs#general) |
+|  | **Zahab Today** | Live gold price per gram (24k, 22k, 21k, 18k) in the six Gulf states, Egypt and Jordan | livre | – | SEM_CHECK | [abrir](https://www.zahabtoday.com/api-docs) |
+|  | **WallstreetBets** | WallstreetBets Stock Comments Sentiment Analysis | livre | – | SEM_CHECK | [abrir](https://dashboard.nbshare.io/apps/reddit/api/) |
+|  | **Top 5 Stocks** | Daily AI-ranked stock and crypto watchlists | livre | – | SEM_CHECK | [abrir](https://top5stocks.netlify.app/developers) |
+|  | **TickerInside** | Holdings of every US ETF, which ETFs hold a stock, and overlap between funds, each dated | livre | – | SEM_CHECK | [abrir](https://tickerinside.com/api/) |
+|  | **PipAtlas** | Forex economic calendar JSON from the ForexFactory feed: time, currency, impact, forecast, previous | livre | – | SEM_CHECK | [abrir](https://pipatlas.com/api-docs) |
+|  | **Helium** | News with media bias scoring, balanced news synthesis, live market data, AI options pricing | livre | – | SEM_CHECK | [abrir](https://heliumtrades.com/mcp-page/) |
+|  | **FairBill** | Split bills equally, by shares or by item, with tax, tip and currency-aware rounding | livre | – | NOVA | [abrir](https://fairbill.nuttakul-sv.workers.dev/) |
+|  | **paralelo.bo** | Bolivia parallel-market USD/BOB exchange rate, aggregated from P2P sources every 60s | livre | – | SEM_CHECK | [abrir](https://paralelo.bo/api) |
+|  | **National Bank of Poland** | A collection of currency exchange rates (data in XML and JSON) | livre | – | SEM_CHECK | [abrir](http://api.nbp.pl/en.html) |
+|  | **FreeForexAPI** | Real-time foreign exchange rates for major currency pairs | livre | – | SEM_CHECK | [abrir](https://freeforexapi.com/Home/Api) |
+|  | **DolarKaç** | Turkish lira exchange rates, gold and crypto prices from the Istanbul free market | livre | – | SEM_CHECK | [abrir](https://dolarkac.com/gelistirici-api) |
+|  | **CROZAX** | Pakistan gold, silver, USD/PKR, open-market currency and petrol rates in PKR | livre | – | SEM_CHECK | [abrir](https://crozax.com/press#api) |
+|  | **api-mint** | Free utility APIs: timezone, forex rates, crypto prices, page metadata | livre | – | SEM_CHECK | [abrir](https://api-mint.hoiwan.workers.dev) |
+|  | **The River** | Tokenized US stock prices across issuers on Base and Robinhood Chain, plus unsigned trade builds | livre | – | SEM_CHECK | [abrir](https://app.theriver.markets/docs?s=public-apis) |
+|  | **SoChain** | Bitcoin, Litecoin, Dogecoin and Zcash addresses, transactions, blocks and fees | livre | – | SEM_CHECK | [abrir](https://sochain.com/docs) |
+|  | **PerpGuard** | Hyperliquid open interest near its liquidation price, by asset, with sample coverage | livre | – | SEM_CHECK | [abrir](https://perpguard.com/partners#free-feed) |
+|  | **Messari** | Provides API endpoints for thousands of crypto assets | livre | – | SEM_CHECK | [abrir](https://messari.io/api) |
+|  | **Mempool** | Bitcoin API Service focusing on the transaction fee | livre | – | SEM_CHECK | [abrir](https://mempool.space/api) |
+|  | **MarginPad** | Crypto futures prices, candles, funding, open interest, long/short and liquidations, 9 exchanges | livre | – | SEM_CHECK | [abrir](https://marginpad.io/free-crypto-api/) |
+|  | **Lucyd** | Bitcoin Up/Down prediction markets on testnet: markets, trades, positions, order books | livre | – | SEM_CHECK | [abrir](https://lucyd.trade/api-docs) |
+|  | **IsMarketUp Climate** | Daily crypto market index from -4 to +4, with full history in JSON and CSV | livre | – | SEM_CHECK | [abrir](https://ismarketup.com/climate) |
+|  | **FraudCoins** | On-chain top-10 holder concentration and contract permissions for crypto tokens | livre | – | SEM_CHECK | [abrir](https://fraudcoins.com/data/) |
+|  | **Dudelytics** | Productive crypto indices, daily benchmarks, sector indices and market-stress data | livre | – | SEM_CHECK | [abrir](https://dudelytics.com/en/dpmi/data/) |
+|  | **Crypto Cycle Index** | Daily Bitcoin market-cycle index (0–100) with phase history and Hash Ribbons series, CSV/JSON | livre | – | NOVA | [abrir](https://cryptocycleindex.com/data/) |
+|  | **CorpStacking** | Corporate, government and ETF Bitcoin, Ethereum and Solana treasury disclosures | livre | – | SEM_CHECK | [abrir](https://www.corpstacking.com/feed.json) |
+|  | **btcnode.uk** | Bitcoin blockchain data, fees, mempool, SEC insider trades, Reddit sentiment. x402 micropayments for paid endpoints. | livre | – | SEM_CHECK | [abrir](https://btcnode.uk) |
+|  | **BTCGlobe** | Bitcoin height, fees, mempool and peer data served live from two self-hosted nodes | livre | – | SEM_CHECK | [abrir](https://btcglobe.live/join#makers) |
+|  | **Bitcoin Halving** | Halving era, block reward, and schedule arithmetic for any Bitcoin block height | livre | – | SEM_CHECK | [abrir](https://why21million.com/halving-api/) |
+|  | **BitcoinCharts** | Financial and Technical Data related to the Bitcoin Network | livre | – | SEM_CHECK | [abrir](https://bitcoincharts.com/about/exchanges/) |
+|  | **AlphaGrowth** | Crypto project metrics, community growth, funding rounds, investors, chains, fees and DAO treasuries | livre | – | SEM_CHECK | [abrir](https://alphagrowth.io/openapi.json) |
+|  | **FreeRPC** | Free keyless RPC endpoints for Ethereum, Bitcoin, Solana and many other blockchains | livre | – | SEM_CHECK | [abrir](https://freerpc.com) |
+|  | **Chainpoint** | Chainpoint is a global network for anchoring data to the Bitcoin blockchain | livre | – | SEM_CHECK | [abrir](https://tierion.com/chainpoint/) |
+|  | **Open Banking API** | The Open Banking API enables users to connect their bank accounts securely and access transaction data without needing p… | desconhecida | 90 | VERIFICADA | [abrir](https://open-banking.io/en/developers) |
+|  | **SR&ED Tax Credit API** | Free JSON API that estimates Canadian SR&ED (research & development) tax credits from salaries, owner share, contractors… | desconhecida | 90 | VERIFICADA | [abrir](https://calculator.sredready.ca/developers) |
+|  | **Crypto Data API** | Provides prices, volumes and market caps for 12 major cryptocurrencies plus global market stats, a fear & greed index an… | desconhecida | 24 | MORTA | [abrir](https://satgas.ai.id/crypto/api/) |
+|  | **Wealthnow** | Real-time and historical stock and crypto prices, fundamentals, SEC filings, insider and 13F data | chave | – | SEM_CHECK | [abrir](https://app.wealthnow.io/docs/introduction) |
+|  | **Twelve Data** | Stock market data (real-time & historical) | chave | – | SEM_CHECK | [abrir](https://twelvedata.com/) |
+|  | **TILLA** | Crypto, US stocks, FX, macro and spot ETF flows on one UTC clock, with 280,675 derived indicators | chave | – | SEM_CHECK | [abrir](https://tillacrypto.com/docs) |
+|  | **TickerLayer** | Real-time and historical market data for stocks, forex, crypto and more | chave | – | SEM_CHECK | [abrir](https://tickerlayer.com) |
+|  | **Styvio** | Realtime and historical stock data and current stock sentiment | chave | – | SEM_CHECK | [abrir](https://www.Styvio.com) |
+|  | **StockData** | Real-Time, Intraday & Historical Market Data, News and Sentiment API | chave | – | SEM_CHECK | [abrir](https://www.StockData.org) |
+|  | **Polygon** | Historical stock market data | chave | – | SEM_CHECK | [abrir](https://polygon.io/) |
+|  | **IG** | Spreadbetting and CFD Market Data | chave | – | SEM_CHECK | [abrir](https://labs.ig.com/gettingstarted) |
+|  | **Hotstoks** | Stock market data powered by SQL | chave | – | SEM_CHECK | [abrir](https://hotstoks.com?utm_source=public-apis) |
+|  | **Halal Terminal** | Shariah-compliant stock and ETF screening across 5 methodologies, zakat and purification | chave | – | SEM_CHECK | [abrir](https://api.halalterminal.com/docs) |
+|  | **Finnhub** | Real-Time RESTful APIs and Websocket for Stocks, Currencies, and Crypto | chave | – | SEM_CHECK | [abrir](https://finnhub.io/docs/api) |
+|  | **Financial Modeling Prep** | Realtime and historical stock data | chave | – | SEM_CHECK | [abrir](https://site.financialmodelingprep.com/developer/docs) |
+|  | **Finage** | Finage is a stock, currency, cryptocurrency, indices, and ETFs real-time & historical data provider | chave | – | SEM_CHECK | [abrir](https://finage.co.uk) |
+|  | **EOD Historical Data** | Real-time and historical stock market data with 150+ exchanges | chave | – | SEM_CHECK | [abrir](https://eodhd.com/) |
+|  | **Dino.markets** | Matched Kalshi and Polymarket prediction-market data, cross-venue spreads | chave | – | SEM_CHECK | [abrir](https://dino.markets/docs) |
+|  | **CongressInvests** | Real-time U.S. congressional stock trade disclosures from Senate EFD and House Clerk | chave | – | SEM_CHECK | [abrir](https://congressinvests.com) |
+|  | **Clear Street** | Trade US stocks and options, with market data, fundamentals and account data | chave | – | SEM_CHECK | [abrir](https://docs.clearstreet.com/?utm_source=github&utm_medium=developer&utm_campaign=api_listings&utm_content=public_apis) |
+|  | **AuraStream** | Crypto, FX, macro, COT, SEC filings and alt data from 47 sources through one endpoint and one schema | chave | – | SEM_CHECK | [abrir](https://aurastream.unbiased-alpha.com/docs/) |
+|  | **Alpha Vantage** | Realtime and historical stock data | chave | – | SEM_CHECK | [abrir](https://www.alphavantage.co/) |
+|  | **Alpaca** | Realtime and historical market data on all US equities and ETFs | chave | – | SEM_CHECK | [abrir](https://docs.alpaca.markets/us/docs/about-market-data-api) |
+|  | **AIR Stock Discovery** | AI-scored SEC filing events for small and mid-cap US companies | chave | – | SEM_CHECK | [abrir](https://www.aistockradars.com/developers) |
+|  | **Marketstack** | Real-Time, Intraday & Historical Market Data API | chave | – | SEM_CHECK | [abrir](https://marketstack.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers) |
+|  | **CurrencyScoop** | Real-time and historical currency rates JSON API | chave | – | SEM_CHECK | [abrir](https://currencyscoop.com/api-documentation) |
+|  | **CurrencyBeacon** | Real-time and historical currency exchange rates with free tier | chave | – | SEM_CHECK | [abrir](https://currencybeacon.com/) |
+|  | **Amdoren** | Free currency API with over 150 currencies | chave | – | SEM_CHECK | [abrir](https://www.amdoren.com/currency-api/) |
+|  | **1Forge** | Forex currency market data | chave | – | SEM_CHECK | [abrir](https://1forge.com/forex-data-api/api-documentation) |
+|  | **Exchangerate.host** | Foreign exchange & crypto rates API (keyless access ended 2023) | chave | – | SEM_CHECK | [abrir](https://exchangerate.host?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers) |
+|  | **SODAX** | Cross-network swap quotes and intents across 20+ networks, plus token, price and intent data | chave | – | SEM_CHECK | [abrir](https://docs.sodax.com/developers/http-api) |
+|  | **Shumi** | Crypto market data: prices, trends, funding rates, sentiment, narratives and market regime | chave | – | SEM_CHECK | [abrir](https://docs.shumi.ai/api-reference/introduction) |
+|  | **Paribu** | Turkish cryptocurrency exchange with real-time market data, trading and WebSocket streams | chave | – | SEM_CHECK | [abrir](https://docs.paribu.com/api) |
+|  | **NovaDax** | NovaDAX API to access all market data, trading management endpoints | chave | – | SEM_CHECK | [abrir](https://doc.novadax.com/en-US/#introduction) |
+|  | **Nomics** | Historical and realtime cryptocurrency prices and market data | chave | – | SEM_CHECK | [abrir](https://nomics.com/docs/) |
+|  | **MyCryptoSignal** | Crypto market data: daily direction signals, prices, on-chain and news snapshots | chave | – | SEM_CHECK | [abrir](https://mycryptosignal.com/api/) |
+|  | **Hirak Exchange Rates** | Exchange rates between 162 currency & 300 crypto currency update each 5 min, accurate, no limits | chave | – | SEM_CHECK | [abrir](https://rates.hirak.site/) |
+|  | **CoinStats** | Crypto prices, market data, wallet balances and news | chave | – | SEM_CHECK | [abrir](https://coinstats.app/api-docs) |
+|  | **CoinNudge** | Current crypto market breadth, funding and open-interest research datasets | chave | – | SEM_CHECK | [abrir](https://coinnudge.site/data/api-docs) |
+|  | **Coinmico** | Crypto prices, volume and liquidity measured from real trades on 50+ exchanges and DEXs | chave | – | SEM_CHECK | [abrir](https://docs.coinmico.com) |
+|  | **Coinlib** | Crypto Currency Prices | chave | – | SEM_CHECK | [abrir](https://coinlib.io/) |
+|  | **Coinbell** | Live USDT P2P rates in 28 currencies, crypto prices, funding, liquidations and whale transfers | chave | – | SEM_CHECK | [abrir](https://coinbell.org/developers) |
+|  | **Coinbase** | Bitcoin, Bitcoin Cash, Litecoin and Ethereum Prices | chave | – | SEM_CHECK | [abrir](https://developers.coinbase.com) |
+|  | **CoinAPI** | All Currency Exchanges integrate under a single api | chave | – | SEM_CHECK | [abrir](https://docs.coinapi.io/) |
+|  | **Brave NewCoin** | Real-time and historic crypto data from more than 200+ exchanges | chave | – | SEM_CHECK | [abrir](https://bravenewcoin.com/developers) |
+|  | **Blockchain** | Bitcoin Payment, Wallet & Transaction Data | chave | – | SEM_CHECK | [abrir](https://www.blockchain.com/api) |
+|  | **Block** | Bitcoin Payment, Wallet & Transaction Data | chave | – | SEM_CHECK | [abrir](https://block.io/docs/basic) |
+|  | **Bittrex** | Next Generation Crypto Trading Platform | chave | – | SEM_CHECK | [abrir](https://bittrex.github.io/api/v3) |
+|  | **Bitculator** | Crypto prices, OHLCV history, sentiment, technical indicators, exchanges and liquidations | chave | – | SEM_CHECK | [abrir](https://bitculator.com/en/documentation/api/v1) |
+|  | **BitcoinAverage** | Digital Asset Price Data for the blockchain industry | chave | – | SEM_CHECK | [abrir](https://apiv2.bitcoinaverage.com/) |
+|  | **Coinlayer** | Real-time Crypto Currency Exchange Rates | chave | – | SEM_CHECK | [abrir](https://coinlayer.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers) |
+|  | **Tradier** | US equity/option market data (delayed, intraday, historical) | oauth | – | SEM_CHECK | [abrir](https://developer.tradier.com) |
+|  | **XRates** | Latest and historical exchange rates aggregated from ECB, CBR and open data feeds, 300+ currencies | chave | – | SEM_CHECK | [abrir](https://xratesapi.com/docs) |
+|  | **Compound Mint API** | A free JSON API that runs Compound Mint’s personal‑finance calculators and returns results, plain‑English explanations a… | desconhecida | 53 | INSTAVEL | [abrir](https://compoundmint.com/money-calculator-api/) |
+|  | **Bank Logos API** | The Bank Logos API provides high-resolution logos for thousands of banks worldwide with a single API call, perfect for f… | desconhecida | 25 | SEM_CHECK | [abrir](https://bankconv.com/bank-logos-api#doc) |
+|  | **BitcoinYield** | Live yields on BTC, ETH and stablecoins across DeFi and CeFi, with an A-D risk grade per offer | livre | 25 | SEM_CHECK | [abrir](https://bitcoinyield.co/docs) |
+|  | **Zelothorn** | Plain-English explanations of US public companies with SEC filings and earnings data | livre | – | SEM_CHECK | [abrir](https://zelothorn.com/developers) |
+|  | **VoxOdds** | Polymarket and Kalshi odds, all-in executable quotes, EV checks and audited forecast scores | livre | – | SEM_CHECK | [abrir](https://voxodds.com/api) |
+|  | **US Mortgage Calculator** | Mortgage payment, amortization, affordability and 50-state property tax data | livre | – | SEM_CHECK | [abrir](https://www.usmortgagecalc.com/developers/api) |
+|  | **Undertow** | Public market-depth and sized exit estimates, not executable quotes | livre | – | SEM_CHECK | [abrir](https://liquilens-undertow.com/developers/) |
+|  | **Tradoshi** | Rankings of trading schools and prop firms, every criterion with its source | livre | – | SEM_CHECK | [abrir](https://tradoshi.com/en/developers) |
+|  | **Seiche** | Free public funding, FX and capital-market evidence with source clocks | livre | – | SEM_CHECK | [abrir](https://seiche.info/developers) |
+|  | **SEC EDGAR Data** | API to access annual reports of public US companies | livre | – | SEM_CHECK | [abrir](https://www.sec.gov/edgar/sec-api-documentation) |
+|  | **Razorpay IFSC** | Indian Financial Systems Code (Bank Branch Codes) | livre | – | SEM_CHECK | [abrir](https://razorpay.com/docs/) |
+|  | **QuiVad** | Net short positions disclosed to 23 market regulators, fund by fund, since 2010 | livre | – | SEM_CHECK | [abrir](https://www.quivad.com/api) |
+|  | **Portfolio Optimizer** | Portfolio analysis and optimization | livre | – | SEM_CHECK | [abrir](https://portfoliooptimizer.io/) |
+|  | **PolyKal Fees** | Kalshi & Polymarket trading fee rates and formulas as verified JSON | livre | – | SEM_CHECK | [abrir](https://polymarket-kalshi.com/fee-schedule/) |
+|  | **Polycool Polymarket** | Polymarket top traders, trader profiles, smart money, whale trades, leaderboard and market odds | livre | – | SEM_CHECK | [abrir](https://polycoolapp.com/polymarket-api) |
+|  | **OpenTaxRate** | US sales tax rates by street address, from the states' own published data | livre | – | SEM_CHECK | [abrir](https://opentaxrate.com) |
+|  | **Nigeria PAYE** | Nigerian income tax (PAYE) and take-home pay under the Nigeria Tax Act 2025 | livre | – | SEM_CHECK | [abrir](https://www.orionsoftlimited.com/developers) |
+|  | **MortgageCalculator** | 16 mortgage calculators: payment, refinance, APR, rent vs. buy, points and amortization schedules | livre | – | SEM_CHECK | [abrir](https://mortgagecalculator.me/developers) |
+|  | **LiquiLens** | Public-record bank and lender failure-risk evidence | livre | – | SEM_CHECK | [abrir](https://liquilens.in/developers/) |
+|  | **Investboard Public Calculators** | Compound interest, fund fees, rebalancing, and German investment tax calculations | livre | – | SEM_CHECK | [abrir](https://investboard.com/calculators/api) |
+|  | **Indian Mutual Fund** | Get complete history of India Mutual Funds Data | livre | – | SEM_CHECK | [abrir](https://www.mfapi.in/) |
+|  | **India GST HSN & SAC** | Indian GST HSN and SAC classification code lookup and search | livre | – | SEM_CHECK | [abrir](https://gst-hsn-sac-api.vercel.app/docs) |
+|  | **IBAN Analyzer** | Resolve an IBAN to its bank name, BIC, city and address for 60+ countries | livre | – | SEM_CHECK | [abrir](https://iban-analyzer.com/free-iban-api) |
+|  | **Helious** | US Treasury auction results with the tail and bidder split, plus scored economic releases | livre | – | SEM_CHECK | [abrir](https://helious.io/developers/) |
+|  | **HAI Composite** | Daily history for an equal-weighted index of 53 AI stocks and its constituents | livre | – | SEM_CHECK | [abrir](https://happyai.today/developers/) |
+|  | **Grizzly Bulls** | U.S. GDP, CPI, unemployment, and payroll history | livre | – | SEM_CHECK | [abrir](https://grizzlybulls.com/economic-data-api) |
+|  | **Goldprice.dev** | Cross-validated gold, silver & copper spot, futures & 30-year history in 13 currencies | livre | – | SEM_CHECK | [abrir](https://goldprice.dev/docs) |
+|  | **Futures Clock** | Trading hours and session windows for 65 futures products on 16 global exchanges | livre | – | SEM_CHECK | [abrir](https://futuresclock.com/en/data-methodology/#open-data) |
+|  | **FundBiz** | UK specialty business finance lender terms, typical rates and decision times | livre | – | SEM_CHECK | [abrir](https://fundbiz.co.uk/data/api/) |
+|  | **FloorGuard** | Sourced prop firm daily-loss and max-drawdown rules, plus a drawdown-room check | livre | – | SEM_CHECK | [abrir](https://floorguard-kappa.vercel.app/api/) |
+|  | **Finance Clearly Tax Rates** | Current UK and US tax rates, allowances and thresholds | livre | – | SEM_CHECK | [abrir](https://financeclearly.com/tax-rates-api/) |
+|  | **Fed Treasury** | U.S. Department of the Treasury Data | livre | – | SEM_CHECK | [abrir](https://fiscaldata.treasury.gov/api-documentation/) |
+|  | **Econdb** | Global macroeconomic data | livre | – | SEM_CHECK | [abrir](https://www.econdb.com/api/) |
+|  | **contix** | Spain: IBAN validation with bank and BIC, EU VAT number check (VIES), Modelo 303 VAT sums | livre | – | SEM_CHECK | [abrir](https://contix.es/api/#herramientas) |
+|  | **Contas da Lia** | Brazilian payroll and tax calculations with 2026 tables: net salary, INSS, IRRF, severance, CBS | livre | – | NOVA | [abrir](https://contasdalia.com.br/api/) |
+|  | **CardBinCheck** | Card BIN/IIN lookup: network, issuer, country and card type for the first 6-8 digits | livre | – | SEM_CHECK | [abrir](https://cardbincheck.com/bin-lookup-api) |
+|  | **Brainy Prices** | UAE living costs: KHDA fees, DLD rents, fuel, utilities, telecom and relocation, with dated sources | livre | – | SEM_CHECK | [abrir](https://prices.brainy.ae/developers.html) |
+|  | **bluerate** | Licensed US mortgage loan officers by state, city, ZIP, loan type or language, with NMLS IDs | livre | – | SEM_CHECK | [abrir](https://www.bluerate.ai/developers) |
+|  | **Binlist** | Public access to a database of IIN/BIN information | livre | – | SEM_CHECK | [abrir](https://binlist.net/) |
+|  | **Billionaire Tracker** | Live net worth, rank and daily change for 3,400+ billionaires, free tier for the top 25 | livre | – | SEM_CHECK | [abrir](https://billionairetracker.us/developers) |
+|  | **Banking Access Index** | Which US business banking providers accept founders by country of residence, with sources | livre | – | SEM_CHECK | [abrir](https://www.globalsolo.global/data/banking-access-index) |
+|  | **AwardClaw** | US credit card welcome offer history, live transfer bonuses, bonuses since 2016, transfer partners | livre | – | NOVA | [abrir](https://www.awardclaw.com/mcp) |
+|  | **Nerkhsanj** | Iran free-market USD, EUR, CNY, gold and coin rates in toman, live and daily archive since 2010 | livre | – | SEM_CHECK | [abrir](https://nerkh.jahankhahan.shop/developers/en) |
+|  | **Fulusly** | Exchange rates for 144 currencies with daily history back to the 1990s, English and Arabic | livre | – | SEM_CHECK | [abrir](https://fulusly.soft9.us/developers) |
+|  | **Daleelak** | Egyptian bank and dealer exchange rates, gold and silver prices | livre | – | SEM_CHECK | [abrir](https://getdaleelak.com/en/api) |
+|  | **Czech National Bank** | A collection of exchange rates | livre | – | SEM_CHECK | [abrir](https://www.cnb.cz/cs/financni_trhy/devizovy_trh/kurzy_devizoveho_trhu/denni_kurz.xml) |
+|  | **ZMOK** | Ethereum JSON RPC API and Web3 provider | livre | – | SEM_CHECK | [abrir](https://zmok.io) |
+|  | **Zennet** | x402 pay-per-use APIs: Polymarket signals, CEX/DEX spreads, contract risk scores, gas oracle | livre | – | SEM_CHECK | [abrir](https://zennet.cloud) |
+|  | **XRPL.to** | XRP Ledger token prices, holders, trades and NFT data | livre | – | SEM_CHECK | [abrir](https://xrpl.to/docs) |
+|  | **xAxios** | Live Solana and Robinhood Chain token prices, trades and launches over a public WebSocket | livre | – | SEM_CHECK | [abrir](https://xaxios.com/docs/stream) |
+|  | **WhiteBIT** | European cryptocurrency exchange | livre | – | SEM_CHECK | [abrir](https://docs.whitebit.com) |
+|  | **VaultX** | Token scam/rug risk checks, whale trades, exchange rates for 3,000+ coins, AI outlook | livre | – | SEM_CHECK | [abrir](https://vaultx.llc/api) |
+|  | **TronOrb** | TRON data: USDT TRC-20 fees, address checks, Tether freezes, dApp and exchange rankings | livre | – | SEM_CHECK | [abrir](https://tronorb.com/developers/api) |
+|  | **Swiftedge** | Live order book walls, resting liquidity, funding, open interest and large trades for 9 markets | livre | – | SEM_CHECK | [abrir](https://swiftedge.uk/developers) |
+|  | **Strata Solana Token Safety** | Mint and freeze authority, top-10 holder share and a 0-100 safety score for any Solana token | livre | – | SEM_CHECK | [abrir](https://strataagent.pythonanywhere.com/tools/token-check) |
+|  | **Solana JSON RPC** | Provides various endpoints to interact with the Solana Blockchain | livre | – | SEM_CHECK | [abrir](https://docs.solana.com/developing/clients/jsonrpc-api) |
+|  | **Nexchange** | Automated cryptocurrency exchange service | livre | – | SEM_CHECK | [abrir](https://nexchange2.docs.apiary.io/) |
+|  | **monerometrics** | Reorg-aware Monero (XMR) network metrics, mining-pool centralization and chain reorganizations | livre | – | SEM_CHECK | [abrir](https://monerometrics.net) |
+|  | **MercadoBitcoin** | Brazilian Cryptocurrency Information | livre | – | SEM_CHECK | [abrir](https://www.mercadobitcoin.com.br/api-doc/) |
+|  | **Localbitcoins** | P2P platform to buy and sell Bitcoins | livre | – | SEM_CHECK | [abrir](https://localbitcoins.com/api-docs/) |
+|  | **Leverage Ceiling** | Daily highest leverage that 99% of real entries survived, 12 coins | livre | – | SEM_CHECK | [abrir](https://signalcheckerhq.org/leverage-ceiling/) |
+|  | **Ironflow** | Hyperliquid trades, liquidations, candles, funding and wallet data, plus SQL; no key to start | livre | – | SEM_CHECK | [abrir](https://docs.ironflow.sh) |
+|  | **HostDeFi** | Free A+–F token-safety grades across Solana and EVM chains | livre | – | SEM_CHECK | [abrir](https://hostdefi.com/docs/api/) |
+|  | **Gemini** | Cryptocurrencies Exchange | livre | – | SEM_CHECK | [abrir](https://docs.gemini.com/rest-api/) |
+|  | **DefiLlama** | Open and transparent DeFi data, TVL, coin prices, volumes, and yields | livre | – | SEM_CHECK | [abrir](https://defillama.com/docs/api) |
+|  | **CurveCheck** | Free pump.fun rug-risk score with plain-English reasons for any token address, plus SVG badge | livre | – | SEM_CHECK | [abrir](https://memecoin-launch-production.up.railway.app/api) |
+|  | **Cryptonator** | Cryptocurrencies Exchange Rates | livre | – | SEM_CHECK | [abrir](https://www.cryptonator.com/api/) |
+|  | **CryptoCompare** | Cryptocurrencies Comparison | livre | – | SEM_CHECK | [abrir](https://www.cryptocompare.com/api#) |
+|  | **CryptingUp** | Cryptocurrency data | livre | – | SEM_CHECK | [abrir](https://www.cryptingup.com/apidoc/#introduction) |
+|  | **CryptAPI** | Cryptocurrency Payment Processor | livre | – | SEM_CHECK | [abrir](https://docs.cryptapi.io/) |
+|  | **Coinlore** | Cryptocurrencies prices, volume and more | livre | – | SEM_CHECK | [abrir](https://www.coinlore.com/cryptocurrency-data-api) |
+|  | **CoinLobster** | Live executed whale trades across 15 exchanges and on-chain DEX with an unusualness radar | livre | – | SEM_CHECK | [abrir](https://coinlobster.com/developers) |
+|  | **CoinCap** | Real time Cryptocurrency prices through a RESTful API | livre | – | SEM_CHECK | [abrir](https://docs.coincap.io/) |
+|  | **ChainK9** | Honeypot and hidden-tax checks for BSC, Ethereum, Base and Arc tokens; free verdict endpoint, no key | livre | – | NOVA | [abrir](https://api.chaink9.com) |
+|  | **Block Lottos** | On-chain lottery, draw history, jackpot and advertising endpoints | livre | – | SEM_CHECK | [abrir](https://blocklottos.com/openapi.json) |
+|  | **bilbop** | Solana USDC x402 pay-per-call tools for agents: SPL mint info, token brief, text summarize, Piper TTS, brand feedback | livre | – | SEM_CHECK | [abrir](https://api.bilbop.org) |
+|  | **BlazePhoenix** | On-chain DEX aggregator quotes and route execution data | livre | – | SEM_CHECK | [abrir](https://blazephoenix.xyz/api) |
+|  | **Bitcambio** | Get the list of all traded assets in the exchange | livre | – | SEM_CHECK | [abrir](https://nova.bitcambio.com.br/api/v3/docs#a-public) |
+|  | **BaniPool** | Multichain DEX liquidity pools (Uniswap, Aerodrome, Orca, Raydium) with TVL, volume and fee APR | livre | – | SEM_CHECK | [abrir](https://banipool.com/docs/api) |
+|  | **0x** | API for querying token and pool stats across various liquidity pools | livre | – | SEM_CHECK | [abrir](https://docs.0x.org/) |
+|  | **Walltime** | To retrieve Walltime's market info | livre | – | SEM_CHECK | [abrir](https://walltime.info/api.html) |
+|  | **Verifyum** | File timestamp proofs anchored on Solana from a locally computed commitment, no file upload | livre | – | SEM_CHECK | [abrir](https://verifyum.com/agents) |
+|  | **Steem** | Blockchain-based blogging and social media website | livre | – | SEM_CHECK | [abrir](https://developers.steem.io/) |
+|  | **MELEK** | Graphene social blockchain (Steem family) with a keyless condenser_api JSON-RPC | livre | – | SEM_CHECK | [abrir](https://witness.melek.salon/dev/melek) |
+|  | **Helium** | Helium is a global, distributed network of Hotspots that create public, long-range wireless coverage | livre | – | SEM_CHECK | [abrir](https://docs.helium.com/api/blockchain/introduction/) |
+|  | **ErgoScan** | Ergo blockchain explorer API: blocks, transactions, addresses, tokens and mempool | livre | – | NOVA | [abrir](https://api.ergoscan.me/docs) |
+|  | **ClearTrace** | Cross-frontend DEX attribution and execution quality data across Ethereum and L2s | livre | – | SEM_CHECK | [abrir](https://cleartracedata.com/docs) |
+|  | **Chainlink** | Build hybrid smart contracts with Chainlink | livre | – | SEM_CHECK | [abrir](https://chain.link/developer-resources) |
+|  | **OptimistFi Perps** | Funding, open interest, prices and leverage caps for perps on 40+ venues, in one schema | livre | – | SEM_CHECK | [abrir](https://optimistfi.com/perps/data) |
+|  | **HEY Research Lab** | Builder activity for Robinhood Chain tokens and projects: who is shipping, each ship with its source | livre | – | SEM_CHECK | [abrir](https://heyresearch.xyz/developers) |
+|  | **EU ETF Check** | EU retail eligibility (PRIIPs) of tickers and UCITS alternatives to US ETFs | livre | – | SEM_CHECK | [abrir](https://api.ucitsfinder.com/) |
+|  | **DexPaprika API** | DexPaprika provides access to comprehensive decentralized exchange (DEX) data, including real-time token prices, liquidi… | desconhecida | 25 | SEM_CHECK | [abrir](https://docs.dexpaprika.com/) |
+|  | **Invoice Extraction API** | The Invoice Extraction API is designed to process and extract data from invoices submitted in various formats. It parses… | desconhecida | 25 | SEM_CHECK | [abrir](https://invoiceextract.com.mx/#docs) |
+|  | **YieldTerminal Pro** | Quarterly revenue, net income and EPS read from company results filings, each with its SEC link | chave | – | SEM_CHECK | [abrir](https://yieldterminalpro.com/developers) |
+|  | **XFINLAB** | Market events, sentiment, technical analysis and macro data for stocks | chave | – | SEM_CHECK | [abrir](https://www.xfinlab.com/intelligence-api.html) |
+|  | **USTariffRates** | US HTS lookup and origin-specific tariff breakdowns with source context | chave | – | SEM_CHECK | [abrir](https://api.ustariffrates.com/openapi.json) |
+|  | **tickstream** | CME futures ticks, order book, OPRA options chains with Greeks and dealer gamma (GEX) | chave | – | SEM_CHECK | [abrir](https://tick-stream.xyz/docs) |
+|  | **T21** | Mongolian financial facts (prices, filings, ownership, statistics) with source and observation time | chave | – | SEM_CHECK | [abrir](https://t21.one/en/developers/) |
+|  | **Sales Tax Calculator** | Computes exact sales tax amounts and breakdowns for checkout and billing | chave | – | SEM_CHECK | [abrir](https://salestaxcalculatorapi.com) |
+|  | **StockFit** | SEC filings, financial statements, earnings, ETF holdings and ownership data | chave | – | SEM_CHECK | [abrir](https://api.stockfit.io/docs) |
+|  | **SmartAPI** | Gain access to set of <SmartAPI> and create end-to-end broking services | chave | – | SEM_CHECK | [abrir](https://smartapi.angelbroking.com/) |
+|  | **Plaid** | Connect with user's bank accounts and access transaction data | chave | – | SEM_CHECK | [abrir](https://www.plaid.com/docs) |
+|  | **PIT Financial State** | Point-in-time quarterly revenue for 20 U.S. issuers | chave | – | SEM_CHECK | [abrir](https://agent-economy-pit-evaluation.onrender.com/docs) |
+|  | **OpenFIGI** | Equity, index, futures, options symbology from Bloomberg LP | chave | – | SEM_CHECK | [abrir](https://www.openfigi.com/api) |
+|  | **Nubra** | Indian broker API: orders, quotes, historical data, option chains with Greeks and live feeds | chave | – | SEM_CHECK | [abrir](https://nubra.io/products/api/docs/) |
+|  | **Nordigen** | Connect to bank accounts using official bank APIs and get raw transaction data | chave | – | SEM_CHECK | [abrir](https://nordigen.com/en/account_information_documenation/integration/quickstart_guide/) |
+|  | **Moov** | The Moov API makes it simple for platforms to send, receive, and store money | chave | – | SEM_CHECK | [abrir](https://docs.moov.io/api/) |
+|  | **Mono** | Connect with users’ bank accounts and access transaction data in Africa | chave | – | SEM_CHECK | [abrir](https://mono.co/) |
+|  | **Metal Sentinel** | Live and historical precious and base metal prices in 180+ currencies | chave | – | SEM_CHECK | [abrir](https://metal-sentinel.com/endpoints) |
+|  | **MercadoPago** | Mercado Pago API reference - all the information you need to develop your integrations | chave | – | SEM_CHECK | [abrir](https://www.mercadopago.com.br/developers/es/reference) |
+|  | **matchwire.win** | Matched prediction-market games across Kalshi, Polymarket US/Intl and Predict.fun | chave | – | SEM_CHECK | [abrir](https://matchwire.win/docs/) |
+|  | **Klarna** | Klarna payment and shopping service | chave | – | SEM_CHECK | [abrir](https://docs.klarna.com/klarna-payments/) |
+|  | **Japan Alternative Data (EDINET)** | EDINET filings, large-holding reports and tender offers for Japanese listed companies as JSON | chave | – | SEM_CHECK | [abrir](https://vivlica.vivlica.workers.dev/docs/api) |
+|  | **Intrinio** | A wide selection of financial data feeds | chave | – | SEM_CHECK | [abrir](https://intrinio.com/) |
+|  | **IBANforge** | IBAN checks and sourced bank/BIC references; free format checks and a keyless validation trial | chave | – | SEM_CHECK | [abrir](https://ibanforge.com/docs) |
+|  | **FXNewsBias** | AI-scored news sentiment for the 8 major forex currencies, refreshed every 3 hours | chave | – | SEM_CHECK | [abrir](https://fxnewsbias.com/developers) |
+|  | **FRED** | Economic data from the Federal Reserve Bank of St. Louis | chave | – | SEM_CHECK | [abrir](https://fred.stlouisfed.org/docs/api/fred/) |
+|  | **FinBridge** | Official-source financials, segments, valuation, peers and prices for KR, US, JP, TW companies | chave | – | SEM_CHECK | [abrir](https://www.gronox.kr/docs) |
+|  | **Duceus** | Insider (PDMR) trades and major shareholdings from EU, EEA and UK registers, in one schema | chave | – | SEM_CHECK | [abrir](https://duceusapi.com/docs) |
+|  | **Drillr** | Fundamentals, filings, earnings, ownership and events for US, China and Japan equities | chave | – | SEM_CHECK | [abrir](https://drillr.ai/docs/api) |
+|  | **DescriptorAPI** | Turn raw card statement lines into clean merchant data, Arabic script included | chave | – | SEM_CHECK | [abrir](https://descriptorapi.com/docs) |
+|  | **Citi** | All Citigroup account and statement data APIs | chave | – | SEM_CHECK | [abrir](https://sandbox.developerhub.citi.com/api-catalog-list) |
+|  | **CalcBloc** | Take-home pay, employer cost and official tax tables for US, UK, AU, NZ, CA, IE, IN | chave | – | SEM_CHECK | [abrir](https://calcbloc.com/developers) |
+|  | **BriefTape** | Real-time AI-summarized SEC filings, Fed, FDA and BLS data, ticker-tagged | chave | – | SEM_CHECK | [abrir](https://brieftape.com) |
+|  | **BinAPI24** | BIN lookup: issuing bank, country, brand, card type and prepaid flag from the first 6 to 8 digits | chave | – | NOVA | [abrir](https://binapi24.com/) |
+|  | **Billplz** | Payment platform | chave | – | SEM_CHECK | [abrir](https://www.billplz.com/api) |
+|  | **Arkleon** | Point-in-time SEC EDGAR fundamentals over /v1 | chave | – | SEM_CHECK | [abrir](https://arkleon.com) |
+|  | **Aletheia** | Insider trading data, earnings call analysis, financial statements, and more | chave | – | SEM_CHECK | [abrir](https://aletheiaapi.com/) |
+|  | **VeriApi** | Turkish exchange rates, gold prices, prayer times, earthquakes and holidays | chave | – | SEM_CHECK | [abrir](https://veriapi.pro/dokumantasyon) |
+|  | **TaxID** | EU VAT number validation with company name and address lookup across all 27 member states | chave | – | SEM_CHECK | [abrir](https://www.taxid.dev/docs) |
+|  | **Rate-API** | Hourly exchange rates for 160+ currencies in JSON, XML or CSV with free plan 2,500 requests/month | chave | – | SEM_CHECK | [abrir](https://rate-api.com/docs/api) |
+|  | **Open Exchange Rates** | Live and historical exchange rates for 200+ currencies with free tier | chave | – | SEM_CHECK | [abrir](https://docs.openexchangerates.org/) |
+|  | **FreeCurrency** | Real-time and historical foreign exchange rates | chave | – | SEM_CHECK | [abrir](https://freecurrencyapi.com) |
+|  | **WorldCoinIndex** | Cryptocurrencies Prices | chave | – | SEM_CHECK | [abrir](https://www.worldcoinindex.com/apiservice) |
+|  | **VALR** | Cryptocurrency Exchange based in South Africa | chave | – | SEM_CHECK | [abrir](https://docs.valr.com/) |
+|  | **The Coin Analysis** | Live and historical cryptocurrency prices, market caps, volatility and drawdown | chave | – | SEM_CHECK | [abrir](https://www.thecoinanalysis.com/developers) |
+|  | **Technical Analysis** | Cryptocurrency prices and technical analysis | chave | – | SEM_CHECK | [abrir](https://technical-analysis-api.com) |
+|  | **Slay Money** | Polymarket and Hyperliquid HIP-4 prediction markets: search, quotes across both books, trading | chave | – | SEM_CHECK | [abrir](https://www.slay.money/api) |
+|  | **PumpFunData** | Historical Pump.fun and PumpSwap AMM swap data as hourly Parquet files | chave | – | SEM_CHECK | [abrir](https://pumpfundata.com/docs) |
+|  | **Poloniex** | US based digital asset exchange | chave | – | SEM_CHECK | [abrir](https://docs.poloniex.com) |
+|  | **OKEx** | Cryptocurrency exchange based in Seychelles | chave | – | SEM_CHECK | [abrir](https://www.okex.com/docs/) |
+|  | **Nansen** | Labeled wallets, Smart Money flows, token holders and flows, wallet PnL, perps and Polymarket data | chave | – | SEM_CHECK | [abrir](https://docs.nansen.ai/api/overview) |
+|  | **Mexc** | Cryptocurrency info, place order | chave | – | SEM_CHECK | [abrir](https://www.mexc.com/api-docs) |
+|  | **MadeOnSol** | Real-time Solana & Robinhood Chain KOL trades, deployer reputation, and DEX activity | chave | – | SEM_CHECK | [abrir](https://madeonsol.com/developer) |
+|  | **KuCoin** | Cryptocurrency Trading Platform | chave | – | SEM_CHECK | [abrir](https://docs.kucoin.com/) |
+|  | **Kraken** | Cryptocurrencies Exchange | chave | – | SEM_CHECK | [abrir](https://docs.kraken.com/exchange/guides/rest/introduction) |
+|  | **INFURA Ethereum** | Interaction with the Ethereum mainnet and several testnets | chave | – | SEM_CHECK | [abrir](https://infura.io/product/ethereum) |
+|  | **icy.tools** | GraphQL based NFT API | chave | – | SEM_CHECK | [abrir](https://developers.icy.tools/) |
+|  | **Huobi** | Seychelles based cryptocurrency exchange | chave | – | SEM_CHECK | [abrir](https://huobiapi.github.io/docs/spot/v1/en/) |
+|  | **Gateio** | API provides spot, margin and futures trading operations | chave | – | SEM_CHECK | [abrir](https://www.gate.io/api2) |
+|  | **dYdX** | Decentralized cryptocurrency exchange | chave | – | SEM_CHECK | [abrir](https://docs.dydx.exchange/) |
+|  | **Deep Blue Alpha** | Real-time Ethereum whale wallet tracking, DEX trades, net flow, and conviction scoring | chave | – | SEM_CHECK | [abrir](https://deepbluealpha.io/whale-api) |
+|  | **CryptoMarket** | Cryptocurrencies Trading platform | chave | – | SEM_CHECK | [abrir](https://api.exchange.cryptomkt.com/) |
+|  | **CryptoDataAPI** | Prices, derivatives, funding, liquidations, Hyperliquid, ETF flows, volatility index and regimes | chave | – | SEM_CHECK | [abrir](https://cryptodataapi.com/api/docs) |
+|  | **Cosmos Pay** | Stablecoin payment links, checkout and swaps on Stellar, Solana and Monad | chave | – | SEM_CHECK | [abrir](https://dev.cosmospay.lat/docs/api/) |
+|  | **Coinremitter** | Cryptocurrencies Payment & Prices | chave | – | SEM_CHECK | [abrir](https://coinremitter.com/docs) |
+|  | **CoinRanking** | Live Cryptocurrency data | chave | – | SEM_CHECK | [abrir](https://developers.coinranking.com/api/documentation) |
+|  | **CoinMarketCap** | Cryptocurrencies Prices | chave | – | SEM_CHECK | [abrir](https://coinmarketcap.com/api/) |
+|  | **Coinigy** | Interacting with Coinigy Accounts and Exchange Directly | chave | – | SEM_CHECK | [abrir](https://coinigy.docs.apiary.io) |
+|  | **CoinDCX** | Cryptocurrency Trading Platform | chave | – | SEM_CHECK | [abrir](https://docs.coindcx.com/) |
+|  | **Coinbase Pro** | Cryptocurrency Trading Platform | chave | – | SEM_CHECK | [abrir](https://docs.pro.coinbase.com/#api) |
+|  | **Bybit** | Cryptocurrency data feed and algorithmic trading | chave | – | SEM_CHECK | [abrir](https://www.bybit.com/docs/v5/introduction) |
+|  | **BtcTurk** | Real-time cryptocurrency data, graphs and API that allows buy&sell | chave | – | SEM_CHECK | [abrir](https://docs.btcturk.com/) |
+|  | **blockfrost Cardano** | Interaction with the Cardano mainnet and several testnets | chave | – | SEM_CHECK | [abrir](https://blockfrost.io/) |
+|  | **Bitmex** | Real-Time Cryptocurrency derivatives trading platform based in Hong Kong | chave | – | SEM_CHECK | [abrir](https://www.bitmex.com/app/apiOverview) |
+|  | **BitPanda** | Cryptocurrency Information | chave | – | SEM_CHECK | [abrir](https://developers.bitpanda.com) |
+|  | **Bitfinex** | Cryptocurrency Trading Platform | chave | – | SEM_CHECK | [abrir](https://docs.bitfinex.com/docs) |
+|  | **Alchemy Ethereum** | Ethereum Node-as-a-Service Provider | chave | – | SEM_CHECK | [abrir](https://www.alchemy.com/docs/) |
+|  | **1inch** | API for querying decentralize exchange | chave | – | SEM_CHECK | [abrir](https://business.1inch.com/portal/documentation) |
+|  | **Watchdata** | Provide simple and reliable API access to Ethereum blockchain | chave | – | SEM_CHECK | [abrir](https://docs.watchdata.io) |
+|  | **The Graph** | Indexing protocol for querying networks like Ethereum with GraphQL | chave | – | SEM_CHECK | [abrir](https://thegraph.com) |
+|  | **SwiftNodes** | Multi-chain blockchain RPC nodes (Ethereum, Solana and 75+ networks) | chave | – | SEM_CHECK | [abrir](https://swiftnodes.io) |
+|  | **Nownodes** | Blockchain-as-a-service solution that provides high-quality connection via API | chave | – | SEM_CHECK | [abrir](https://nownodes.io/) |
+|  | **Etherscan** | Ethereum explorer API | chave | – | SEM_CHECK | [abrir](https://etherscan.io/apis) |
+|  | **Dwellir** | RPC endpoints for 150+ blockchain networks, including Ethereum, Solana, Polkadot and Hyperliquid | chave | – | SEM_CHECK | [abrir](https://www.dwellir.com/docs) |
+|  | **Covalent** | Multi-blockchain data aggregator platform | chave | – | SEM_CHECK | [abrir](https://www.covalenthq.com/docs/) |
+|  | **Carbium** | Solana JSON-RPC, DAS, WebSocket and a quote API, with a free plan and a no-key endpoint | chave | – | SEM_CHECK | [abrir](https://carbium.sh/docs) |
+|  | **Blockscout** | Multichain block explorer REST API (with Etherscan-compatible JSON-RPC) | chave | – | SEM_CHECK | [abrir](https://dev.blockscout.com/) |
+|  | **Bitquery** | Onchain GraphQL APIs & DEX APIs | chave | – | SEM_CHECK | [abrir](https://graphql.bitquery.io/ide) |
+|  | **Zoho Books** | Online accounting software, built for your business | oauth | – | SEM_CHECK | [abrir](https://www.zoho.com/books/api/v3/) |
+|  | **YNAB** | Budgeting & Planning | oauth | – | SEM_CHECK | [abrir](https://api.youneedabudget.com/) |
+|  | **Segmara** | IPO calendars, filing stages and estimated lockup dates | user-agent | – | SEM_CHECK | [abrir](https://segmara.com/syndicate) |
+|  | **Front Accounting APIs** | Front accounting is multilingual and multicurrency software for small businesses | oauth | – | SEM_CHECK | [abrir](https://frontaccounting.com/fawiki/index.php?n=Devel.SimpleAPIModule) |
