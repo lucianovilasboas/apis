@@ -1,12 +1,12 @@
 # Comunicação & Mensageria
 
-81 APIs · atualizado em 21/12/2026 09:32
+81 APIs · atualizado em 21/12/2026 09:39
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
 | ⭐ | **Tempmail API** | The Tempmail API provides users with disposable email addresses that can be used for temporary registrations or verifica… | desconhecida | 91 | MUDOU | [abrir](https://api.tempmail.lol/v2/) |
 | ⭐ | **BIZ FACTORY** | BIZ FACTORY is a Telegram group dedicated to sharing paid methods, APIs, tricks, scripts, and coding resources. Members… | desconhecida | 100 | VERIFICADA | [abrir](https://t.me/+NaATB64x9z4zNTZl) |
-| ⭐ | **ntfy — push notification** | Notificação push por HTTP POST em tópico; app Android/iOS, self-host possível. | livre | – | SEM_CHECK | [abrir](https://ntfy.sh) |
+| ⭐ | **ntfy — push notification** | Notificação push por HTTP POST em tópico; app Android/iOS, self-host possível. | livre | http 200 | SEM_CHECK | [abrir](https://ntfy.sh) |
 | ⭐ | **Telegram MTProto** | Read and write Telegram data | oauth | 25 | SEM_CHECK | [abrir](https://core.telegram.org/api#getting-started) |
 |  | **BotOrNot API** | Read-only JSON API and MCP server exposing BotOrNot's database of trading-bot records, regulator actions, incidents, lea… | desconhecida | 95 | VERIFICADA | [abrir](https://getbotornot.com/api/) |
 |  | **BrewLoop API** | Public REST and MCP APIs that return craft-brewery location and trip-planning data across the United States, with deep e… | desconhecida | 95 | VERIFICADA | [abrir](https://brewloop.io/for-agents) |
@@ -68,8 +68,8 @@
 |  | **anon.li** | Create and manage anonymous email aliases, forwarding recipients and custom domains | chave | – | SEM_CHECK | [abrir](https://anon.li/docs/api) |
 |  | **AgentiSend** | Transactional email API for apps, with per-key send budgets and a kill switch for AI agents | chave | – | SEM_CHECK | [abrir](https://agentisend.com/docs) |
 |  | **mailboxlayer** | Email address validation | chave | – | SEM_CHECK | [abrir](https://mailboxlayer.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers) |
-|  | **TextKit** | Send and receive SMS, verify phones and buy US and Canada numbers; free sandbox | chave | – | SEM_CHECK | [abrir](https://jointextkit.com/docs) |
-|  | **Disban** | Classify email domains as disposable, free, alias, testing or parked to block fake signups | chave | – | SEM_CHECK | [abrir](https://disban.io/docs) |
+|  | **TextKit** | Send and receive SMS, verify phones and buy US and Canada numbers; free sandbox | chave | http 206 | VERIFICADA | [abrir](https://jointextkit.com/docs) |
+|  | **Disban** | Classify email domains as disposable, free, alias, testing or parked to block fake signups | chave | http 200 | VERIFICADA | [abrir](https://disban.io/docs) |
 |  | **prefixkit Phone Lookup** | Country, number type, operator and region for any phone number from world numbering plans | livre | – | SEM_CHECK | [abrir](https://prefixkit.com/api-docs/) |
 |  | **AreaCodeCheck** | Country and dialling code for any phone number, plus area code and timezone for +1 numbers | livre | – | SEM_CHECK | [abrir](https://areacodecheck.com/phone-api) |
 |  | **MyTempMail** | Disposable receive-only inboxes for testing signup and verification emails | livre | – | SEM_CHECK | [abrir](https://mytempmail.cc/developers/) |
@@ -84,4 +84,4 @@
 |  | **Mailfornet** | Disposable inboxes for end-to-end signup tests, with long-polling and HMAC-signed webhooks | chave | – | SEM_CHECK | [abrir](https://mailfornet.com/api) |
 |  | **mailfloss** | Stop spam signups: block disposable and invalid emails and suggest typo fixes. 500 free a month | chave | – | SEM_CHECK | [abrir](https://developers.mailfloss.com) |
 |  | **BounceLayer** | Verify emails with a plain-English reason: invalid, disposable, role-based, catch-all | chave | – | NOVA | [abrir](https://bouncelayer.com/docs) |
-|  | **Phone Validation** | Validate phone numbers globally | chave | – | SEM_CHECK | [abrir](https://www.abstractapi.com/phone-validation-api) |
+|  | **Phone Validation** | Validate phone numbers globally | chave | http 200 | VERIFICADA | [abrir](https://www.abstractapi.com/phone-validation-api) |

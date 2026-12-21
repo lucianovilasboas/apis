@@ -1,6 +1,6 @@
 # Governo & Dados Públicos
 
-168 APIs · atualizado em 21/12/2026 09:32
+168 APIs · atualizado em 21/12/2026 09:39
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -11,11 +11,11 @@
 | ⭐ | **City, New York Open Data** | New York (US) City Open Data | livre | 74 | VERIFICADA | [abrir](https://opendata.cityofnewyork.us/) |
 | ⭐ | **Federal Register** | The Daily Journal of the United States Government | livre | 95 | VERIFICADA | [abrir](https://www.federalregister.gov/reader-aids/developer-resources/rest-api) |
 | ⭐ | **Colorado Information Marketplace** | Colorado State Government Open Data | livre | 82 | VERIFICADA | [abrir](https://data.colorado.gov/) |
-| ⭐ | **CNPJ.ws** | Consulta de CNPJ com sócios, CNAE e situação cadastral, plano gratuito. | livre | – | SEM_CHECK | [abrir](https://publica.cnpj.ws/cnpj/19131243000197) |
-| ⭐ | **Senado Federal — Dados Abertos** | Proposições, votações, parlamentares, matérias e comissões em XML/JSON. | livre | – | SEM_CHECK | [abrir](https://legis.senado.leg.br/dadosabertos) |
-| ⭐ | **PNCP — Portal Nacional de Contratações P…** | Consulta pública de contratações, atas e contratos de todos os entes federativos (Lei 14.133/2021). Endpoint /api/consul… | livre | – | SEM_CHECK | [abrir](https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20261201&dataFinal=20261207&codigoModalidadeContratacao=6&pagina=1) |
-| ⭐ | **Portal da Transparência (CGU)** | Despesas, cartões corporativos, servidores, sanções (CEIS/CNEP) e convênios da União. | chave | – | SEM_CHECK | [abrir](https://api.portaldatransparencia.gov.br) |
-| ⭐ | **Câmara dos Deputados — Dados Abertos** | Deputados, partidos, proposições, votações e despesas da cota parlamentar. | livre | – | SEM_CHECK | [abrir](https://dadosabertos.camara.leg.br/api/v2/deputados?itens=1) |
+| ⭐ | **CNPJ.ws** | Consulta de CNPJ com sócios, CNAE e situação cadastral, plano gratuito. | livre | http 200 | SEM_CHECK | [abrir](https://publica.cnpj.ws/cnpj/19131243000197) |
+| ⭐ | **Senado Federal — Dados Abertos** | Proposições, votações, parlamentares, matérias e comissões em XML/JSON. | livre | http 200 | SEM_CHECK | [abrir](https://legis.senado.leg.br/dadosabertos) |
+| ⭐ | **PNCP — Portal Nacional de Contratações P…** | Consulta pública de contratações, atas e contratos de todos os entes federativos (Lei 14.133/2021). Endpoint /api/consul… | livre | http 200 | SEM_CHECK | [abrir](https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20261201&dataFinal=20261207&codigoModalidadeContratacao=6&pagina=1) |
+| ⭐ | **Portal da Transparência (CGU)** | Despesas, cartões corporativos, servidores, sanções (CEIS/CNEP) e convênios da União. | chave | http 200 | SEM_CHECK | [abrir](https://api.portaldatransparencia.gov.br) |
+| ⭐ | **Câmara dos Deputados — Dados Abertos** | Deputados, partidos, proposições, votações e despesas da cota parlamentar. | livre | http 200 | SEM_CHECK | [abrir](https://dadosabertos.camara.leg.br/api/v2/deputados?itens=1) |
 |  | **Brazil Central Bank Open Data** | Brazil Central Bank Open Data | livre | – | SEM_CHECK | [abrir](https://dadosabertos.bcb.gov.br/) |
 |  | **apipj** | Brazilian company data by CNPJ from Receita Federal open data, incl. alphanumeric CNPJ; free tier | chave | – | SEM_CHECK | [abrir](https://apipj.com.br/docs) |
 |  | **Notice & Redundancy Scale** | Public dataset endpoint that publishes National Employment Standards (NES) notice and redundancy figures as machine-read… | desconhecida | 95 | VERIFICADA | [abrir](https://noticeperiodaustralia.com/datasets/nes-notice-and-redundancy-scale/) |
@@ -147,7 +147,7 @@
 |  | **BidAuthor** | US federal, state and local government bids, tabulations, awards, recompetes and FAR rules | livre | – | NOVA | [abrir](https://bidauthor.com/agents) |
 |  | **BCLaws** | Access to the laws of British Columbia | livre | – | SEM_CHECK | [abrir](https://www.bclaws.gov.bc.ca/civix/template/complete/api/index.html) |
 |  | **Ayes and Noes** | UK House of Commons MPs, parties and recorded votes | livre | – | SEM_CHECK | [abrir](https://ayesandnoes.co.uk/developers) |
-|  | **Loupe** | US case citations: does one exist, which case does it name, is the pin cite inside the opinion | livre | – | SEM_CHECK | [abrir](https://loupe.legal/data#agents) |
+|  | **Loupe** | US case citations: does one exist, which case does it name, is the pin cite inside the opinion | livre | http 200 | VERIFICADA | [abrir](https://loupe.legal/data#agents) |
 |  | **TIPO** | Taiwan patent search system api | chave | – | SEM_CHECK | [abrir](https://tiponet.tipo.gov.tw/Gazette/OpenData/OD/OD05.aspx?QryDS=API00) |
 |  | **Travel Risk** | Government travel advisories, disaster and conflict alerts and country risk scores | chave | – | SEM_CHECK | [abrir](https://travelriskapi.com/docs) |
 |  | **SukuuData** | Ghana's schools, 2026 SHS placement register and CSSPS choice validation | chave | – | SEM_CHECK | [abrir](https://sukuudata.com/quickstart) |

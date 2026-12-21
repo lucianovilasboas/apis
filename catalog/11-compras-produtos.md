@@ -1,6 +1,6 @@
 # Compras & Produtos
 
-124 APIs · atualizado em 21/12/2026 09:32
+124 APIs · atualizado em 21/12/2026 09:39
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -71,7 +71,7 @@
 |  | **DeepScout** | Scrape product data from any e-shop and match the same products across shops, without EAN | chave | – | SEM_CHECK | [abrir](https://docs.deepscout.ai) |
 |  | **CompsAPI** | Sold eBay listings with 3 years of price history, plus sold prices from 12 more marketplaces | chave | – | SEM_CHECK | [abrir](https://compsapi.com/docs) |
 |  | **BuyWhere** | Real-time product catalog API for AI agents across merchants in 7 countries (SG, MY, TH, VN, PH, ID, US) | chave | – | SEM_CHECK | [abrir](https://buywhere.ai) |
-|  | **Barcode Lookup** | Product name, brand, ingredients, Nutri-Score and nutrition for 4.3M EAN, UPC and GTIN barcodes | chave | – | SEM_CHECK | [abrir](https://dataandapis.com/apis/barcode-lookup) |
+|  | **Barcode Lookup** | Product name, brand, ingredients, Nutri-Score and nutrition for 4.3M EAN, UPC and GTIN barcodes | chave | http 200 | VERIFICADA | [abrir](https://dataandapis.com/apis/barcode-lookup) |
 |  | **Flipkart Marketplace** | Product listing management, Order Fulfilment in the Flipkart Marketplace | oauth | – | SEM_CHECK | [abrir](https://seller.flipkart.com/api-docs/FMSAPI.html) |
 |  | **Digi-Key** | Retrieve price and inventory of electronic components as well as place orders | oauth | – | SEM_CHECK | [abrir](https://www.digikey.com/en/resources/api-solutions) |
 |  | **uglyHD** | Cost per TB of new, used and refurbished drives and per GB of server RAM, from eBay and retailers | livre | – | SEM_CHECK | [abrir](https://uglyhd.com/api-docs) |

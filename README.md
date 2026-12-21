@@ -2,7 +2,7 @@
 
 Repositório privado com a coleta contínua de APIs públicas gratuitas, organizada por categoria, com telemetria de saúde e histórico de mudanças.
 
-**3163 APIs** catalogadas · **150** destaques curados · atualizado em 21/12/2026 09:32.
+**3163 APIs** catalogadas · **150** destaques curados · atualizado em 21/12/2026 09:39.
 
 
 ## Como está montado
@@ -53,16 +53,23 @@ O banco `db/apis.db` é gerado localmente (fora do Git, para não engordar o his
 
 | Flag | Significado | APIs |
 |---|---|---|
-| `VERIFICADA` | respondeu 2xx/3xx no último health-check ao vivo | 673 |
-| `BLOQUEADA` | existe e responde, mas exige token ou bloqueia acesso automatizado (401/403) | 0 |
+| `VERIFICADA` | respondeu 2xx/3xx no último health-check ao vivo | 1204 |
+| `BLOQUEADA` | existe e responde, mas exige token ou bloqueia acesso automatizado (401/403) | 18 |
 | `LIMITADA` | respondeu 429 — limite de requisições atingido | 0 |
-| `URL_BASE` | a URL listada é a base/docs, não o endpoint de dados (404/405) | 0 |
+| `URL_BASE` | a URL listada é a base/docs, não o endpoint de dados (404/405) | 13 |
 | `NOVA` | apareceu nas listas há menos de 14 dias | 80 |
 | `MUDOU` | descrição/URL/telemetria mudou nos últimos 14 dias (ver tabela historico) | 5 |
-| `INSTAVEL` | health entre 40 e 69 ou confiabilidade abaixo de 60 | 29 |
+| `INSTAVEL` | health entre 40 e 69 ou confiabilidade abaixo de 60 | 34 |
 | `MORTA` | health abaixo de 40, confiabilidade abaixo de 30 ou 5+ quedas registradas | 16 |
-| `SEM_CHECK` | sem health-check ao vivo e sem telemetria confiável | 2360 |
+| `SEM_CHECK` | sem health-check ao vivo e sem telemetria confiável | 1793 |
 | `SUMIDA` | desapareceu das listas de origem na última varredura | 0 |
+
+## Verificação ao vivo
+
+1437 de 3163 APIs (45%) já tiveram health-check ao vivo · 1200 checagens registradas em `checagens`.
+
+O verificador é rotativo: a cada rodada testa ~1/3 do backlog que está sem verificação (máx. 600 URLs, 20 em paralelo, timeout 5 s), sempre as mais antigas primeiro. Hosts locais (`localhost`, faixas privadas, `.local`) ficam fora — não faz sentido testar de fora. 3 falhas seguidas sem resposta → flag `MORTA`.
+
 
 ## Curadoria
 
@@ -89,8 +96,9 @@ O cron **"Varredura APIs semanal"** (seg 07:15) roda `api_watch.py`, que baixa a
 1. lê os CSVs e o log de novidades **sem re-buscar nada na web**;
 2. faz *upsert* no SQLite, comparando com a versão anterior e registrando cada mudança em `historico`;
 3. recalcula flags e destaques;
-4. regenera `data/*.csv|jsonl` e `catalog/*.md`;
-5. commita e dá push neste repositório.
+4. roda o verificador rotativo (`--verify-batch`: ~1/3 do backlog sem health-check);
+5. regenera `data/*.csv|jsonl` e `catalog/*.md`;
+6. commita e dá push neste repositório.
 
 
 ### Comandos
@@ -98,6 +106,8 @@ O cron **"Varredura APIs semanal"** (seg 07:15) roda `api_watch.py`, que baixa a
 ```bash
 python3 scripts/sync_catalog.py            # atualiza tudo (sem commit)
 python3 scripts/sync_catalog.py --push     # atualiza + commit + push
+python3 scripts/sync_catalog.py --verify-batch --push   # + verificador rotativo
+python3 scripts/sync_catalog.py --check      # recheca só as APIs curadas
 python3 scripts/build_db.py                # reconstrói db/apis.db a partir de data/
 python3 -c "import sqlite3;c=sqlite3.connect('db/apis.db');print(c.execute('SELECT categoria,COUNT(*) FROM apis GROUP BY 1 ORDER BY 2 DESC').fetchall())"
 ```
@@ -106,6 +116,9 @@ python3 -c "import sqlite3;c=sqlite3.connect('db/apis.db');print(c.execute('SELE
 
 | Quando | Total na fonte | No banco | Novas | Alterações |
 |---|---|---|---|---|
+| 2026-12-21 09:38 | 3146 | 3163 | 40 | 0 |
+| 2026-12-21 09:37 | 3146 | 3163 | 40 | 0 |
+| 2026-12-21 09:36 | 3146 | 3163 | 40 | 0 |
 | 2026-12-21 09:32 | 3146 | 3163 | 40 | 0 |
 | 2026-12-21 09:32 | 3146 | 3163 | 40 | 13 |
 | 2026-12-21 09:31 | 3146 | 3163 | 40 | 0 |

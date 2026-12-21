@@ -1,6 +1,6 @@
 # Mapas & Geolocalização
 
-148 APIs · atualizado em 21/12/2026 09:32
+148 APIs · atualizado em 21/12/2026 09:39
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -17,9 +17,9 @@
 | ⭐ | **Open Topo Data** | Elevation and ocean depth for a latitude and longitude | livre | 95 | VERIFICADA | [abrir](https://www.opentopodata.org) |
 | ⭐ | **Ziptastic** | Get the country, state, and city of any US zip-code | livre | 95 | VERIFICADA | [abrir](https://ziptasticapi.com/) |
 | ⭐ | **adresse.data.gouv.fr** | Address database of France, geocoding and reverse | livre | 95 | VERIFICADA | [abrir](https://adresse.data.gouv.fr) |
-| ⭐ | **Overpass API** | Consulta SQL-like sobre dados OSM: POIs, escolas, hospitais, comércio por raio. | livre | – | SEM_CHECK | [abrir](https://overpass-api.de/api/status) |
-| ⭐ | **OSRM — rotas OSM** | Rotas, distâncias e tempos de viagem sobre a malha OSM (perfil carro/bike/pé). | livre | – | SEM_CHECK | [abrir](https://router.project-osrm.org/route/v1/driving/-43.35,-20.65;-43.30,-20.70?overview=false) |
-| ⭐ | **Nominatim (OpenStreetMap)** | Geocodificação e geocodificação reversa mundial, 1 req/s, sem chave. | livre | – | SEM_CHECK | [abrir](https://nominatim.openstreetmap.org) |
+| ⭐ | **Overpass API** | Consulta SQL-like sobre dados OSM: POIs, escolas, hospitais, comércio por raio. | livre | http 502 | SEM_CHECK | [abrir](https://overpass-api.de/api/status) |
+| ⭐ | **OSRM — rotas OSM** | Rotas, distâncias e tempos de viagem sobre a malha OSM (perfil carro/bike/pé). | livre | http 200 | SEM_CHECK | [abrir](https://router.project-osrm.org/route/v1/driving/-43.35,-20.65;-43.30,-20.70?overview=false) |
+| ⭐ | **Nominatim (OpenStreetMap)** | Geocodificação e geocodificação reversa mundial, 1 req/s, sem chave. | livre | http 200 | SEM_CHECK | [abrir](https://nominatim.openstreetmap.org) |
 |  | **Prostitution Laws API** | Country-level data about prostitution and sex‑work laws worldwide, served as simple HTTPS JSON or CSV endpoints. Also av… | desconhecida | 95 | VERIFICADA | [abrir](https://prostitutionlaws.org/developers/) |
 |  | **WhatIsMyIPer** | IP geolocation, ASN, Tor/VPN/iCloud Private Relay checks, each field with its source and date | livre | 95 | VERIFICADA | [abrir](https://whatismyiper.com/api) |
 |  | **IPKit** | IP lookup with location, ASN/ISP and VPN/proxy/Tor signals | livre | 95 | VERIFICADA | [abrir](https://ipkit.dev/docs) |
@@ -90,7 +90,7 @@
 |  | **Apiip** | Get location information by IP address | chave | – | SEM_CHECK | [abrir](https://apiip.net/) |
 |  | **ApogeoAPI** | Bundled API for countries, states, cities, IP geolocation, and live exchange rates | chave | – | SEM_CHECK | [abrir](https://apogeoapi.com) |
 |  | **ipapi.com** | Real-time Geolocation & Reverse IP Lookup REST API | chave | – | SEM_CHECK | [abrir](https://ipapi.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers) |
-|  | **ipstack** | Locate and identify website visitors by IP address | chave | – | SEM_CHECK | [abrir](https://ipstack.com/) |
+|  | **ipstack** | Locate and identify website visitors by IP address | chave | http 200 | VERIFICADA | [abrir](https://ipstack.com/) |
 |  | **MyPincode** | Indian PIN code and postal office lookup | livre | 32 | MORTA | [abrir](https://mypincode.live) |
 |  | **World Time API** | Simple JSON/plain-text API to obtain the current time in, and related data about, a timezone. | desconhecida | 25 | SEM_CHECK | [abrir](https://worldtimeapi.org/pages/examples) |
 |  | **Oldest People Records API** | This API provides information about the oldest living person and the oldest person ever recorded. It manages local data… | desconhecida | 25 | SEM_CHECK | [abrir](https://whoistheoldest.com/) |
@@ -148,7 +148,7 @@
 |  | **Battuta** | A (country/region/city) in-cascade location API | chave | – | SEM_CHECK | [abrir](http://battuta.medunes.net) |
 |  | **AtlasFetch** | Reverse geocode coordinates to country, region and municipality with ISO 3166 codes | chave | – | SEM_CHECK | [abrir](https://atlasfetch.xyz/docs) |
 |  | **Actinia Grass GIS** | Actinia is an open source REST API for geographical data that uses GRASS GIS | chave | – | SEM_CHECK | [abrir](https://actinia.mundialis.de/api_docs/) |
-|  | **US ZipCode** | Validate and append data for any US ZipCode | chave | – | SEM_CHECK | [abrir](https://www.smarty.com/docs/cloud/us-zipcode-api) |
-|  | **sthan.io Reverse Geocoding** | Convert latitude and longitude to the nearest US street address | chave | – | SEM_CHECK | [abrir](https://sthan.io/products/reverse-geocoding-usa) |
+|  | **US ZipCode** | Validate and append data for any US ZipCode | chave | http 206 | VERIFICADA | [abrir](https://www.smarty.com/docs/cloud/us-zipcode-api) |
+|  | **sthan.io Reverse Geocoding** | Convert latitude and longitude to the nearest US street address | chave | http 200 | VERIFICADA | [abrir](https://sthan.io/products/reverse-geocoding-usa) |
 |  | **OpenStreetMap** | Navigation, geolocation and geographical data | oauth | – | SEM_CHECK | [abrir](http://wiki.openstreetmap.org/wiki/API) |
 |  | **Who Represents Address** | This API allows users to input a U.S. street address and retrieve detailed information about congressional districts, st… | desconhecida | 25 | SEM_CHECK | [abrir](https://whorepresents.rjhsignaltech.workers.dev) |

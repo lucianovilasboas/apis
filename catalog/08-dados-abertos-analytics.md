@@ -1,14 +1,14 @@
 # Dados Abertos & Analytics
 
-143 APIs · atualizado em 21/12/2026 09:32
+143 APIs · atualizado em 21/12/2026 09:39
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
 | ⭐ | **Nobel Prize Open Data** | Open data about nobel prizes and events | livre | 92 | VERIFICADA | [abrir](https://www.nobelprize.org/about/developer-zone-2/) |
-| ⭐ | **TSE — Dados Abertos** | Resultados eleitorais por município/zona, candidatos, bens e prestação de contas. | livre | – | SEM_CHECK | [abrir](https://dadosabertos.tse.jus.br) |
-| ⭐ | **Brasil.IO** | Datasets tratados: empresas (CNPJ), sócios, sanções, gastos e violência. | chave | – | SEM_CHECK | [abrir](https://brasil.io/api) |
-| ⭐ | **dados.gov.br — CKAN** | Catálogo nacional de dados abertos (CKAN): busca de datasets por órgão e tema. | chave | – | SEM_CHECK | [abrir](https://dados.gov.br/api/3/action/package_search) |
-| ⭐ | **IBGE — localidades e SIDRA** | Aggregate services of IBGE (Brazilian Institute of Geography and Statistics) | livre | – | SEM_CHECK | [abrir](https://servicodados.ibge.gov.br/api/docs/) |
+| ⭐ | **TSE — Dados Abertos** | Resultados eleitorais por município/zona, candidatos, bens e prestação de contas. | livre | http 200 | SEM_CHECK | [abrir](https://dadosabertos.tse.jus.br) |
+| ⭐ | **Brasil.IO** | Datasets tratados: empresas (CNPJ), sócios, sanções, gastos e violência. | chave | http 401 | SEM_CHECK | [abrir](https://brasil.io/api) |
+| ⭐ | **dados.gov.br — CKAN** | Catálogo nacional de dados abertos (CKAN): busca de datasets por órgão e tema. | chave | http 401 | SEM_CHECK | [abrir](https://dados.gov.br/api/3/action/package_search) |
+| ⭐ | **IBGE — localidades e SIDRA** | Aggregate services of IBGE (Brazilian Institute of Geography and Statistics) | livre | http 403 | SEM_CHECK | [abrir](https://servicodados.ibge.gov.br/api/docs/) |
 |  | **w14n** | Brazilian company profiles by CNPJ, CNAE establishment counts and municipality coordinates | livre | 95 | VERIFICADA | [abrir](https://api.w14n.dev/v1) |
 |  | **Paw Multiverse API** | Machine-readable pet-food recall records and an animal poison-service directory, exposed as a REST API, an /ask endpoint… | desconhecida | 95 | VERIFICADA | [abrir](https://pawmultiverse.com/developers/) |
 |  | **GPU Price Index** | On-demand GPU cloud prices per GPU-hour from 21 providers, plus a weekly median index (CSV, JSON) | livre | – | SEM_CHECK | [abrir](https://bestneoclouds.com/gpu-price-index/) |
@@ -143,7 +143,7 @@
 |  | **BatchData** | Property, owner and skip-trace data for 169 million+ U.S. parcels; free sandbox API key | chave | – | NOVA | [abrir](https://developer.batchdata.com) |
 |  | **APIllow** | Zillow property data: 50+ fields per listing by address, URL, ZPID or ZIP, with sold data and comps | chave | – | SEM_CHECK | [abrir](https://apillow.co/docs.html) |
 |  | **AcreLens** | Land suitability scoring API for any US property: off-grid, rural, recreational, investment | chave | – | SEM_CHECK | [abrir](https://www.acrelens.com) |
-|  | **Cloudflare Radar** | Internet traffic, attack, outage and domain ranking trends from Cloudflare's network | chave | – | SEM_CHECK | [abrir](https://developers.cloudflare.com/radar/) |
+|  | **Cloudflare Radar** | Internet traffic, attack, outage and domain ranking trends from Cloudflare's network | chave | http 200 | VERIFICADA | [abrir](https://developers.cloudflare.com/radar/) |
 |  | **Yelp** | Find Local Business | oauth | – | SEM_CHECK | [abrir](https://www.yelp.com/developers/documentation/v3) |
 |  | **Wikidata** | Collaboratively edited knowledge base operated by the Wikimedia Foundation | oauth | – | SEM_CHECK | [abrir](https://www.wikidata.org/w/api.php?action=help) |
 |  | **GENESIS** | Federal Statistical Office Germany | oauth | – | SEM_CHECK | [abrir](https://www.destatis.de/EN/Service/OpenData/api-webservice.html) |

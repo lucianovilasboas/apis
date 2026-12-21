@@ -1,6 +1,6 @@
 # Social & Comunidades
 
-66 APIs · atualizado em 21/12/2026 09:32
+66 APIs · atualizado em 21/12/2026 09:39
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -47,8 +47,8 @@
 |  | **Ayrshare** | Social media APIs to post, get analytics, and manage multiple users social media accounts | chave | – | SEM_CHECK | [abrir](https://www.ayrshare.com) |
 |  | **API Direct** | Real-time social media data from X, LinkedIn, Reddit, YouTube, Instagram, TikTok, Facebook and news | chave | – | SEM_CHECK | [abrir](https://apidirect.io/docs) |
 |  | **Ampost** | Publish and schedule posts on 11 social networks from one API, with a free tier | chave | – | SEM_CHECK | [abrir](https://ampost.io/docs) |
-|  | **SocialTap** | Public profiles, posts, comments and transcripts from 35 social platforms in one schema | chave | – | SEM_CHECK | [abrir](https://socialtap.dev/docs/) |
-|  | **ShortSync** | Publish and schedule videos, images and posts to TikTok, YouTube, Instagram, Snapchat and more | chave | – | SEM_CHECK | [abrir](https://www.shortsync.app/docs/api) |
+|  | **SocialTap** | Public profiles, posts, comments and transcripts from 35 social platforms in one schema | chave | http 200 | VERIFICADA | [abrir](https://socialtap.dev/docs/) |
+|  | **ShortSync** | Publish and schedule videos, images and posts to TikTok, YouTube, Instagram, Snapchat and more | chave | http 200 | VERIFICADA | [abrir](https://www.shortsync.app/docs/api) |
 |  | **vk** | Read and write vk data | oauth | – | SEM_CHECK | [abrir](https://vk.com/dev/sites) |
 |  | **Twitter** | Read and write Twitter data | oauth | – | SEM_CHECK | [abrir](https://developer.twitter.com/en/docs) |
 |  | **Twitch** | Game Streaming API | oauth | – | SEM_CHECK | [abrir](https://dev.twitch.tv/docs) |
@@ -69,4 +69,4 @@
 |  | **Disqus** | Communicate with Disqus data | oauth | – | SEM_CHECK | [abrir](https://disqus.com/api/docs/auth/) |
 |  | **Discord** | Make bots for Discord, integrate Discord onto an external platform | oauth | – | SEM_CHECK | [abrir](https://discord.com/developers/docs/intro) |
 |  | **Cisco Spark** | Team Collaboration Software | oauth | – | SEM_CHECK | [abrir](https://developer.ciscospark.com) |
-|  | **Microsoft Graph** | Access the data and intelligence in Microsoft 365, Windows 10, and Enterprise Mobility | oauth | – | SEM_CHECK | [abrir](https://docs.microsoft.com/en-us/graph/api/overview) |
+|  | **Microsoft Graph** | Access the data and intelligence in Microsoft 365, Windows 10, and Enterprise Mobility | oauth | http 206 | VERIFICADA | [abrir](https://docs.microsoft.com/en-us/graph/api/overview) |

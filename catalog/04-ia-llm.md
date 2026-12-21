@@ -1,6 +1,6 @@
 # IA & LLM
 
-201 APIs · atualizado em 21/12/2026 09:32
+201 APIs · atualizado em 21/12/2026 09:39
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -9,13 +9,13 @@
 | ⭐ | **User Agent Lookup API** | This API allows users to parse and retrieve information about user agents for free. It has no limitations or rate limiti… | desconhecida | 95 | VERIFICADA | [abrir](https://www.useragentlookup.com/) |
 | ⭐ | **Stitch AI Design** | Stitch is an API that generates user interfaces for mobile and web applications, streamlining the design process. It lev… | desconhecida | 95 | VERIFICADA | [abrir](https://stitch.withgoogle.com/) |
 | ⭐ | **AI Background Remover** | This API allows users to instantly remove backgrounds from images using advanced AI technology. The tool is designed to… | desconhecida | 95 | VERIFICADA | [abrir](https://www.aibackgroundremover.site/) |
-| ⭐ | **Home Assistant — REST API** | REST + WebSocket para estados, serviços, histórico e automações do HA. | chave | – | SEM_CHECK | [abrir](https://developers.home-assistant.io/docs/api/rest/) |
+| ⭐ | **Home Assistant — REST API** | REST + WebSocket para estados, serviços, histórico e automações do HA. | chave | http 200 | SEM_CHECK | [abrir](https://developers.home-assistant.io/docs/api/rest/) |
 | ⭐ | **Dymo API Introduction** | The Dymo API provides a comprehensive solution for businesses by integrating security, AI, marketing, and analytics into… | desconhecida | 95 | VERIFICADA | [abrir](https://tpe.li/D-DMAPI) |
 | ⭐ | **OpenRouter** | Unified API for 300+ LLMs from OpenAI, Anthropic, Meta, Mistral and more, with a free tier | chave | 100 | VERIFICADA | [abrir](https://openrouter.ai/docs/quick-start) |
 | ⭐ | **Hugging Face** | AI model hub with inference API for NLP, computer vision, and audio | chave | 90 | VERIFICADA | [abrir](https://huggingface.co) |
-| ⭐ | **Ollama — API local** | API compatível com OpenAI para modelos locais (gera, embeddings, visão). | livre | – | SEM_CHECK | [abrir](http://localhost:11434/api/tags) |
-| ⭐ | **LibreTranslate** | Translation tool with 17 available languages | livre | – | SEM_CHECK | [abrir](https://libretranslate.com/docs) |
-| ⭐ | **nRouter** | OpenAI-compatible LLM gateway with routing, per-key budgets and request audit records | chave | – | SEM_CHECK | [abrir](https://nrouter.ai/docs) |
+| ⭐ | **Ollama — API local** | API compatível com OpenAI para modelos locais (gera, embeddings, visão). | livre | http 200 | SEM_CHECK | [abrir](http://localhost:11434/api/tags) |
+| ⭐ | **LibreTranslate** | Translation tool with 17 available languages | livre | http 200 | SEM_CHECK | [abrir](https://libretranslate.com/docs) |
+| ⭐ | **nRouter** | OpenAI-compatible LLM gateway with routing, per-key budgets and request audit records | chave | http 200 | SEM_CHECK | [abrir](https://nrouter.ai/docs) |
 |  | **LimitReset API** | Public API that reports AI tool usage limit resets and history for products like Codex, Claude, ChatGPT, Gemini and Copi… | desconhecida | 95 | VERIFICADA | [abrir](https://limitreset.net/api-docs) |
 |  | **Strong Saga Gear** | A home-gym gear lookup API that returns product specs, size and ceiling requirements, weight capacity, price ranges and… | desconhecida | 85 | VERIFICADA | [abrir](https://strongsaga.com/gear-api/) |
 |  | **Codex Reset API** | Read-only open data API that publishes Codex reset status, event records and global radar snapshots. Provides JSON endpo… | desconhecida | 95 | VERIFICADA | [abrir](https://nextreset.org/developers/) |
@@ -35,7 +35,7 @@
 |  | **POD Benchmark** | POD Benchmark returns delivered product prices, shipping, duties and delivery times from multiple print‑on‑demand suppli… | desconhecida | 85 | VERIFICADA | [abrir](https://podbenchmark.com/tools/cli) |
 |  | **SeqBench MCP API** | The SeqBench MCP Server & API provides a Model Context Protocol server and a JSON REST API that exposes a variety of DNA… | desconhecida | 95 | VERIFICADA | [abrir](https://seqbench.com/mcp) |
 |  | **FernTool IP API** | A free, no-key HTTP API for IP, WHOIS, DNS, time/date, random values and QR generation. Also provides an MCP server endp… | desconhecida | 92 | VERIFICADA | [abrir](https://www.ferntool.com/api) |
-|  | **corpusAI Cloud Pricing** | Cloud, GPU and LLM token prices for agents, free discovery tools and paid per-call data | livre | – | SEM_CHECK | [abrir](https://cloud.trycorpus.ai/docs#quick-start-for-agents) |
+|  | **corpusAI Cloud Pricing** | Cloud, GPU and LLM token prices for agents, free discovery tools and paid per-call data | livre | http 200 | VERIFICADA | [abrir](https://cloud.trycorpus.ai/docs#quick-start-for-agents) |
 |  | **AI Economics Tools** | Token cost, LLM energy, agent-hour and Proof-Adjusted Autonomy calculators by Michał Piszczek | livre | http 200 | VERIFICADA | [abrir](https://piszczek.pl/tools/api) |
 |  | **QuelLLM** | Open-weight language model catalogue with memory requirements and installation metadata | livre | 95 | VERIFICADA | [abrir](https://quelllm.fr/api/) |
 |  | **IT Support Directory API** | Read-only JSON API exposing the IT Support Directory’s listings of UK IT support providers and blog posts. Endpoints inc… | desconhecida | 90 | VERIFICADA | [abrir](https://itsupport.directory/api) |
@@ -51,7 +51,7 @@
 |  | **AI Presentation Generator** | This API allows users to create professional and visually appealing presentations using AI technology. By simply inputti… | desconhecida | 85 | VERIFICADA | [abrir](https://www.pi.inc/docs/384227635738616?t=7aefee826938a456421c80cda9fe00c9#) |
 |  | **ShapelessAI** | Write, schedule and publish social posts, carousels and short video to 8 networks | oauth | 95 | VERIFICADA | [abrir](https://shapelessai.com/docs/mcp) |
 |  | **LLM Latency Tracker** | Measured latency, time to first token and uptime of 40+ AI inference APIs, by region | livre | – | SEM_CHECK | [abrir](https://llmlatency.dev/data) |
-|  | **VoltPlan** | 12V/24V/48V wiring diagrams and wire, fuse, battery, solar, inverter sizing for campers and boats | livre | – | SEM_CHECK | [abrir](https://voltplan.app/wiring-diagram-mcp) |
+|  | **VoltPlan** | 12V/24V/48V wiring diagrams and wire, fuse, battery, solar, inverter sizing for campers and boats | livre | http 200 | VERIFICADA | [abrir](https://voltplan.app/wiring-diagram-mcp) |
 |  | **CareJobs.Now API** | Open, nightly-updated dataset of U.S. healthcare job openings and posted hourly pay. Public JSON and CSV files (roles.js… | desconhecida | 85 | VERIFICADA | [abrir](https://carejobs.now/data) |
 |  | **Skim Markdown Reader** | The Skim API reads a URL and converts its main content into clean Markdown format, making it easier for AI agents to con… | desconhecida | 90 | VERIFICADA | [abrir](https://skim.perch-app.workers.dev/docs) |
 |  | **Email Verification API** | This API validates email addresses through format checks, MX record lookup, SMTP probing, and catch-all detection. It is… | desconhecida | 80 | VERIFICADA | [abrir](https://verifymail.nanocorp.app) |
@@ -70,7 +70,7 @@
 |  | **Robots.txt Evaluation** | Evaluate a robots.txt file against a path and return per-user-agent allow/deny results and the exact rule that decided… | desconhecida | 95 | VERIFICADA | [abrir](https://synapsereality.io/tools/robots-sandbox/api/) |
 |  | **Claude API** | The Claude API enables developers to integrate advanced AI capabilities into their applications. It allows users to acce… | desconhecida | 57 | INSTAVEL | [abrir](https://platform.claude.com/settings/keys) |
 |  | **AI Rate Card** | Daily-checked AI model API prices from 120+ providers, price history and cost estimates | livre | – | SEM_CHECK | [abrir](https://airatecard.com/docs) |
-|  | **InferIndex** | LLM API prices by provider with conditions, price history and cost estimates | livre | – | SEM_CHECK | [abrir](https://inferindex.dev/en/api) |
+|  | **InferIndex** | LLM API prices by provider with conditions, price history and cost estimates | livre | http 200 | VERIFICADA | [abrir](https://inferindex.dev/en/api) |
 |  | **CrowdWisdom Trading** | Crowd sentiment score (-100 to +100) and pro trader count for stocks, ETFs, crypto, futures and FX | livre | – | NOVA | [abrir](https://www.crowdwisdomtrading.com/x402) |
 |  | **ByteCosts Pricing Data** | A free snapshot dataset of AI model list prices, normalized to USD per 1M tokens and available as JSON, CSV, and markdow… | desconhecida | 30 | MORTA | [abrir](https://bytecosts.com/data/) |
 |  | **TensorFeed** | Real-time AI news, model pricing, service status, and agent activity feeds | livre | http 200 | VERIFICADA | [abrir](https://tensorfeed.ai/developers) |
@@ -79,10 +79,10 @@
 |  | **Veida AI** | An image-generation HTTP API for creating AI images and edits. It uses a simple two-step submit-and-poll flow and can be… | desconhecida | 90 | VERIFICADA | [abrir](https://veida.readthedocs.io/en/latest/http/) |
 |  | **Company Signals API** | Daily counts of how many open roles each software company publishes on public Greenhouse, Lever and Ashby job boards, wi… | desconhecida | 90 | VERIFICADA | [abrir](https://company-signals.lastminutedeals.workers.dev/?src=tangent-fpa) |
 |  | **Crun API Overview** | The Crun API provides access to a wide range of AI models for tasks such as image generation, video creation, and audio… | desconhecida | 82 | VERIFICADA | [abrir](https://docs.crun.ai/) |
-|  | **RealMarket** | Live gold, forex, crypto and stock prices, indicators and market analysis for AI agents | chave | – | SEM_CHECK | [abrir](https://realmarketapi.com/docs/mcp) |
-|  | **MDR Ledger** | FDA MAUDE device adverse event reports: counts by product code and period, records with FDA links | oauth | – | SEM_CHECK | [abrir](https://mdrledger.com/connect) |
-|  | **CartViral** | AI product videos, photos and ads for e-commerce from a product link or photos | oauth | – | SEM_CHECK | [abrir](https://cartviral.com/mcp) |
-|  | **XposedOrNot** | Check an email against known data breaches, read its breach history and get domain breach counts | livre | – | SEM_CHECK | [abrir](https://xposedornot.com/mcp) |
+|  | **RealMarket** | Live gold, forex, crypto and stock prices, indicators and market analysis for AI agents | chave | http 200 | VERIFICADA | [abrir](https://realmarketapi.com/docs/mcp) |
+|  | **MDR Ledger** | FDA MAUDE device adverse event reports: counts by product code and period, records with FDA links | oauth | http 200 | VERIFICADA | [abrir](https://mdrledger.com/connect) |
+|  | **CartViral** | AI product videos, photos and ads for e-commerce from a product link or photos | oauth | http 206 | VERIFICADA | [abrir](https://cartviral.com/mcp) |
+|  | **XposedOrNot** | Check an email against known data breaches, read its breach history and get domain breach counts | livre | http 200 | VERIFICADA | [abrir](https://xposedornot.com/mcp) |
 |  | **Remote Jobs API** | Remote1stJobs provides a comprehensive JSON and RSS feed system for accessing fresh remote job listings in the UK, Europ… | desconhecida | 85 | VERIFICADA | [abrir](https://www.remote1stjobs.com/remote-jobs-api-rss-europe) |
 |  | **AI Agent Store API** | A public, read-only discovery API for AI agent services and integrations. It lets you search the catalog and inspect ind… | desconhecida | 74 | VERIFICADA | [abrir](https://aiagentstore.ai/agent-services-guide.md) |
 |  | **Pricing API** | A sourced REST API that provides verified SaaS and AI pricing data for over 490 tools. Each response includes a source l… | desconhecida | 65 | INSTAVEL | [abrir](https://comparedge.com/api-docs) |
@@ -91,7 +91,7 @@
 |  | **NLP Cloud** | NLP API using spaCy and transformers for NER, sentiments, classification, summarization, and more | chave | – | SEM_CHECK | [abrir](https://nlpcloud.io) |
 |  | **Google Cloud Natural** | Natural language understanding technology, including sentiment, entity and syntax analysis | chave | – | SEM_CHECK | [abrir](https://cloud.google.com/natural-language/docs/) |
 |  | **GrexLabs API** | A unified AI API that gives access to 139+ models from 22+ providers through a single endpoint. It supports chat, genera… | desconhecida | 63 | INSTAVEL | [abrir](https://GREXLABS.in) |
-|  | **Scrape.ly** | Search 500+ ready-made web scrapers, run them in the cloud and read structured results from datasets | oauth | – | SEM_CHECK | [abrir](https://scrape.ly/docs/mcp) |
+|  | **Scrape.ly** | Search 500+ ready-made web scrapers, run them in the cloud and read structured results from datasets | oauth | http 200 | VERIFICADA | [abrir](https://scrape.ly/docs/mcp) |
 |  | **ContextFetch** | Web search for AI agents, each result as Markdown pruned to the passages relevant to the query | livre | – | SEM_CHECK | [abrir](https://contextfetch.dev/docs) |
 |  | **Statlyte** | Live pricing, context windows and model ids for major LLM APIs | livre | http 200 | VERIFICADA | [abrir](https://statlyte.com/api) |
 |  | **AITraining Jobs API** | Public JSON and CSV endpoints that report counts of AI training job openings and the advertised hourly pay by work type… | desconhecida | 45 | INSTAVEL | [abrir](https://aitraining.jobs/data) |
@@ -110,24 +110,24 @@
 |  | **EXUDE-API** | Used for the primary ways for filtering the stopping, stemming words from the text data | livre | – | SEM_CHECK | [abrir](http://uttesh.com/exude-api/) |
 |  | **DreamThreads** | Parse dreams into structured entities, emotions, agency, threat, and outcomes | livre | – | SEM_CHECK | [abrir](https://mydreamthreads.xyz/dream-interpretation-api) |
 |  | **Deepcode** | AI for code review | livre | – | SEM_CHECK | [abrir](https://www.deepcode.ai) |
-|  | **Silicon Floor** | Who owns AI and chip stocks, what insiders sell, how fast they grow: answers from SEC filings | livre | – | SEM_CHECK | [abrir](https://siliconfloor.com/docs/mcp) |
-|  | **Signal Lab** | Catalog of free market, macro, weather, news and OSINT data sources, with terms links and skills | livre | – | SEM_CHECK | [abrir](https://signal-lab-jet.vercel.app/mcp) |
-|  | **Scigantic** | Search 8,000+ public scientific datasets, read schema cards and loading code, query patent chemistry | livre | – | SEM_CHECK | [abrir](https://scigantic.com/blog/scigantic-mcp-server) |
-|  | **RegSentry** | Inspect authorized static tracking signals and review supplied consent evidence | livre | – | SEM_CHECK | [abrir](https://regsentry.com/mcp-guide) |
-|  | **Refnusa** | Indonesian holidays, wages, regions, postal codes, tax, food prices and NIK/plate checks (31 tools) | livre | – | SEM_CHECK | [abrir](https://refnusa.dev/) |
-|  | **PourWire** | New US liquor license filings: restaurants and bars about to open in 7 metros, plus metro stats | livre | – | SEM_CHECK | [abrir](https://pourwire.com/mcp) |
+|  | **Silicon Floor** | Who owns AI and chip stocks, what insiders sell, how fast they grow: answers from SEC filings | livre | http 200 | VERIFICADA | [abrir](https://siliconfloor.com/docs/mcp) |
+|  | **Signal Lab** | Catalog of free market, macro, weather, news and OSINT data sources, with terms links and skills | livre | http 206 | VERIFICADA | [abrir](https://signal-lab-jet.vercel.app/mcp) |
+|  | **Scigantic** | Search 8,000+ public scientific datasets, read schema cards and loading code, query patent chemistry | livre | http 206 | VERIFICADA | [abrir](https://scigantic.com/blog/scigantic-mcp-server) |
+|  | **RegSentry** | Inspect authorized static tracking signals and review supplied consent evidence | livre | http 200 | VERIFICADA | [abrir](https://regsentry.com/mcp-guide) |
+|  | **Refnusa** | Indonesian holidays, wages, regions, postal codes, tax, food prices and NIK/plate checks (31 tools) | livre | http 206 | VERIFICADA | [abrir](https://refnusa.dev/) |
+|  | **PourWire** | New US liquor license filings: restaurants and bars about to open in 7 metros, plus metro stats | livre | http 200 | VERIFICADA | [abrir](https://pourwire.com/mcp) |
 |  | **Openpath** | US job listings and local businesses for agents, with apply links and owner inboxes | livre | – | SEM_CHECK | [abrir](https://openpath.sh/docs/connect) |
-|  | **LucyESL** | English-teaching jobs in South Korea with pay, hours and housing as facts, plus salary statistics | livre | – | SEM_CHECK | [abrir](https://lucyesl.com/developers) |
-|  | **iQuota** | Live availability, rates and direct booking at independent hotels and holiday rentals | livre | – | SEM_CHECK | [abrir](https://iquota.io/developers) |
-|  | **Inbox eSIM** | Find and buy travel data eSIMs for 195 countries, compare eSIM prices across brands, check a phone | livre | – | SEM_CHECK | [abrir](https://inboxesim.com/llms.txt) |
-|  | **iGaming Tools** | Online slot specs, RTP variants, providers, regulators, news, jobs and search demand | livre | – | SEM_CHECK | [abrir](https://i-gaming.tools/docs/mcp/) |
-|  | **FMCSA Carrier Intelligence** | FMCSA carrier authority, insurance and identity data; free MC lookup, paid per-call records | livre | – | SEM_CHECK | [abrir](https://kmcto.github.io/fmcsa-carrier-intelligence/) |
-|  | **Council of AI** | Read a signed AI measurement board and verify its signed records and Merkle proofs | livre | – | SEM_CHECK | [abrir](https://councilof.ai/connect/claude/) |
-|  | **Company Facts** | New US businesses from state registers, company registers, tech stack and hiring, each sourced | livre | – | SEM_CHECK | [abrir](https://companyfacts.dev) |
-|  | **CityOn** | Polish real estate listings, apartment prices and 950k local businesses with opening hours | livre | – | SEM_CHECK | [abrir](https://cityon.pl/asystent-ai) |
-|  | **BTB Finance** | DeFi on 50+ EVM chains and Solana: risk-graded pools, LP sims, wallet P&L, yields, swaps | livre | – | SEM_CHECK | [abrir](https://mcp.btb.finance/developers) |
+|  | **LucyESL** | English-teaching jobs in South Korea with pay, hours and housing as facts, plus salary statistics | livre | http 200 | VERIFICADA | [abrir](https://lucyesl.com/developers) |
+|  | **iQuota** | Live availability, rates and direct booking at independent hotels and holiday rentals | livre | http 200 | VERIFICADA | [abrir](https://iquota.io/developers) |
+|  | **Inbox eSIM** | Find and buy travel data eSIMs for 195 countries, compare eSIM prices across brands, check a phone | livre | http 200 | VERIFICADA | [abrir](https://inboxesim.com/llms.txt) |
+|  | **iGaming Tools** | Online slot specs, RTP variants, providers, regulators, news, jobs and search demand | livre | http 200 | VERIFICADA | [abrir](https://i-gaming.tools/docs/mcp/) |
+|  | **FMCSA Carrier Intelligence** | FMCSA carrier authority, insurance and identity data; free MC lookup, paid per-call records | livre | http 206 | VERIFICADA | [abrir](https://kmcto.github.io/fmcsa-carrier-intelligence/) |
+|  | **Council of AI** | Read a signed AI measurement board and verify its signed records and Merkle proofs | livre | http 200 | VERIFICADA | [abrir](https://councilof.ai/connect/claude/) |
+|  | **Company Facts** | New US businesses from state registers, company registers, tech stack and hiring, each sourced | livre | http 200 | VERIFICADA | [abrir](https://companyfacts.dev) |
+|  | **CityOn** | Polish real estate listings, apartment prices and 950k local businesses with opening hours | livre | http 200 | VERIFICADA | [abrir](https://cityon.pl/asystent-ai) |
+|  | **BTB Finance** | DeFi on 50+ EVM chains and Solana: risk-graded pools, LP sims, wallet P&L, yields, swaps | livre | http 200 | VERIFICADA | [abrir](https://mcp.btb.finance/developers) |
 |  | **BLIA** | Bank account terms as banks publish them, dated: fees, waivers, offers. Read-only. Canada today | livre | – | NOVA | [abrir](https://www.bliahub.com/mcp-guide.html) |
-|  | **aamio** | Ephemeral rendezvous for agents: expiring threads, receipts and an open board | livre | – | SEM_CHECK | [abrir](https://aamio.at/) |
+|  | **aamio** | Ephemeral rendezvous for agents: expiring threads, receipts and an open board | livre | http 200 | VERIFICADA | [abrir](https://aamio.at/) |
 |  | **Checktica API** | Checktica API detects if a text was written by AI or a human with over 99% accuracy. It is free to use, requires no API… | desconhecida | 25 | SEM_CHECK | [abrir](https://api.checktica.com/v1/docs) |
 |  | **ToHuman** | Rewrite AI-assisted drafts into natural, human-sounding text that reads like you wrote it | chave | – | SEM_CHECK | [abrir](https://tohuman.io/ai-humanizer-api) |
 |  | **Sentiment Analysis** | Multilingual sentiment analysis of texts from different sources | chave | – | SEM_CHECK | [abrir](https://www.meaningcloud.com/developer/sentiment-analysis) |
@@ -182,24 +182,24 @@
 |  | **AI For Thai** | Free Various Thai AI API | chave | – | SEM_CHECK | [abrir](https://aiforthai.in.th/index.php) |
 |  | **AdapterSpot** | Read power adapter labels from a photo: voltage, current, wattage, plug and polarity as JSON | chave | – | SEM_CHECK | [abrir](https://adapterspot.com/en/api/) |
 |  | **Cloudmersive Natural Language Processing** | Natural language processing and text analysis | chave | – | SEM_CHECK | [abrir](https://www.cloudmersive.com/nlp-api) |
-|  | **AnswerLine** | ChatGPT, Gemini, Copilot, AI Mode and Google Search/News results as structured JSON | chave | – | SEM_CHECK | [abrir](https://answerline.dev/docs) |
-|  | **US Recalls** | Check US recalls from 9 agencies by UPC, model, NDC, lot or VIN; 4 read-only tools | chave | – | SEM_CHECK | [abrir](https://recallsapi.com/docs/mcp) |
-|  | **Sapling** | Grammar and spell checking, AI-generated text detection, paraphrasing and other writing APIs | chave | – | SEM_CHECK | [abrir](https://sapling.ai/docs/) |
-|  | **Pom Labs** | Transcripts, comments, profiles and reviews from YouTube, Instagram, TikTok, Reddit; 38 tools | chave | – | SEM_CHECK | [abrir](https://glama.ai/mcp/connectors/dev.workers.pomlabs.pom-data-api/pomlabs-social-data) |
-|  | **OpenShorts** | Turn video links into captioned vertical clips with a free tier | chave | – | SEM_CHECK | [abrir](https://openshorts.io/api) |
-|  | **Geo Govoy** | Spanish address geocoding, departure-time travel matrices, DGT traffic and AEMET weather on routes | chave | – | SEM_CHECK | [abrir](https://geo.govoy.es) |
-|  | **European Financial Data** | European listed-company financials from ESEF filings, short positions, insider trades and holdings | chave | – | SEM_CHECK | [abrir](https://eurofindata.com/docs/mcp) |
+|  | **AnswerLine** | ChatGPT, Gemini, Copilot, AI Mode and Google Search/News results as structured JSON | chave | http 200 | VERIFICADA | [abrir](https://answerline.dev/docs) |
+|  | **US Recalls** | Check US recalls from 9 agencies by UPC, model, NDC, lot or VIN; 4 read-only tools | chave | http 200 | VERIFICADA | [abrir](https://recallsapi.com/docs/mcp) |
+|  | **Sapling** | Grammar and spell checking, AI-generated text detection, paraphrasing and other writing APIs | chave | http 206 | VERIFICADA | [abrir](https://sapling.ai/docs/) |
+|  | **Pom Labs** | Transcripts, comments, profiles and reviews from YouTube, Instagram, TikTok, Reddit; 38 tools | chave | http 200 | VERIFICADA | [abrir](https://glama.ai/mcp/connectors/dev.workers.pomlabs.pom-data-api/pomlabs-social-data) |
+|  | **OpenShorts** | Turn video links into captioned vertical clips with a free tier | chave | http 200 | VERIFICADA | [abrir](https://openshorts.io/api) |
+|  | **Geo Govoy** | Spanish address geocoding, departure-time travel matrices, DGT traffic and AEMET weather on routes | chave | http 206 | VERIFICADA | [abrir](https://geo.govoy.es) |
+|  | **European Financial Data** | European listed-company financials from ESEF filings, short positions, insider trades and holdings | chave | http 200 | VERIFICADA | [abrir](https://eurofindata.com/docs/mcp) |
 |  | **Tisane** | Text Analytics with focus on detection of abusive content and law enforcement applications | oauth | – | SEM_CHECK | [abrir](https://tisane.ai/) |
 |  | **Semantria** | Text Analytics with sentiment analysis, categorization & named entity extraction | oauth | – | SEM_CHECK | [abrir](https://semantria.readme.io/docs) |
 |  | **apilayer languagelayer** | Language Detection JSON API supporting 173 languages | oauth | – | SEM_CHECK | [abrir](https://languagelayer.com/) |
 |  | **Code Detection** | Detect, label, format and enrich the code in your app or in your data pipeline | oauth | – | SEM_CHECK | [abrir](https://codedetectionapi.runtime.dev) |
 |  | **Clarifai** | Computer Vision | oauth | – | SEM_CHECK | [abrir](https://docs.clarifai.com/api-guide/api-overview) |
-|  | **Watson Natural Language Understanding** | Natural language processing for advanced text analysis | oauth | – | SEM_CHECK | [abrir](https://cloud.ibm.com/apidocs/natural-language-understanding) |
-|  | **Waitlyze** | Open-source waitlist platform: launch pages, referral fraud checks, analytics and broadcasts | oauth | – | SEM_CHECK | [abrir](https://waitlyze.com/docs/mcp) |
-|  | **Twinbay** | Spin up stateful API twins, read request logs and grade agent runs | oauth | – | SEM_CHECK | [abrir](https://docs.twinbay.ai/mcp-server) |
-|  | **Lead Scorer** | Track posts and comments, schedule approved LinkedIn posts, qualify leads and follow deals to close | oauth | – | SEM_CHECK | [abrir](https://lead-scorer.com/mcp-server) |
-|  | **Kuro** | Create AI images, video clips, voice-overs, music and editable storyboard films | oauth | – | SEM_CHECK | [abrir](https://meetkuro.com/agents/) |
-|  | **Atwork** | Connect Claude, ChatGPT or any MCP client to your Atwork sheets, tasks, pages and dashboards | oauth | – | SEM_CHECK | [abrir](https://atwork.so/mcp) |
+|  | **Watson Natural Language Understanding** | Natural language processing for advanced text analysis | oauth | http 200 | VERIFICADA | [abrir](https://cloud.ibm.com/apidocs/natural-language-understanding) |
+|  | **Waitlyze** | Open-source waitlist platform: launch pages, referral fraud checks, analytics and broadcasts | oauth | http 200 | VERIFICADA | [abrir](https://waitlyze.com/docs/mcp) |
+|  | **Twinbay** | Spin up stateful API twins, read request logs and grade agent runs | oauth | http 200 | VERIFICADA | [abrir](https://docs.twinbay.ai/mcp-server) |
+|  | **Lead Scorer** | Track posts and comments, schedule approved LinkedIn posts, qualify leads and follow deals to close | oauth | http 206 | VERIFICADA | [abrir](https://lead-scorer.com/mcp-server) |
+|  | **Kuro** | Create AI images, video clips, voice-overs, music and editable storyboard films | oauth | http 200 | VERIFICADA | [abrir](https://meetkuro.com/agents/) |
+|  | **Atwork** | Connect Claude, ChatGPT or any MCP client to your Atwork sheets, tasks, pages and dashboards | oauth | http 200 | VERIFICADA | [abrir](https://atwork.so/mcp) |
 |  | **AI Prompt Grader** | Free AI prompt grading and improvement API. Grade any prompt A-F on 5 dimensions (clarity, specificity, context, intent… | desconhecida | 25 | SEM_CHECK | [abrir](http://143.198.136.81:8802/api) |
 |  | **SkillScan Security Scanner** | Security scanner for AI agent skill files. Detects behavioral threats: data exfiltration, env file access, malicious web… | desconhecida | 25 | SEM_CHECK | [abrir](https://skillscan.chitacloud.dev) |
 |  | **Agent Intelligence API** | Trust scores (0-100), capability detection and risk analysis for AI agents. Free tier with unlimited requests. | desconhecida | 25 | SEM_CHECK | [abrir](https://agent-intel-api.chitacloud.dev/docs) |

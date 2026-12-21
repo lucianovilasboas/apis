@@ -1,6 +1,6 @@
 # Transporte & Logística
 
-138 APIs · atualizado em 21/12/2026 09:32
+138 APIs · atualizado em 21/12/2026 09:39
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -91,7 +91,7 @@
 |  | **airportsapi** | Get name and website-URL for airports by ICAO code | livre | – | SEM_CHECK | [abrir](https://airport-web.appspot.com/api/docs/) |
 |  | **AirportMiles** | Airport codes, distances, routes and passenger numbers as static JSON files | livre | – | SEM_CHECK | [abrir](https://airportmiles.com/api) |
 |  | **ADS-B Exchange** | Access real-time and historical data of any and all airborne aircraft | livre | – | SEM_CHECK | [abrir](https://www.adsbexchange.com/data/) |
-|  | **Oil & Miles** | US OBD-II code meanings, owner's-manual coolant specs, repair-cost ranges and warranty extensions | livre | – | SEM_CHECK | [abrir](https://oilandmiles.com/developers) |
+|  | **Oil & Miles** | US OBD-II code meanings, owner's-manual coolant specs, repair-cost ranges and warranty extensions | livre | http 200 | VERIFICADA | [abrir](https://oilandmiles.com/developers) |
 |  | **WhichTrim** | US vehicle recalls, complaints, fuel economy, crash ratings, service bulletins and VIN decoding | chave | – | SEM_CHECK | [abrir](https://whichtrim.com/developers/) |
 |  | **SalvageAlert** | IAA, Copart and GovDeals salvage auction lots, VIN history and buyer-fee estimates | chave | – | SEM_CHECK | [abrir](https://salvagealert.com/developers/docs) |
 |  | **RevCarData** | 86,000+ global vehicle specifications and EV metrics | chave | – | SEM_CHECK | [abrir](https://revcardata.com) |

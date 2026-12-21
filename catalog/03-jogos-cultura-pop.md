@@ -1,6 +1,6 @@
 # Jogos & Cultura Pop
 
-209 APIs · atualizado em 21/12/2026 09:32
+209 APIs · atualizado em 21/12/2026 09:39
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -20,8 +20,8 @@
 | ⭐ | **xkcd** | Retrieve xkcd comics as JSON | livre | 95 | VERIFICADA | [abrir](https://xkcd.com/json.html) |
 | ⭐ | **Dungeons and Dragons** | Reference for 5th edition spells, classes, monsters, and more | livre | 90 | VERIFICADA | [abrir](https://www.dnd5eapi.co/docs/) |
 | ⭐ | **Jikan REST API** | Unofficial MyAnimeList REST API for anime and manga data. | desconhecida | 25 | SEM_CHECK | [abrir](https://docs.api.jikan.moe/) |
-| ⭐ | **Jikan (MyAnimeList)** | Unofficial MyAnimeList API | livre | – | SEM_CHECK | [abrir](https://jikan.moe) |
-| ⭐ | **RAWG** | 500,000+ games for 50 platforms including mobiles | chave | – | SEM_CHECK | [abrir](https://rawg.io/apidocs) |
+| ⭐ | **Jikan (MyAnimeList)** | Unofficial MyAnimeList API | livre | http 206 | VERIFICADA | [abrir](https://jikan.moe) |
+| ⭐ | **RAWG** | 500,000+ games for 50 platforms including mobiles | chave | http 200 | SEM_CHECK | [abrir](https://rawg.io/apidocs) |
 |  | **Rblxdb** | Verified Roblox music codes and decal IDs with live working status | livre | 95 | VERIFICADA | [abrir](https://rblxdb.com/developers) |
 |  | **RuneScape** | RuneScape and OSRS RPGs information | livre | 90 | VERIFICADA | [abrir](https://runescape.wiki/w/Application_programming_interface) |
 |  | **Hypixel** | Hypixel player stats | chave | 95 | VERIFICADA | [abrir](https://api.hypixel.net/) |
@@ -150,18 +150,18 @@
 |  | **Fun Fact** | A simple HTTPS api that can randomly select and return a fact from the FFA database | livre | – | SEM_CHECK | [abrir](https://api.aakhilv.me) |
 |  | **Excuser** | Get random excuses for various situations | livre | – | SEM_CHECK | [abrir](https://excuser.herokuapp.com/) |
 |  | **CosmyDay Astrology** | Natal charts and sky events computed from Swiss Ephemeris | livre | – | SEM_CHECK | [abrir](https://cosmyday.com/api-docs) |
-|  | **Waifu.pics** | Image sharing platform for anime images | livre | – | SEM_CHECK | [abrir](https://waifu.pics/docs) |
-|  | **Waifu.im** | Get waifu pictures from an archive of over 4000 images and multiple tags | livre | – | SEM_CHECK | [abrir](https://waifu.im/docs) |
-|  | **Trace Moe** | A useful tool to get the exact scene of an anime from a screenshot | livre | – | SEM_CHECK | [abrir](https://soruly.github.io/trace.moe-api/#/) |
-|  | **Studio Ghibli** | Resources from Studio Ghibli films | livre | – | SEM_CHECK | [abrir](https://ghibliapi.vercel.app) |
-|  | **One Piece** | One Piece characters, devil fruits, bounties, ships, islands and crews, with an OpenAPI spec | livre | – | SEM_CHECK | [abrir](https://www.onepieceapi.com/documentation) |
-|  | **MangaUpdates** | Manga database: series, releases, groups and reading lists | livre | – | SEM_CHECK | [abrir](https://api.mangaupdates.com/) |
-|  | **FillerLists** | Filler, mixed and canon labels for every episode of 13 long anime (JSON and CSV) | livre | – | SEM_CHECK | [abrir](https://fillerlists.com/data) |
-|  | **Catboy** | Neko images, funny GIFs & more | livre | – | SEM_CHECK | [abrir](https://catboys.com/api) |
-|  | **AnimeNewsNetwork** | Anime industry news | livre | – | SEM_CHECK | [abrir](https://www.animenewsnetwork.com/encyclopedia/api.php) |
-|  | **AnimeFacts** | Anime Facts (over 100+) | livre | – | SEM_CHECK | [abrir](https://chandan-02.github.io/anime-facts-rest-api/) |
+|  | **Waifu.pics** | Image sharing platform for anime images | livre | http 206 | VERIFICADA | [abrir](https://waifu.pics/docs) |
+|  | **Waifu.im** | Get waifu pictures from an archive of over 4000 images and multiple tags | livre | http 404 | URL_BASE | [abrir](https://waifu.im/docs) |
+|  | **Trace Moe** | A useful tool to get the exact scene of an anime from a screenshot | livre | http 206 | VERIFICADA | [abrir](https://soruly.github.io/trace.moe-api/#/) |
+|  | **Studio Ghibli** | Resources from Studio Ghibli films | livre | http 206 | VERIFICADA | [abrir](https://ghibliapi.vercel.app) |
+|  | **One Piece** | One Piece characters, devil fruits, bounties, ships, islands and crews, with an OpenAPI spec | livre | http 206 | VERIFICADA | [abrir](https://www.onepieceapi.com/documentation) |
+|  | **MangaUpdates** | Manga database: series, releases, groups and reading lists | livre | http 206 | VERIFICADA | [abrir](https://api.mangaupdates.com/) |
+|  | **FillerLists** | Filler, mixed and canon labels for every episode of 13 long anime (JSON and CSV) | livre | http 200 | VERIFICADA | [abrir](https://fillerlists.com/data) |
+|  | **Catboy** | Neko images, funny GIFs & more | livre | http 200 | VERIFICADA | [abrir](https://catboys.com/api) |
+|  | **AnimeNewsNetwork** | Anime industry news | livre | http 200 | VERIFICADA | [abrir](https://www.animenewsnetwork.com/encyclopedia/api.php) |
+|  | **AnimeFacts** | Anime Facts (over 100+) | livre | http 206 | VERIFICADA | [abrir](https://chandan-02.github.io/anime-facts-rest-api/) |
 |  | **AniBG** | Anime background images without characters, searchable by place and time of day | livre | – | NOVA | [abrir](https://anibg.com/developers/) |
-|  | **The Board Game Database** | Board games in 7 languages: players, play time, designers, publishers, awards and rules | livre | – | SEM_CHECK | [abrir](https://docs.theboardgamedb.com/) |
+|  | **The Board Game Database** | Board games in 7 languages: players, play time, designers, publishers, awards and rules | livre | http 200 | VERIFICADA | [abrir](https://docs.theboardgamedb.com/) |
 |  | **VedIntel™ AstroAPI** | Vedic astrology computation — birth charts, dashas, panchang, AI narratives | chave | – | SEM_CHECK | [abrir](https://vedintelastroapi.com/docs) |
 |  | **Udemy(instructor)** | API for instructors on Udemy | chave | – | SEM_CHECK | [abrir](https://www.udemy.com/developers/instructor/) |
 |  | **FavQs.com** | FavQs allows you to collect, discover and share your favorite quotes | chave | – | SEM_CHECK | [abrir](https://favqs.com/api) |
@@ -197,10 +197,10 @@
 |  | **Clash of Clans** | Clash of Clans Game Information | chave | – | SEM_CHECK | [abrir](https://developer.clashofclans.com) |
 |  | **Brawl Stars** | Brawl Stars Game Information | chave | – | SEM_CHECK | [abrir](https://developer.brawlstars.com) |
 |  | **API Skins** | CS2 skin prices across marketplaces, buy orders, sales, item data, inventories and a 3D skin viewer | chave | – | NOVA | [abrir](https://apiskins.com/api-docs) |
-|  | **Danbooru Anime** | Thousands of anime artist database to find good anime art | chave | – | SEM_CHECK | [abrir](https://danbooru.donmai.us/wiki_pages/help:api) |
-|  | **AniDB** | Anime Database | chave | – | SEM_CHECK | [abrir](https://wiki.anidb.net/HTTP_API_Definition) |
-|  | **Master Setter** | Pokémon TCG cards and sets in 14 languages, with every printing and variant | chave | – | SEM_CHECK | [abrir](https://api.master-setter.com) |
-|  | **Green Screen Memes** | Search 2,000+ green screen meme video clips, most with sound, new clips daily | chave | – | SEM_CHECK | [abrir](https://api.greenscreenmemes.app/docs) |
+|  | **Danbooru Anime** | Thousands of anime artist database to find good anime art | chave | http 403 | BLOQUEADA | [abrir](https://danbooru.donmai.us/wiki_pages/help:api) |
+|  | **AniDB** | Anime Database | chave | http 403 | BLOQUEADA | [abrir](https://wiki.anidb.net/HTTP_API_Definition) |
+|  | **Master Setter** | Pokémon TCG cards and sets in 14 languages, with every printing and variant | chave | http 206 | VERIFICADA | [abrir](https://api.master-setter.com) |
+|  | **Green Screen Memes** | Search 2,000+ green screen meme video clips, most with sound, new clips daily | chave | http 200 | VERIFICADA | [abrir](https://api.greenscreenmemes.app/docs) |
 |  | **Game Data API** | This API serves as a robust backend for aggregating game data by merging metadata from Steam with download links from th… | desconhecida | 25 | SEM_CHECK | [abrir](https://fitgirlapi.onrender.com) |
 |  | **weBump** | Connect games to nearby players' profiles, small saves and recent visitors with consent | oauth | – | SEM_CHECK | [abrir](https://developer.webump.app/) |
 |  | **SpaceTradersAPI** | A playable inter-galactic space trading MMOAPI | oauth | – | SEM_CHECK | [abrir](https://spacetraders.io?rel=pub-apis) |
@@ -209,7 +209,7 @@
 |  | **Lichess** | Access to all data of users, games, puzzles and etc on Lichess | oauth | – | SEM_CHECK | [abrir](https://lichess.org/api) |
 |  | **Eve Online** | Third-Party Developer Documentation | oauth | – | SEM_CHECK | [abrir](https://esi.evetech.net/ui) |
 |  | **Battle.net** | Diablo III, Hearthstone, StarCraft II and World of Warcraft game data APIs | oauth | – | SEM_CHECK | [abrir](https://develop.battle.net/documentation/guides/getting-started) |
-|  | **MyAnimeList** | Anime and Manga Database and Community | oauth | – | SEM_CHECK | [abrir](https://myanimelist.net/clubs.php?cid=13727) |
-|  | **Kitsu** | Anime discovery platform | oauth | – | SEM_CHECK | [abrir](https://kitsu.docs.apiary.io/) |
-|  | **AniAPI** | Anime discovery, streaming & syncing with trackers | oauth | – | SEM_CHECK | [abrir](https://aniapi.com/docs/) |
+|  | **MyAnimeList** | Anime and Manga Database and Community | oauth | http 206 | VERIFICADA | [abrir](https://myanimelist.net/clubs.php?cid=13727) |
+|  | **Kitsu** | Anime discovery platform | oauth | http 403 | BLOQUEADA | [abrir](https://kitsu.docs.apiary.io/) |
+|  | **AniAPI** | Anime discovery, streaming & syncing with trackers | oauth | http 200 | VERIFICADA | [abrir](https://aniapi.com/docs/) |
 |  | **AniPub API** | AniPub API provides comprehensive metadata on anime, including streaming links, character details, and MAL integration… | desconhecida | 25 | SEM_CHECK | [abrir](https://api.anipub.xyz/) |

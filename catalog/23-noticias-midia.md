@@ -1,6 +1,6 @@
 # Notícias & Mídia
 
-35 APIs · atualizado em 21/12/2026 09:32
+35 APIs · atualizado em 21/12/2026 09:39
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|

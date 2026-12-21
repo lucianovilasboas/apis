@@ -1,6 +1,6 @@
 # Ciência & Educação
 
-123 APIs · atualizado em 21/12/2026 09:32
+123 APIs · atualizado em 21/12/2026 09:39
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -13,7 +13,7 @@
 | ⭐ | **Free Dictionary** | Definitions, phonetics, pronunciations, parts of speech, examples, synonyms | livre | 95 | VERIFICADA | [abrir](https://dictionaryapi.dev/) |
 | ⭐ | **Crossref** | The Crossref REST API allows users to search and retrieve metadata for scholarly works, including DOIs, ISSNs, and funde… | desconhecida | 95 | VERIFICADA | [abrir](http://api.crossref.org/swagger-ui/index.html) |
 | ⭐ | **NASA InSight** | Mars weather data from InSight lander | chave | 85 | VERIFICADA | [abrir](https://api.nasa.gov/) |
-| ⭐ | **arXiv** | Curated research-sharing platform: physics, mathematics, quantitative finance, and economics | livre | – | SEM_CHECK | [abrir](https://info.arxiv.org/help/api/user-manual.html) |
+| ⭐ | **arXiv** | Curated research-sharing platform: physics, mathematics, quantitative finance, and economics | livre | http 200 | SEM_CHECK | [abrir](https://info.arxiv.org/help/api/user-manual.html) |
 |  | **Sovereign Logos** | Septuagint, KJV with Apocrypha, Geneva and WEB Bible text with citation links | livre | 90 | VERIFICADA | [abrir](https://sovereignlogos.com/developers) |
 |  | **TLE** | Satellite information | livre | 89 | VERIFICADA | [abrir](https://tle.ivanstanojevic.me/#/docs) |
 |  | **isEven (humor)** | Check if a number is even | livre | 90 | VERIFICADA | [abrir](https://isevenapi.xyz/) |
@@ -41,7 +41,7 @@
 |  | **SHARE** | A free, open, dataset about research and scholarly activities | livre | – | SEM_CHECK | [abrir](https://share.osf.io/api/v2/) |
 |  | **Semantic Scholar** | Academic search engine for papers, authors, and citations | livre | – | SEM_CHECK | [abrir](https://api.semanticscholar.org/) |
 |  | **DataCite** | Search and retrieve DOI metadata for research datasets and publications | livre | – | SEM_CHECK | [abrir](https://support.datacite.org/docs/rest-api) |
-|  | **Quran Cloud** | A RESTful Quran API to retrieve an Ayah, Surah, Juz or the entire Holy Quran | livre | – | SEM_CHECK | [abrir](https://alquran.cloud/api) |
+|  | **Quran Cloud** | A RESTful Quran API to retrieve an Ayah, Surah, Juz or the entire Holy Quran | livre | http 200 | VERIFICADA | [abrir](https://alquran.cloud/api) |
 |  | **CodeCogs** | Render LaTeX equations in PNG, GIF, SVG, EMF, PDF, JSON, or download formats with styling options | livre | – | SEM_CHECK | [abrir](https://editor.codecogs.com/docs/4-LaTeX_rendering.php) |
 |  | **Numbers API** | The Numbers API provides interesting facts about numbers covering trivia, math, dates, and years. Users can easily acces… | desconhecida | 25 | SEM_CHECK | [abrir](http://numbersapi.com/#random/math) |
 |  | **xMath** | Random mathematical expressions | livre | – | SEM_CHECK | [abrir](https://x-math.herokuapp.com/) |
@@ -84,25 +84,25 @@
 |  | **Random Lexicon** | Random words and definitions using optional filters | livre | – | SEM_CHECK | [abrir](https://randomlexicon.com/api-reference) |
 |  | **Open Dictionary** | English definitions, IPA, audio, etymologies and translations from Wiktionary | livre | – | SEM_CHECK | [abrir](https://opendictionary.dev/docs/) |
 |  | **Indonesia Dictionary** | Indonesia dictionary many words | livre | – | SEM_CHECK | [abrir](https://new-kbbi-api.herokuapp.com/) |
-|  | **Wolne Lektury** | API for obtaining information about e-books available on the WolneLektury.pl website | livre | – | SEM_CHECK | [abrir](https://wolnelektury.pl/api/) |
-|  | **Wizard World** | Get information from the Harry Potter universe | livre | – | SEM_CHECK | [abrir](https://wizard-world-api.herokuapp.com/swagger/index.html) |
-|  | **Urantia Papers** | Full-text + semantic search across the Urantia Papers, with audio narration, entities, translations | livre | – | SEM_CHECK | [abrir](https://urantia.dev) |
-|  | **Thirukkural** | 1330 Thirukkural poems and explanation in Tamil and English | livre | – | SEM_CHECK | [abrir](https://api-thirukkural.web.app/) |
-|  | **Runyankole Bible** | Free REST API for the Runyankore-Rukiga Bible — 66 books, 31106 verses | livre | – | SEM_CHECK | [abrir](https://runyankole-bible-api.vercel.app) |
+|  | **Wolne Lektury** | API for obtaining information about e-books available on the WolneLektury.pl website | livre | http 200 | VERIFICADA | [abrir](https://wolnelektury.pl/api/) |
+|  | **Wizard World** | Get information from the Harry Potter universe | livre | http 200 | VERIFICADA | [abrir](https://wizard-world-api.herokuapp.com/swagger/index.html) |
+|  | **Urantia Papers** | Full-text + semantic search across the Urantia Papers, with audio narration, entities, translations | livre | http 200 | VERIFICADA | [abrir](https://urantia.dev) |
+|  | **Thirukkural** | 1330 Thirukkural poems and explanation in Tamil and English | livre | http 206 | VERIFICADA | [abrir](https://api-thirukkural.web.app/) |
+|  | **Runyankole Bible** | Free REST API for the Runyankore-Rukiga Bible — 66 books, 31106 verses | livre | http 206 | VERIFICADA | [abrir](https://runyankole-bible-api.vercel.app) |
 |  | **Marathi Shabdakosh** | Bidirectional English-Marathi dictionary with word translations | livre | – | NOVA | [abrir](https://bitwisebro.github.io/Marathi-Shabdakosh/) |
-|  | **QuranEnc** | Multilingual Quran verse translations, explanations, and audio | livre | – | SEM_CHECK | [abrir](https://quranenc.com/en/home/api) |
-|  | **Quran** | RESTful Quran API with multiple languages | livre | – | SEM_CHECK | [abrir](https://quran.api-docs.io/) |
-|  | **Penguin Publishing** | Books, book covers and related data | livre | – | SEM_CHECK | [abrir](http://www.penguinrandomhouse.biz/webservices/rest/) |
-|  | **OpenQuran** | Free AI search that returns Quran surah and verse references from a plain-language query | livre | – | SEM_CHECK | [abrir](https://openquran.app/en/developers) |
-|  | **KDP Intelligence** | KDP niche demand scores, competition analysis and revenue estimates | livre | – | SEM_CHECK | [abrir](https://kdp-intelligence-api.vercel.app/docs) |
-|  | **Greenlit Books** | Catalog of practical AI books with search, series, glossary and a claim ledger | livre | – | SEM_CHECK | [abrir](https://greenlitbooks.com/developers) |
-|  | **Greek Mythology** | Greek gods, monsters, heroes, places and Spartan customs, with ancient source citations | livre | – | SEM_CHECK | [abrir](https://acenes-of-sparta.pages.dev/api/) |
+|  | **QuranEnc** | Multilingual Quran verse translations, explanations, and audio | livre | http 200 | VERIFICADA | [abrir](https://quranenc.com/en/home/api) |
+|  | **Quran** | RESTful Quran API with multiple languages | livre | http 206 | VERIFICADA | [abrir](https://quran.api-docs.io/) |
+|  | **Penguin Publishing** | Books, book covers and related data | livre | http 206 | VERIFICADA | [abrir](http://www.penguinrandomhouse.biz/webservices/rest/) |
+|  | **OpenQuran** | Free AI search that returns Quran surah and verse references from a plain-language query | livre | http 206 | VERIFICADA | [abrir](https://openquran.app/en/developers) |
+|  | **KDP Intelligence** | KDP niche demand scores, competition analysis and revenue estimates | livre | http 404 | URL_BASE | [abrir](https://kdp-intelligence-api.vercel.app/docs) |
+|  | **Greenlit Books** | Catalog of practical AI books with search, series, glossary and a claim ledger | livre | http 206 | VERIFICADA | [abrir](https://greenlitbooks.com/developers) |
+|  | **Greek Mythology** | Greek gods, monsters, heroes, places and Spartan customs, with ancient source citations | livre | http 200 | VERIFICADA | [abrir](https://acenes-of-sparta.pages.dev/api/) |
 |  | **British National Bibliography** | Books | livre | – | SEM_CHECK | [abrir](http://bnb.data.bl.uk/) |
-|  | **Bible-api** | Free Bible API with multiple languages | livre | – | SEM_CHECK | [abrir](https://bible-api.com/) |
-|  | **Bhagavad Gita telugu** | Bhagavad Gita API in telugu and odia languages | livre | – | SEM_CHECK | [abrir](https://gita-api.vercel.app) |
+|  | **Bible-api** | Free Bible API with multiple languages | livre | http 200 | VERIFICADA | [abrir](https://bible-api.com/) |
+|  | **Bhagavad Gita telugu** | Bhagavad Gita API in telugu and odia languages | livre | http 200 | VERIFICADA | [abrir](https://gita-api.vercel.app) |
 |  | **Bayan Al-Islam** | Multilingual educational content and resources about Islam | livre | – | NOVA | [abrir](https://www.byenah.com/swagger/index.html) |
-|  | **Bayan** | Arabic Islamic encyclopedia: hadith with grades and takhrij, Quran with tafsir, narrators | livre | – | SEM_CHECK | [abrir](https://bayan.alwa7i.com/api) |
-|  | **Yajurveda** | Madhyandina Vajasaneyi Samhita in Sanskrit by adhyaya and mantra | livre | – | SEM_CHECK | [abrir](https://vedicscriptures.github.io/docs/yajurveda/) |
+|  | **Bayan** | Arabic Islamic encyclopedia: hadith with grades and takhrij, Quran with tafsir, narrators | livre | http 200 | VERIFICADA | [abrir](https://bayan.alwa7i.com/api) |
+|  | **Yajurveda** | Madhyandina Vajasaneyi Samhita in Sanskrit by adhyaya and mantra | livre | http 206 | VERIFICADA | [abrir](https://vedicscriptures.github.io/docs/yajurveda/) |
 |  | **Al Montaka** | Islamic research content, subject categories, metadata, and filters | livre | – | NOVA | [abrir](https://content.mofeed.org/Api/api-documentation) |
 |  | **OrbitalWiki** | Catalog of 16,000+ satellites merging CelesTrak, GCAT, Wikidata; free tier included | chave | – | SEM_CHECK | [abrir](https://orbitalwiki.com/developers) |
 |  | **Open Ephemeris** | Sub-arcsecond planetary positions, natal charts, transits, and Human Design from NASA JPL DE440 | chave | – | SEM_CHECK | [abrir](https://openephemeris.com/docs) |
@@ -118,12 +118,12 @@
 |  | **Merriam-Webster** | Dictionary and Thesaurus Data | chave | – | SEM_CHECK | [abrir](https://dictionaryapi.com/) |
 |  | **Lingua Robot** | Word definitions, pronunciations, synonyms, antonyms and others | chave | – | SEM_CHECK | [abrir](https://www.linguarobot.io) |
 |  | **Collins** | Bilingual Dictionary and Thesaurus Data | chave | – | SEM_CHECK | [abrir](https://api.collinsdictionary.com/api/v1/documentation/html/) |
-|  | **The Bible** | Everything you need from the Bible in one discoverable place | chave | – | SEM_CHECK | [abrir](https://docs.api.bible) |
+|  | **The Bible** | Everything you need from the Bible in one discoverable place | chave | http 206 | VERIFICADA | [abrir](https://docs.api.bible) |
 |  | **IslamHouse** | Multilingual Islamic books, articles, fatwas, audio, and video | chave | – | NOVA | [abrir](https://developers.islamhouse.com/) |
 |  | **Global Quran** | Quran text with translations in many languages, tafsir and audio recitations | chave | – | NOVA | [abrir](https://docs.globalquran.com) |
-|  | **Bible Verse** | Bible text by reference in 1,000+ translations and 250+ languages, as JSON or plain text | chave | – | SEM_CHECK | [abrir](https://bibleverse-api.com/docs/) |
-|  | **Bhagavad Gita** | Open Source Shrimad Bhagavad Gita API including 21+ authors translation in Sanskrit/English/Hindi | chave | – | SEM_CHECK | [abrir](https://docs.bhagavadgitaapi.in) |
-|  | **Amanah Sunnah** | Semantic search across Quran, Hadith, Tafsir & 18K+ Rijal narrators | chave | – | SEM_CHECK | [abrir](https://sunnah.amanahagent.cloud/developers) |
+|  | **Bible Verse** | Bible text by reference in 1,000+ translations and 250+ languages, as JSON or plain text | chave | http 200 | VERIFICADA | [abrir](https://bibleverse-api.com/docs/) |
+|  | **Bhagavad Gita** | Open Source Shrimad Bhagavad Gita API including 21+ authors translation in Sanskrit/English/Hindi | chave | http 200 | VERIFICADA | [abrir](https://docs.bhagavadgitaapi.in) |
+|  | **Amanah Sunnah** | Semantic search across Quran, Hadith, Tafsir & 18K+ Rijal narrators | chave | http 200 | VERIFICADA | [abrir](https://sunnah.amanahagent.cloud/developers) |
 |  | **A Bíblia Digital** | Do not worry about managing the multiple versions of the Bible | chave | – | SEM_CHECK | [abrir](https://www.abibliadigital.com.br/en) |
 |  | **NASA ADS** | NASA Astrophysics Data System | oauth | – | SEM_CHECK | [abrir](https://ui.adsabs.harvard.edu/help/api/api-docs.html) |
-|  | **Ganjoor** | Classic Persian poetry works including access to related manuscripts, recitations and music tracks | oauth | – | SEM_CHECK | [abrir](https://api.ganjoor.net) |
+|  | **Ganjoor** | Classic Persian poetry works including access to related manuscripts, recitations and music tracks | oauth | http 200 | VERIFICADA | [abrir](https://api.ganjoor.net) |

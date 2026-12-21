@@ -1,6 +1,6 @@
 # Imagens, Vídeo & Design
 
-149 APIs · atualizado em 21/12/2026 09:32
+149 APIs · atualizado em 21/12/2026 09:39
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -10,7 +10,7 @@
 | ⭐ | **The Color API** | Convert and generate color schemes | livre | 95 | VERIFICADA | [abrir](https://www.thecolorapi.com) |
 | ⭐ | **STAPI** | Information on all things Star Trek | livre | 95 | VERIFICADA | [abrir](http://stapi.co) |
 | ⭐ | **An API of Ice And Fire** | Game Of Thrones API | livre | 95 | VERIFICADA | [abrir](https://anapioficeandfire.com/) |
-| ⭐ | **TMDb** | Community-based movie data | chave | – | SEM_CHECK | [abrir](https://www.themoviedb.org/documentation/api) |
+| ⭐ | **TMDb** | Community-based movie data | chave | http 403 | SEM_CHECK | [abrir](https://www.themoviedb.org/documentation/api) |
 |  | **Art Institute of Chicago** | Art | livre | 78 | VERIFICADA | [abrir](https://api.artic.edu/docs/) |
 |  | **Homepage Screenshot API** | This API provides fast and efficient screenshots of specified web pages. Users can request screenshots for various dates… | desconhecida | 95 | VERIFICADA | [abrir](https://screenshotof.com) |
 |  | **Nebulum Mars Rovers API** | Access real-time photos taken by Mars rovers Perseverance and Curiosity through NASA missions. Developers can retrieve i… | desconhecida | 95 | VERIFICADA | [abrir](https://rovers.nebulum.one/) |
@@ -36,7 +36,7 @@
 |  | **Shotstack** | Cloud video editing API to create and render videos programmatically | chave | – | SEM_CHECK | [abrir](https://shotstack.io/) |
 |  | **Sirv** | Image management solutions like optimization, manipulation, hosting | chave | – | SEM_CHECK | [abrir](https://apidocs.sirv.com/) |
 |  | **RemoveZero** | Server-side AI background removal API with e-commerce presets, defringe, and sticker outlines | chave | – | SEM_CHECK | [abrir](https://removezero.com/api-docs) |
-|  | **Word Cloud** | Easily create word clouds | chave | – | SEM_CHECK | [abrir](https://wordcloudapi.com/) |
+|  | **Word Cloud** | Easily create word clouds | chave | http 206 | VERIFICADA | [abrir](https://wordcloudapi.com/) |
 |  | **YouTube** | Add YouTube functionality to your sites and apps | oauth | 25 | SEM_CHECK | [abrir](https://developers.google.com/youtube/) |
 |  | **Video to Markdown** | Turn a YouTube URL into a markdown thumbnail image link | livre | – | SEM_CHECK | [abrir](https://video-to-markdown.com/api) |
 |  | **snapWONDERS** | Photo and video forensic analysis, steganography and media format conversion | chave | – | SEM_CHECK | [abrir](https://snapwonders.com/developers) |
@@ -68,24 +68,24 @@
 |  | **isGenAI** | Check images, URLs and text for C2PA Content Credentials, AI labels and saved prompts | livre | – | SEM_CHECK | [abrir](https://isgenai.com/api) |
 |  | **Imsea** | Free image search | livre | – | SEM_CHECK | [abrir](https://imsea.herokuapp.com/) |
 |  | **Screenshotlayer** | URL to screenshot | livre | – | SEM_CHECK | [abrir](https://screenshotlayer.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers) |
-|  | **raFont** | 1,500+ free downloadable fonts with categories, tags and preview images | livre | – | SEM_CHECK | [abrir](https://rafont.com/api-docs) |
+|  | **raFont** | 1,500+ free downloadable fonts with categories, tags and preview images | livre | http 200 | VERIFICADA | [abrir](https://rafont.com/api-docs) |
 |  | **Pixel Encounter** | SVG Icon Generator | livre | – | SEM_CHECK | [abrir](https://pixelencounter.com/api) |
-|  | **PickShade** | Convert colors, check WCAG and APCA contrast, build palettes, gradients and tokens | livre | – | SEM_CHECK | [abrir](https://pickshade.com/api) |
-|  | **pic2svg** | Trace raster images to SVG with a free daily allowance | livre | – | SEM_CHECK | [abrir](https://pic2svg.com/mcp/) |
-|  | **PHP-Noise** | Noise Background Image Generator | livre | – | SEM_CHECK | [abrir](https://php-noise.com/) |
-|  | **Paint Color HQ** | Closest real paint colors across 13 brands for any hex value, scored with CIEDE2000 | livre | – | SEM_CHECK | [abrir](https://www.paintcolorhq.com/api) |
-|  | **Lordicon** | Icons with predone Animations | livre | – | SEM_CHECK | [abrir](https://lordicon.com/) |
-|  | **Internet Aesthetics** | 168 named visual styles with palettes, fonts, rules and credited references to real websites | livre | – | SEM_CHECK | [abrir](https://internetaesthetics.com/agents/#files) |
-|  | **Icons8** | Icons (find "search icon" hyperlink in page) | livre | – | SEM_CHECK | [abrir](https://img.icons8.com/) |
-|  | **Iconify** | Search and fetch SVG icons from 200+ open source icon sets | livre | – | SEM_CHECK | [abrir](https://iconify.design/docs/api/) |
-|  | **Icon Horse** | Favicons for any website, with fallbacks | livre | – | SEM_CHECK | [abrir](https://icon.horse) |
-|  | **Face Shape Guide Lookup** | Read-only lookup for published face-shape guide records | livre | – | SEM_CHECK | [abrir](https://myfaceshapechart.com/openapi.json) |
-|  | **DummyImg** | Generate placeholder images of any size with custom text, colors, fonts and formats | livre | – | SEM_CHECK | [abrir](https://www.dummyimg.in/) |
-|  | **DummyImage** | Generate placeholder images with custom size, colors and text | livre | – | SEM_CHECK | [abrir](https://dummyimage.com/) |
-|  | **ColourLovers** | Get various patterns, palettes and images | livre | – | SEM_CHECK | [abrir](http://www.colourlovers.com/api) |
-|  | **Colormind** | Color scheme generator | livre | – | SEM_CHECK | [abrir](http://colormind.io/api-access/) |
-|  | **ColorID** | Closest paint colors to any hex across 35 brands and RAL, plus search by color name or code | livre | – | SEM_CHECK | [abrir](https://colorid.org/api/) |
-|  | **3DTexel** | Search free CC0 PBR materials, HDRIs, decals and 3D models for games | livre | – | SEM_CHECK | [abrir](https://3dtexel.com/developers/#public-api) |
+|  | **PickShade** | Convert colors, check WCAG and APCA contrast, build palettes, gradients and tokens | livre | http 200 | VERIFICADA | [abrir](https://pickshade.com/api) |
+|  | **pic2svg** | Trace raster images to SVG with a free daily allowance | livre | http 206 | VERIFICADA | [abrir](https://pic2svg.com/mcp/) |
+|  | **PHP-Noise** | Noise Background Image Generator | livre | http 206 | VERIFICADA | [abrir](https://php-noise.com/) |
+|  | **Paint Color HQ** | Closest real paint colors across 13 brands for any hex value, scored with CIEDE2000 | livre | http 206 | VERIFICADA | [abrir](https://www.paintcolorhq.com/api) |
+|  | **Lordicon** | Icons with predone Animations | livre | http 200 | VERIFICADA | [abrir](https://lordicon.com/) |
+|  | **Internet Aesthetics** | 168 named visual styles with palettes, fonts, rules and credited references to real websites | livre | http 200 | VERIFICADA | [abrir](https://internetaesthetics.com/agents/#files) |
+|  | **Icons8** | Icons (find "search icon" hyperlink in page) | livre | http 200 | VERIFICADA | [abrir](https://img.icons8.com/) |
+|  | **Iconify** | Search and fetch SVG icons from 200+ open source icon sets | livre | http 206 | VERIFICADA | [abrir](https://iconify.design/docs/api/) |
+|  | **Icon Horse** | Favicons for any website, with fallbacks | livre | http 206 | VERIFICADA | [abrir](https://icon.horse) |
+|  | **Face Shape Guide Lookup** | Read-only lookup for published face-shape guide records | livre | http 200 | VERIFICADA | [abrir](https://myfaceshapechart.com/openapi.json) |
+|  | **DummyImg** | Generate placeholder images of any size with custom text, colors, fonts and formats | livre | http 200 | VERIFICADA | [abrir](https://www.dummyimg.in/) |
+|  | **DummyImage** | Generate placeholder images with custom size, colors and text | livre | http 200 | VERIFICADA | [abrir](https://dummyimage.com/) |
+|  | **ColourLovers** | Get various patterns, palettes and images | livre | http 403 | BLOQUEADA | [abrir](http://www.colourlovers.com/api) |
+|  | **Colormind** | Color scheme generator | livre | http 206 | VERIFICADA | [abrir](http://colormind.io/api-access/) |
+|  | **ColorID** | Closest paint colors to any hex across 35 brands and RAL, plus search by color name or code | livre | http 200 | VERIFICADA | [abrir](https://colorid.org/api/) |
+|  | **3DTexel** | Search free CC0 PBR materials, HDRIs, decals and 3D models for games | livre | http 200 | VERIFICADA | [abrir](https://3dtexel.com/developers/#public-api) |
 |  | **Watchmode** | API for finding out the streaming availability of movies & shows | chave | – | SEM_CHECK | [abrir](https://api.watchmode.com/) |
 |  | **VidWords** | YouTube transcripts and subtitles as TXT, SRT, VTT or DOCX, plus AI video analysis | chave | – | SEM_CHECK | [abrir](https://vidwords.com/api-docs) |
 |  | **Vertov** | List and upload workspace videos, get share links, and subscribe to video events | chave | – | SEM_CHECK | [abrir](https://vertov.app/docs/api) |
@@ -131,18 +131,18 @@
 |  | **CheetahO** | Photo optimization and resize | chave | – | SEM_CHECK | [abrir](https://cheetaho.com/docs/getting-started/) |
 |  | **APITemplate.io** | Dynamically generate images and PDFs from templates with a simple API | chave | – | SEM_CHECK | [abrir](https://apitemplate.io) |
 |  | **AI GIF Maker** | Turn text into animated GIFs with AI GIF Maker | chave | – | SEM_CHECK | [abrir](https://aigifmaker.readthedocs.io/en/latest/) |
-|  | **Image Upload** | Image Optimization | chave | – | SEM_CHECK | [abrir](https://apilayer.com/developers/suite) |
-|  | **RankFabrik Captions** | Extract transcripts and captions from YouTube videos | chave | – | SEM_CHECK | [abrir](https://rankfabrik.com/produits/transcription) |
-|  | **Text-till-Kladdesign** | AI fashion design generator — transform Swedish text into clothing concepts | chave | – | SEM_CHECK | [abrir](https://text-till-klad-design.gracestack.se/api/v1/openapi.json) |
-|  | **UpRes** | AI image upscaling to 8K with 18 models (Real-ESRGAN, SeedVR2, AuraSR) | chave | – | SEM_CHECK | [abrir](https://upres.ai/docs/api) |
-|  | **Thisispaper** | Curated architecture, design, photography and art projects with visual-similarity and taste metadata | chave | – | SEM_CHECK | [abrir](https://www.thisispaper.com/intelligence/api-docs) |
-|  | **Rijksmuseum** | RijksMuseum Data | chave | – | SEM_CHECK | [abrir](https://data.rijksmuseum.nl/) |
-|  | **Iconfinder** | Icons | chave | – | SEM_CHECK | [abrir](https://developer.iconfinder.com) |
-|  | **Europeana** | European Museum and Galleries content | chave | – | SEM_CHECK | [abrir](https://pro.europeana.eu/resources/apis/search) |
-|  | **Drint** | 3D packaging mockups and print-ready dielines (FEFCO, ECMA) at any size | chave | – | SEM_CHECK | [abrir](https://drint.io/developers) |
-|  | **Cooper Hewitt** | Smithsonian Design Museum | chave | – | SEM_CHECK | [abrir](https://collection.cooperhewitt.org/api) |
+|  | **Image Upload** | Image Optimization | chave | http 200 | VERIFICADA | [abrir](https://apilayer.com/developers/suite) |
+|  | **RankFabrik Captions** | Extract transcripts and captions from YouTube videos | chave | http 200 | VERIFICADA | [abrir](https://rankfabrik.com/produits/transcription) |
+|  | **Text-till-Kladdesign** | AI fashion design generator — transform Swedish text into clothing concepts | chave | http 200 | VERIFICADA | [abrir](https://text-till-klad-design.gracestack.se/api/v1/openapi.json) |
+|  | **UpRes** | AI image upscaling to 8K with 18 models (Real-ESRGAN, SeedVR2, AuraSR) | chave | http 206 | VERIFICADA | [abrir](https://upres.ai/docs/api) |
+|  | **Thisispaper** | Curated architecture, design, photography and art projects with visual-similarity and taste metadata | chave | http 200 | VERIFICADA | [abrir](https://www.thisispaper.com/intelligence/api-docs) |
+|  | **Rijksmuseum** | RijksMuseum Data | chave | http 206 | VERIFICADA | [abrir](https://data.rijksmuseum.nl/) |
+|  | **Iconfinder** | Icons | chave | http 200 | VERIFICADA | [abrir](https://developer.iconfinder.com) |
+|  | **Europeana** | European Museum and Galleries content | chave | http 403 | BLOQUEADA | [abrir](https://pro.europeana.eu/resources/apis/search) |
+|  | **Drint** | 3D packaging mockups and print-ready dielines (FEFCO, ECMA) at any size | chave | http 200 | VERIFICADA | [abrir](https://drint.io/developers) |
+|  | **Cooper Hewitt** | Smithsonian Design Museum | chave | http 403 | BLOQUEADA | [abrir](https://collection.cooperhewitt.org/api) |
 |  | **Améthyste** | Generate images for Discord users | chave | – | SEM_CHECK | [abrir](https://api.amethyste.moe/) |
-|  | **JamFrame** | Fill your design templates with data to render images, carousels, PDFs and MP4 videos | chave | – | SEM_CHECK | [abrir](https://jamframe.com/docs/api/) |
+|  | **JamFrame** | Fill your design templates with data to render images, carousels, PDFs and MP4 videos | chave | http 200 | VERIFICADA | [abrir](https://jamframe.com/docs/api/) |
 |  | **Vimeo** | Vimeo Developer API | oauth | – | SEM_CHECK | [abrir](https://developer.vimeo.com/) |
 |  | **Dailymotion** | Dailymotion Developer API | oauth | – | SEM_CHECK | [abrir](https://developer.dailymotion.com/) |
 |  | **Webdam** | Images | oauth | – | SEM_CHECK | [abrir](https://www.damsuccess.com/hc/en-us/articles/202134055-REST-API) |
@@ -151,5 +151,5 @@
 |  | **Gfycat** | Jiffier GIFs | oauth | – | SEM_CHECK | [abrir](https://developers.gfycat.com/api/) |
 |  | **Getty Images** | Build applications using the world's most powerful imagery | oauth | – | SEM_CHECK | [abrir](http://developers.gettyimages.com/en/) |
 |  | **Flickr** | Flickr Services | oauth | – | SEM_CHECK | [abrir](https://www.flickr.com/services/api/) |
-|  | **Noun Project** | Icons | oauth | – | SEM_CHECK | [abrir](http://api.thenounproject.com/index.html) |
-|  | **Dribbble** | Discover the world’s top designers & creatives | oauth | – | SEM_CHECK | [abrir](https://developer.dribbble.com) |
+|  | **Noun Project** | Icons | oauth | http 206 | VERIFICADA | [abrir](http://api.thenounproject.com/index.html) |
+|  | **Dribbble** | Discover the world’s top designers & creatives | oauth | http 206 | VERIFICADA | [abrir](https://developer.dribbble.com) |

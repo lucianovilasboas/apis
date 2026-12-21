@@ -1,6 +1,6 @@
 # Documentos & Produtividade
 
-128 APIs · atualizado em 21/12/2026 09:32
+128 APIs · atualizado em 21/12/2026 09:39
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -21,16 +21,16 @@
 |  | **What's On Vegas API** | A public JSON feed of upcoming Las Vegas events and typical Strip hotel prices for event nights. The file is served as a… | desconhecida | 95 | VERIFICADA | [abrir](https://whatsonvegas.com/open-data/) |
 |  | **SameDayDesk** | Read one public page as Markdown. Five free reads per IP per day | livre | – | NOVA | [abrir](https://agents.samedaydesk.com/md/) |
 |  | **Markets Open** | Trading days, holidays and half days for 24 markets incl. China futures and Stock Connect | livre | – | NOVA | [abrir](https://marketsopen.today/datasets) |
-|  | **TodayTally** | Public holidays, prayer times, city time zones and gold, currency and fuel rates | chave | – | SEM_CHECK | [abrir](https://todaytally.com/api) |
-|  | **JIRA** | JIRA is a proprietary issue tracking product that allows bug tracking and agile project management | oauth | – | SEM_CHECK | [abrir](https://developer.atlassian.com/server/jira/platform/rest-apis/) |
+|  | **TodayTally** | Public holidays, prayer times, city time zones and gold, currency and fuel rates | chave | http 200 | VERIFICADA | [abrir](https://todaytally.com/api) |
+|  | **JIRA** | JIRA is a proprietary issue tracking product that allows bug tracking and agile project management | oauth | http 206 | VERIFICADA | [abrir](https://developer.atlassian.com/server/jira/platform/rest-apis/) |
 |  | **SFXMint API** | Free JSON API for thousands of CC0 sound effects. Search by keywords, event roles or sets and hotlink WAV/MP3 files dire… | desconhecida | 84 | VERIFICADA | [abrir](https://sfxmint.com/api/docs) |
-|  | **Kalenderblick** | Public holidays and school holidays for Germany, Austria and Switzerland as static JSON | livre | – | SEM_CHECK | [abrir](https://kalenderblick.de/api/) |
-|  | **EventCompletion** | Source-verified dates for sports events, festivals and French school holidays | livre | – | SEM_CHECK | [abrir](https://eventcompletion.com/agents) |
+|  | **Kalenderblick** | Public holidays and school holidays for Germany, Austria and Switzerland as static JSON | livre | http 206 | VERIFICADA | [abrir](https://kalenderblick.de/api/) |
+|  | **EventCompletion** | Source-verified dates for sports events, festivals and French school holidays | livre | http 200 | VERIFICADA | [abrir](https://eventcompletion.com/agents) |
 |  | **Clockify** | Clockify's REST-based API can be used to push/pull data to/from it & integrate it with other systems | chave | – | SEM_CHECK | [abrir](https://clockify.me/developers-api) |
 |  | **ClickUp** | ClickUp is a robust, cloud-based project management tool for boosting productivity | oauth | – | SEM_CHECK | [abrir](https://clickup.com/api) |
 |  | **KaijuConverter** | Convert 201+ file formats, OCR, PDF/A & exact KB compression | livre | – | SEM_CHECK | [abrir](https://kaijuconverter.com/api-docs) |
 |  | **AgentPay Doc Tools** | PDF to text, RSS/Atom/JSON feeds to JSON and sitemaps to URL lists, paid per call via x402 | livre | – | SEM_CHECK | [abrir](https://agentpay-tools.agentpay-apis.workers.dev) |
-|  | **AmLichVietNam** | Vietnamese lunar calendar conversion, auspicious days, and Tử Vi / Bát Tự summaries | livre | – | SEM_CHECK | [abrir](https://amlichvietnam.vn/developers) |
+|  | **AmLichVietNam** | Vietnamese lunar calendar conversion, auspicious days, and Tử Vi / Bát Tự summaries | livre | http 206 | VERIFICADA | [abrir](https://amlichvietnam.vn/developers) |
 |  | **Zero Retention PDF** | Zero-retention HTML to PDF conversion | chave | – | SEM_CHECK | [abrir](https://xeropdf.com) |
 |  | **Webcite** | Parse documents to Markdown with OCR and verify claims against sources with citations | chave | – | SEM_CHECK | [abrir](https://webcite.co/api-docs) |
 |  | **TexToolsAI** | Convert Markdown to sanitized HTML | chave | – | SEM_CHECK | [abrir](https://texttoolsai.org) |
@@ -76,21 +76,21 @@
 |  | **Vector Express v2.0** | Free vector file converting API | livre | – | SEM_CHECK | [abrir](https://vector.express) |
 |  | **TeamSort** | Create a ranked-choice poll from a text prompt and get a shareable link | livre | – | SEM_CHECK | [abrir](https://teamsort.world/developers) |
 |  | **DocStruct** | AI extraction of invoices, receipts, bank statements & contracts into structured JSON/CSV | livre | – | SEM_CHECK | [abrir](https://docstruct.pages.dev) |
-|  | **UK Bank Holidays** | Bank holidays in England and Wales, Scotland and Northern Ireland | livre | – | SEM_CHECK | [abrir](https://www.gov.uk/bank-holidays.json) |
-|  | **The Calendar** | Public holidays for US states and 30 countries plus sports and finance calendars as static JSON | livre | – | SEM_CHECK | [abrir](https://the-calendar.net/api/) |
-|  | **SalahTable** | Islamic prayer times for 400+ cities, by day or month, with six calculation methods | livre | – | SEM_CHECK | [abrir](https://salahtable.com/prayer-times-api) |
-|  | **PublicHolidaysEU** | Public holidays for 27 European countries, 2025-2028, from primary government sources | livre | – | SEM_CHECK | [abrir](https://www.publicholidayseu.com/sources#api) |
-|  | **Non-Working Days** | Simple REST API for checking working, non-working or short days for Russia, CIS, USA and other | livre | – | SEM_CHECK | [abrir](https://isdayoff.ru) |
-|  | **Namedays Calendar** | Provides namedays for multiple countries | livre | – | SEM_CHECK | [abrir](https://nameday.abalin.net) |
-|  | **LectServe** | Protestant liturgical calendar | livre | – | SEM_CHECK | [abrir](http://www.lectserve.com) |
-|  | **Intellibook** | Appointment booking and availability API for salons and clinics | livre | – | SEM_CHECK | [abrir](https://www.intellibookai.com/docs) |
-|  | **India Public Holidays** | Official Indian public holidays for the Central government and 36 states/UTs | livre | – | SEM_CHECK | [abrir](https://calendar-api-web.vercel.app/docs) |
-|  | **HolidayExplore** | Global public holidays and bank closures | livre | – | SEM_CHECK | [abrir](https://holidayexplore.com/api-docs/) |
-|  | **Hebrew Calendar** | Convert between Gregorian and Hebrew, fetch Shabbat and Holiday times, etc | livre | – | SEM_CHECK | [abrir](https://www.hebcal.com/home/developer-apis) |
+|  | **UK Bank Holidays** | Bank holidays in England and Wales, Scotland and Northern Ireland | livre | http 206 | VERIFICADA | [abrir](https://www.gov.uk/bank-holidays.json) |
+|  | **The Calendar** | Public holidays for US states and 30 countries plus sports and finance calendars as static JSON | livre | http 206 | VERIFICADA | [abrir](https://the-calendar.net/api/) |
+|  | **SalahTable** | Islamic prayer times for 400+ cities, by day or month, with six calculation methods | livre | http 200 | VERIFICADA | [abrir](https://salahtable.com/prayer-times-api) |
+|  | **PublicHolidaysEU** | Public holidays for 27 European countries, 2025-2028, from primary government sources | livre | http 206 | VERIFICADA | [abrir](https://www.publicholidayseu.com/sources#api) |
+|  | **Non-Working Days** | Simple REST API for checking working, non-working or short days for Russia, CIS, USA and other | livre | http 206 | VERIFICADA | [abrir](https://isdayoff.ru) |
+|  | **Namedays Calendar** | Provides namedays for multiple countries | livre | http 200 | VERIFICADA | [abrir](https://nameday.abalin.net) |
+|  | **LectServe** | Protestant liturgical calendar | livre | http 200 | VERIFICADA | [abrir](http://www.lectserve.com) |
+|  | **Intellibook** | Appointment booking and availability API for salons and clinics | livre | http 206 | VERIFICADA | [abrir](https://www.intellibookai.com/docs) |
+|  | **India Public Holidays** | Official Indian public holidays for the Central government and 36 states/UTs | livre | http 206 | VERIFICADA | [abrir](https://calendar-api-web.vercel.app/docs) |
+|  | **HolidayExplore** | Global public holidays and bank closures | livre | http 200 | VERIFICADA | [abrir](https://holidayexplore.com/api-docs/) |
+|  | **Hebrew Calendar** | Convert between Gregorian and Hebrew, fetch Shabbat and Holiday times, etc | livre | http 206 | VERIFICADA | [abrir](https://www.hebcal.com/home/developer-apis) |
 |  | **DateClear** | Detect ambiguous numeric dates, list every reading and rewrite them unambiguously in any locale | livre | – | NOVA | [abrir](https://dateclear.nuttakul-sv.workers.dev/) |
-|  | **Czech Namedays Calendar** | Lookup for a name and returns nameday date | livre | – | SEM_CHECK | [abrir](https://svatky.adresa.info) |
-|  | **CountdownsHQ** | Dates and timezone-correct countdowns for 150+ holidays and observances in 18 countries | livre | – | SEM_CHECK | [abrir](https://countdownshq.com/developers) |
-|  | **caldays** | Public holidays for 195+ countries | livre | – | SEM_CHECK | [abrir](https://caldays.com/api) |
+|  | **Czech Namedays Calendar** | Lookup for a name and returns nameday date | livre | http 402 | SEM_CHECK | [abrir](https://svatky.adresa.info) |
+|  | **CountdownsHQ** | Dates and timezone-correct countdowns for 150+ holidays and observances in 18 countries | livre | http 206 | VERIFICADA | [abrir](https://countdownshq.com/developers) |
+|  | **caldays** | Public holidays for 195+ countries | livre | http 200 | VERIFICADA | [abrir](https://caldays.com/api) |
 |  | **Ticketmaster** | Search events, attractions, or venues | chave | – | SEM_CHECK | [abrir](http://developer.ticketmaster.com/products-and-docs/apis/getting-started/) |
 |  | **SeatGeek** | Search events, venues and performers | chave | – | SEM_CHECK | [abrir](https://platform.seatgeek.com/) |
 |  | **Sabaki Dance** | Salsa, bachata and kizomba parties, workshops and festivals in Europe and worldwide | chave | – | SEM_CHECK | [abrir](https://sabaki.dance/developers) |
@@ -117,13 +117,13 @@
 |  | **Asana** | Programmatic access to all data in your asana system | chave | – | SEM_CHECK | [abrir](https://developers.asana.com/docs) |
 |  | **Airtable** | Integrate with Airtable | chave | – | SEM_CHECK | [abrir](https://airtable.com/api) |
 |  | **AI Form** | Create forms, share a link and read responses as JSON or CSV | chave | – | SEM_CHECK | [abrir](https://aiformapi.com/docs/quickstart) |
-|  | **TradingCalendars** | Market holidays and business days for FX, banks, payment systems and exchanges, with early closes | chave | – | SEM_CHECK | [abrir](https://tradingcalendars.com/documentation) |
-|  | **MuslimSalat** | Islamic prayer times by city with local mosque timetables, Ramadan times, iCal feeds and Qibla | chave | – | SEM_CHECK | [abrir](https://muslimsalat.com/api/) |
-|  | **Holidays** | Historical data regarding holidays | chave | – | SEM_CHECK | [abrir](https://holidayapi.com/) |
+|  | **TradingCalendars** | Market holidays and business days for FX, banks, payment systems and exchanges, with early closes | chave | http 200 | VERIFICADA | [abrir](https://tradingcalendars.com/documentation) |
+|  | **MuslimSalat** | Islamic prayer times by city with local mosque timetables, Ramadan times, iCal feeds and Qibla | chave | http 200 | VERIFICADA | [abrir](https://muslimsalat.com/api/) |
+|  | **Holidays** | Historical data regarding holidays | chave | http 200 | VERIFICADA | [abrir](https://holidayapi.com/) |
 |  | **Hàbil** | Holidays, business days and SLA due dates for 250 countries, plus Spanish legal deadlines | chave | – | NOVA | [abrir](https://habil-api.mute-bush-e248.workers.dev/docs) |
 |  | **Festivo Public Holidays** | Fastest and most advanced public holiday and observance service on the market | chave | – | SEM_CHECK | [abrir](https://docs.getfestivo.com/docs/products/public-holidays-api/intro) |
-|  | **Calendarific** | Worldwide Holidays | chave | – | SEM_CHECK | [abrir](https://calendarific.com/) |
-|  | **Africa Compliance Data** | Public holidays and business days for African countries, with sources and per-country coverage | chave | – | SEM_CHECK | [abrir](https://africacompliancedata.com/docs) |
+|  | **Calendarific** | Worldwide Holidays | chave | http 200 | VERIFICADA | [abrir](https://calendarific.com/) |
+|  | **Africa Compliance Data** | Public holidays and business days for African countries, with sources and per-country coverage | chave | http 200 | VERIFICADA | [abrir](https://africacompliancedata.com/docs) |
 |  | **Eventbrite** | Find events | oauth | – | SEM_CHECK | [abrir](https://www.eventbrite.com/platform/api/) |
 |  | **Zube** | Full stack project management | oauth | – | SEM_CHECK | [abrir](https://zube.io/docs/api) |
 |  | **Todoist** | Todo Lists | oauth | – | SEM_CHECK | [abrir](https://developer.todoist.com) |

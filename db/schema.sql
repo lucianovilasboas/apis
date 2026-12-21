@@ -30,6 +30,7 @@ CREATE TABLE IF NOT EXISTS apis (
     score             REAL DEFAULT 0,         -- relevância ao perfil + qualidade
     prioridade        INTEGER DEFAULT 0,      -- >0 = curadoria manual (sempre destaque)
     confianca         INTEGER DEFAULT 0,      -- 0-8: uso real + curadoria da fonte (anti-spam)
+    falhas_seguidas   INTEGER DEFAULT 0,      -- health-checks consecutivos sem resposta
     motivo_destaque   TEXT,                   -- por que foi destacada
     tags              TEXT,
     notas             TEXT,                   -- anotações manuais (preservadas entre syncs)
@@ -58,6 +59,17 @@ CREATE TABLE IF NOT EXISTS historico (
 
 CREATE INDEX IF NOT EXISTS idx_hist_slug ON historico(slug);
 CREATE INDEX IF NOT EXISTS idx_hist_data ON historico(detectado_em);
+
+-- histórico de health-checks (1 linha por URL testada); base para uptime
+CREATE TABLE IF NOT EXISTS checagens (
+    id           INTEGER PRIMARY KEY,
+    slug         TEXT NOT NULL,
+    http_status  INTEGER,
+    verificado_em TEXT NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS idx_check_slug ON checagens(slug);
+CREATE INDEX IF NOT EXISTS idx_check_data ON checagens(verificado_em);
 
 -- uma linha por execução de sincronização
 CREATE TABLE IF NOT EXISTS varreduras (

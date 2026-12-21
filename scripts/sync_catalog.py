@@ -438,6 +438,96 @@ def live_check(rows, timeout=8):
     return rows
 
 
+LOCAIS = re.compile(r'^(localhost|127\.|0\.0\.0\.0|10\.|192\.168\.|172\.(1[6-9]|2[0-9]|3[01])\.'
+                    r'|\[::1\]|[^/]+\.local(:|/|$)|[^/]+\.lan(:|/|$))', re.I)
+
+
+def flag_apos_check(http, falhas):
+    """Flag de uma API recém-verificada ao vivo."""
+    if 200 <= http < 400:
+        return 'VERIFICADA'
+    if http in (401, 403, 407):
+        return 'BLOQUEADA'
+    if http == 429:
+        return 'LIMITADA'
+    if http in (404, 405, 410):
+        return 'URL_BASE'
+    if http >= 500:
+        return 'INSTAVEL'
+    return 'MORTA' if falhas >= 3 else 'SEM_CHECK'
+
+
+def verificar_lote(con, limite=600, workers=20, timeout=5, fracao=3):
+    """Health-check rotativo: cobre ~1/fracao do backlog de sem-verificação por rodada."""
+    import concurrent.futures
+    import urllib.request
+    import urllib.error
+
+    UA = ('Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) '
+          'Chrome/126.0 Safari/537.36')
+    cur = con.cursor()
+
+    FILA_SQL = ("(flag = 'SEM_CHECK' OR (flag IN ('BLOQUEADA','URL_BASE','LIMITADA') "
+                "AND (last_checked IS NULL OR last_checked = '' OR last_checked < date('now','-60 day'))))")
+    pendentes = cur.execute(f'SELECT COUNT(*) FROM apis WHERE {FILA_SQL}').fetchone()[0]
+    if not pendentes:
+        print('  verificação em lote: nada pendente')
+        return 0
+    alvo = min(limite, max(1, (pendentes + fracao - 1) // fracao))
+
+    fila = cur.execute(
+        "SELECT slug, url, dominio, http_status, health, reliability, dead_count, "
+        "       popularidade, primeira_vez FROM apis "
+        f"WHERE {FILA_SQL} "
+        "ORDER BY (last_checked IS NULL OR last_checked = '') DESC, last_checked ASC "
+        "LIMIT ?", (alvo * 3,)).fetchall()
+
+    alvos = []
+    for r in fila:
+        host = (r['dominio'] or '').split('/')[0]
+        if LOCAIS.match(host):          # serviço local: não faz sentido checar de fora
+            continue
+        alvos.append(r)
+        if len(alvos) >= alvo:
+            break
+
+    def check(url):
+        req = urllib.request.Request(url, headers={'User-Agent': UA,
+                                                  'Accept': '*/*',
+                                                  'Range': 'bytes=0-2048'})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.status
+        except urllib.error.HTTPError as e:
+            return e.code
+        except Exception:
+            return 0
+
+    urls = [a['url'] for a in alvos]
+    print(f'  verificação em lote: {len(alvos)} URLs '
+          f'(backlog {pendentes}, ~1/{fracao} por rodada, {workers} em paralelo)')
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
+        codigos = dict(zip(urls, ex.map(check, urls)))
+
+    agora = hoje()
+    resumo = Counter()
+    for a in alvos:
+        http = codigos.get(a['url'], 0)
+        falhas_antes = cur.execute('SELECT falhas_seguidas FROM apis WHERE slug=?',
+                                   (a['slug'],)).fetchone()[0] or 0
+        falhas = falhas_antes + 1 if http == 0 else 0
+        flag = flag_apos_check(http, falhas)
+        cur.execute(
+            'UPDATE apis SET http_status=?, last_checked=?, falhas_seguidas=?, flag=? '
+            'WHERE slug=?', (http, agora, falhas, flag, a['slug']))
+        cur.execute('INSERT INTO checagens (slug, http_status, verificado_em) VALUES (?,?,?)',
+                    (a['slug'], http, agora))
+        resumo[flag] += 1
+    con.commit()
+    print('    resultado: ' + ' · '.join(f'{k} {v}' for k, v in resumo.most_common()))
+    return len(alvos)
+
+
 def hoje():
     return datetime.now(timezone.utc).astimezone(timezone(timedelta(hours=-3))).isoformat(timespec='seconds')
 
@@ -667,11 +757,28 @@ def score_row(row):
 
 
 # ---------------------------------------------------------------- banco
+COLUNAS_NOVAS = {
+    'prioridade': 'INTEGER DEFAULT 0',
+    'confianca': 'INTEGER DEFAULT 0',
+    'falhas_seguidas': 'INTEGER DEFAULT 0',
+}
+
+
+def migrar(con):
+    """Adiciona colunas que o schema ganhou depois do banco já existir."""
+    atuais = {r['name'] for r in con.execute('PRAGMA table_info(apis)')}
+    for col, tipo in COLUNAS_NOVAS.items():
+        if col not in atuais:
+            con.execute(f'ALTER TABLE apis ADD COLUMN {col} {tipo}')
+            print(f'  migração: coluna {col} adicionada')
+
+
 def connect():
     os.makedirs(os.path.dirname(DB_PATH), exist_ok=True)
     con = sqlite3.connect(DB_PATH)
     con.row_factory = sqlite3.Row
     con.executescript(open(SCHEMA, encoding='utf-8').read())
+    migrar(con)
     return con
 
 
@@ -720,9 +827,13 @@ def upsert(con, rows, ult_nov_date, known):
 
         row['flag'] = classify_flag(row, mudou_em if mudou_em and
                                     mudou_em >= (date.today() - timedelta(days=14)).isoformat() else None)
+        if antigo and (antigo.get('falhas_seguidas') or 0) >= 3:
+            row['flag'] = 'MORTA'          # 3+ falhas ao vivo seguidas vencem a telemetria
         row['mudou_em'] = mudou_em
         row['last_checked'] = agora if (row['http_status'] or row['health']) else ''
         row['ultima_vez'] = agora
+        if antigo and not row.get('http_status'):
+            row['http_status'] = antigo.get('http_status') or 0   # não perder verificação anterior
         nota_antiga = (antigo.get('notas') or '') if antigo else ''
         row['notas'] = row.get('notas') or nota_antiga
         row['tags'] = ', '.join(motivos)
@@ -787,7 +898,7 @@ def upsert(con, rows, ult_nov_date, known):
 
 
 # ---------------------------------------------------------------- exports
-EXPORT_COLS = ['slug', 'nome', 'categoria', 'categoria_origem', 'descricao', 'url', 'dominio', 'prioridade', 'confianca',
+EXPORT_COLS = ['slug', 'nome', 'categoria', 'categoria_origem', 'descricao', 'url', 'dominio', 'prioridade', 'confianca', 'falhas_seguidas',
                'auth_tipo', 'auth_raw', 'https', 'cors', 'health', 'reliability', 'latency_ms',
                'popularidade', 'dead_count', 'origem', 'curada_origem', 'flag', 'http_status',
                'last_checked', 'destaque', 'score', 'motivo_destaque', 'tags', 'notas',
@@ -906,6 +1017,17 @@ def write_readme(con, rows, cats, n_dest, novas_hist):
         L.append(f'| `{f}` | {doc} | {flags.get(f, 0)} |')
     L.append(f'| `SUMIDA` | desapareceu das listas de origem na última varredura | {flags.get("SUMIDA", 0)} |')
 
+    verificadas = cur.execute("SELECT COUNT(*) FROM apis WHERE last_checked <> ''").fetchone()[0]
+    n_checks = cur.execute('SELECT COUNT(*) FROM checagens').fetchone()[0]
+    pct = round(verificadas * 100 / len(rows)) if rows else 0
+    L.append('\n## Verificação ao vivo\n')
+    L.append(f'{verificadas} de {len(rows)} APIs ({pct}%) já tiveram health-check ao vivo · '
+             f'{n_checks} checagens registradas em `checagens`.')
+    L.append('\nO verificador é rotativo: a cada rodada testa ~1/3 do backlog que está sem '
+             'verificação (máx. 600 URLs, 20 em paralelo, timeout 5 s), sempre as mais antigas '
+             'primeiro. Hosts locais (`localhost`, faixas privadas, `.local`) ficam fora — não faz '
+             'sentido testar de fora. 3 falhas seguidas sem resposta → flag `MORTA`.\n')
+
     L.append('\n## Curadoria\n')
     L.append(f'- **{n_manual} APIs com curadoria manual** (`prioridade` > 0): notas escritas à mão e '
              'uso sugerido no contexto do Luciano. Estão sempre no topo de `catalog/00-destaques.md`.')
@@ -931,13 +1053,16 @@ def write_readme(con, rows, cats, n_dest, novas_hist):
     L.append('2. faz *upsert* no SQLite, comparando com a versão anterior e registrando cada mudança '
              'em `historico`;')
     L.append('3. recalcula flags e destaques;')
-    L.append('4. regenera `data/*.csv|jsonl` e `catalog/*.md`;')
-    L.append('5. commita e dá push neste repositório.\n')
+    L.append('4. roda o verificador rotativo (`--verify-batch`: ~1/3 do backlog sem health-check);')
+    L.append('5. regenera `data/*.csv|jsonl` e `catalog/*.md`;')
+    L.append('6. commita e dá push neste repositório.\n')
 
     L.append('\n### Comandos\n')
     L.append('```bash')
     L.append('python3 scripts/sync_catalog.py            # atualiza tudo (sem commit)')
     L.append('python3 scripts/sync_catalog.py --push     # atualiza + commit + push')
+    L.append('python3 scripts/sync_catalog.py --verify-batch --push   # + verificador rotativo')
+    L.append('python3 scripts/sync_catalog.py --check      # recheca só as APIs curadas')
     L.append('python3 scripts/build_db.py                # reconstrói db/apis.db a partir de data/')
     L.append('python3 -c "import sqlite3;c=sqlite3.connect(\'db/apis.db\');'
              'print(c.execute(\'SELECT categoria,COUNT(*) FROM apis GROUP BY 1 ORDER BY 2 DESC\').fetchall())"')
@@ -987,6 +1112,10 @@ def main():
     ap.add_argument('--src', default=os.environ.get('APIS_SRC', DEFAULT_SRC))
     ap.add_argument('--push', action='store_true')
     ap.add_argument('--check', action='store_true', help='health-check ao vivo das APIs curadas')
+    ap.add_argument('--verify-batch', action='store_true',
+                    help='health-check rotativo de ~1/3 do backlog sem verificação')
+    ap.add_argument('--verify-limit', type=int, default=600,
+                    help='teto de URLs por rodada do verificador (default 600)')
     args = ap.parse_args()
 
     src = args.src
@@ -1002,6 +1131,8 @@ def main():
         rows = live_check(rows)
     con = connect()
     n, n_hist, n_dest = upsert(con, rows, ult_nov, known)
+    if args.verify_batch:
+        verificar_lote(con, limite=args.verify_limit)
     rows_db = export(con)
     cats, n_dest = write_catalog(con, [dict(r) for r in rows_db])
     write_readme(con, [dict(r) for r in rows_db], cats, n_dest, n_hist)

@@ -16,7 +16,7 @@ CSV_PATH = os.path.join(ROOT, 'data', 'apis.csv')
 SCHEMA = os.path.join(ROOT, 'db', 'schema.sql')
 
 INT_COLS = {'health', 'reliability', 'latency_ms', 'popularidade', 'dead_count',
-            'http_status', 'destaque'}
+            'http_status', 'destaque', 'prioridade', 'confianca', 'falhas_seguidas'}
 REAL_COLS = {'score'}
 
 
