@@ -1,6 +1,6 @@
 # Compras & Produtos
 
-124 APIs · atualizado em 21/12/2026 09:39
+124 APIs · atualizado em 21/12/2026 09:40
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -89,16 +89,16 @@
 |  | **OpenShopGraph** | Source-dated return, shipping and payment facts for online shops | livre | – | SEM_CHECK | [abrir](https://openshopgraph.com/en/developers/) |
 |  | **Marketplace Fee Data** | Seller fee schedules for 21 e-commerce marketplaces and payment processors as JSON | livre | – | SEM_CHECK | [abrir](https://www.sellerscalc.com/data) |
 |  | **BirkinBagStock** | Independent Hermès resale index: inventory, market prices, auction calendar and results | livre | – | SEM_CHECK | [abrir](https://birkinbagstock.com/.well-known/openapi.json) |
-|  | **WhiskyHunter** | Past online whisky auctions statistical data | livre | – | SEM_CHECK | [abrir](https://whiskyhunter.net/api/) |
-|  | **ShelfDays** | Food storage times for pantry, fridge and freezer, with use-by date calculator | livre | – | SEM_CHECK | [abrir](https://shelfdays.nuttakul-sv.workers.dev/) |
-|  | **Rustybeer** | Beer brewing tools | livre | – | SEM_CHECK | [abrir](https://rustybeer.herokuapp.com/) |
-|  | **Racion** | Weekly meal plans with grocery prices and shopping lists, 22 countries | livre | – | SEM_CHECK | [abrir](https://racion.app/developers) |
+|  | **WhiskyHunter** | Past online whisky auctions statistical data | livre | http 200 | VERIFICADA | [abrir](https://whiskyhunter.net/api/) |
+|  | **ShelfDays** | Food storage times for pantry, fridge and freezer, with use-by date calculator | livre | http 200 | VERIFICADA | [abrir](https://shelfdays.nuttakul-sv.workers.dev/) |
+|  | **Rustybeer** | Beer brewing tools | livre | http 404 | URL_BASE | [abrir](https://rustybeer.herokuapp.com/) |
+|  | **Racion** | Weekly meal plans with grocery prices and shopping lists, 22 countries | livre | http 200 | VERIFICADA | [abrir](https://racion.app/developers) |
 |  | **PunkAPI** | Brewdog Beer Recipes | livre | – | SEM_CHECK | [abrir](https://punkapi.com/) |
-|  | **PrijsProfeet** | Supermarket promotions and prices of 20+ Dutch, Belgian and German chains, refreshed nightly | livre | – | SEM_CHECK | [abrir](https://www.prijsprofeet.nl/api) |
-|  | **HealthyFastFood** | Restaurant menu, nutrition, size and allergen data for 290+ chains across 6 countries | livre | – | SEM_CHECK | [abrir](https://healthyfastfood.org/developers) |
-|  | **ExactCup** | Cooking ingredient densities: grams per US cup, tablespoon, teaspoon and mL | livre | – | SEM_CHECK | [abrir](https://exactcup.github.io/api/) |
-|  | **Daily Food Recalls** | U.S. FDA and USDA food recalls, merged and normalized, updated daily | livre | – | SEM_CHECK | [abrir](https://dailyfoodrecalls.com/api/) |
-|  | **BaconMockup** | Resizable bacon placeholder images | livre | – | SEM_CHECK | [abrir](https://baconmockup.com/) |
+|  | **PrijsProfeet** | Supermarket promotions and prices of 20+ Dutch, Belgian and German chains, refreshed nightly | livre | http 200 | VERIFICADA | [abrir](https://www.prijsprofeet.nl/api) |
+|  | **HealthyFastFood** | Restaurant menu, nutrition, size and allergen data for 290+ chains across 6 countries | livre | http 200 | VERIFICADA | [abrir](https://healthyfastfood.org/developers) |
+|  | **ExactCup** | Cooking ingredient densities: grams per US cup, tablespoon, teaspoon and mL | livre | http 206 | VERIFICADA | [abrir](https://exactcup.github.io/api/) |
+|  | **Daily Food Recalls** | U.S. FDA and USDA food recalls, merged and normalized, updated daily | livre | http 200 | VERIFICADA | [abrir](https://dailyfoodrecalls.com/api/) |
+|  | **BaconMockup** | Resizable bacon placeholder images | livre | http 200 | VERIFICADA | [abrir](https://baconmockup.com/) |
 |  | **WooCommerce** | WooCommerce REST APIS to create, read, update, and delete data on wordpress website in JSON format | chave | – | SEM_CHECK | [abrir](https://woocommerce.github.io/woocommerce-rest-api-docs/) |
 |  | **Shopee** | Shopee's official API for integration of various services from Shopee | chave | – | SEM_CHECK | [abrir](https://open.shopee.com/documents?version=1) |
 |  | **OpenTiendas** | Official e-commerce API and webhooks | chave | – | SEM_CHECK | [abrir](https://opentiendas.dev/redocusaurus/plugin-redoc-0.yaml) |
@@ -108,23 +108,23 @@
 |  | **EverBee Research** | Etsy listing, shop and keyword analytics: estimated sales, revenue, search volume and competition | chave | – | SEM_CHECK | [abrir](https://research-open-api.everbee.com/docs/swagger.html) |
 |  | **Dummy Products** | An api to fetch dummy e-commerce products JSON data with placeholder images | chave | – | SEM_CHECK | [abrir](https://dummyproducts-api.herokuapp.com/) |
 |  | **Best Buy** | Products, Buying Options, Categories, Recommendations, Stores and Commerce | chave | – | SEM_CHECK | [abrir](https://bestbuyapis.github.io/api-documentation/#overview) |
-|  | **Zestful** | Parse recipe ingredients | chave | – | SEM_CHECK | [abrir](https://zestfuldata.com/) |
-|  | **What's on the menu?** | NYPL human-transcribed historical menu collection | chave | – | SEM_CHECK | [abrir](http://nypl.github.io/menus-api/) |
-|  | **Tiny Plates** | Structured recipes, semantic search, serving adjustments and shopping lists | chave | – | SEM_CHECK | [abrir](https://www.tinyplates.dev/docs) |
+|  | **Zestful** | Parse recipe ingredients | chave | http 206 | VERIFICADA | [abrir](https://zestfuldata.com/) |
+|  | **What's on the menu?** | NYPL human-transcribed historical menu collection | chave | http 206 | VERIFICADA | [abrir](http://nypl.github.io/menus-api/) |
+|  | **Tiny Plates** | Structured recipes, semantic search, serving adjustments and shopping lists | chave | http 200 | VERIFICADA | [abrir](https://www.tinyplates.dev/docs) |
 |  | **Systembolaget** | Government owned liquor store in Sweden | chave | – | SEM_CHECK | [abrir](https://api-portal.systembolaget.se) |
-|  | **Spoonacular** | Recipes, Food Products, and Meal Planning | chave | – | SEM_CHECK | [abrir](https://spoonacular.com/food-api) |
-|  | **RecipeAPI** | Recipes, ingredients, nutrition data and cooking instructions | chave | – | SEM_CHECK | [abrir](https://recipeapi.io) |
-|  | **Noms** | Nutrition data for 3.7M foods and 298K brands across 230 countries, with barcodes and images | chave | – | SEM_CHECK | [abrir](https://noms.sh/docs) |
-|  | **Medhya Recipes** | Photographed recipes with nutrition, allergen and low-FODMAP filters, swaps and meal plans | chave | – | SEM_CHECK | [abrir](https://nourish.getmedhya.com/developers) |
+|  | **Spoonacular** | Recipes, Food Products, and Meal Planning | chave | http 200 | VERIFICADA | [abrir](https://spoonacular.com/food-api) |
+|  | **RecipeAPI** | Recipes, ingredients, nutrition data and cooking instructions | chave | http 200 | VERIFICADA | [abrir](https://recipeapi.io) |
+|  | **Noms** | Nutrition data for 3.7M foods and 298K brands across 230 countries, with barcodes and images | chave | http 503 | INSTAVEL | [abrir](https://noms.sh/docs) |
+|  | **Medhya Recipes** | Photographed recipes with nutrition, allergen and low-FODMAP filters, swaps and meal plans | chave | http 206 | VERIFICADA | [abrir](https://nourish.getmedhya.com/developers) |
 |  | **LCBO** | Alcohol | chave | – | SEM_CHECK | [abrir](https://lcboapi.com/) |
-|  | **Kroger** | Supermarket Data | chave | – | SEM_CHECK | [abrir](https://developer.kroger.com/reference) |
-|  | **Food Info** | Nutrition data for millions of foods from six national food composition datasets | chave | – | SEM_CHECK | [abrir](https://food-info.org/developer) |
-|  | **CookbookSocial Nutrition** | Nutrition data for 4,631 ingredients with food names in 19 languages | chave | – | SEM_CHECK | [abrir](https://cookbooksocial.app/api) |
-|  | **Chomp** | Data about various grocery products and foods | chave | – | SEM_CHECK | [abrir](https://chompthis.com/api/) |
-|  | **CalorieNinjas** | Nutrition and calorie data for foods and recipes | chave | – | SEM_CHECK | [abrir](https://calorieninjas.com/api) |
+|  | **Kroger** | Supermarket Data | chave | http 200 | VERIFICADA | [abrir](https://developer.kroger.com/reference) |
+|  | **Food Info** | Nutrition data for millions of foods from six national food composition datasets | chave | http 200 | VERIFICADA | [abrir](https://food-info.org/developer) |
+|  | **CookbookSocial Nutrition** | Nutrition data for 4,631 ingredients with food names in 19 languages | chave | http 206 | VERIFICADA | [abrir](https://cookbooksocial.app/api) |
+|  | **Chomp** | Data about various grocery products and foods | chave | http 200 | VERIFICADA | [abrir](https://chompthis.com/api/) |
+|  | **CalorieNinjas** | Nutrition and calorie data for foods and recipes | chave | http 206 | VERIFICADA | [abrir](https://calorieninjas.com/api) |
 |  | **Tokopedia** | Tokopedia's Official API for integration of various services from Tokopedia | oauth | – | SEM_CHECK | [abrir](https://developer.tokopedia.com/openapi/guide/#/) |
 |  | **Rappi** | Manage orders from Rappi's app | oauth | – | SEM_CHECK | [abrir](https://dev-portal.rappi.com/) |
 |  | **Etsy** | Manage shop and interact with listings | oauth | – | SEM_CHECK | [abrir](https://www.etsy.com/developers/documentation/getting_started/api_basics) |
 |  | **eBay** | Sell and Buy on eBay | oauth | – | SEM_CHECK | [abrir](https://developer.ebay.com/) |
-|  | **Untappd** | Social beer sharing | oauth | – | SEM_CHECK | [abrir](https://untappd.com/api/docs) |
+|  | **Untappd** | Social beer sharing | oauth | http 403 | BLOQUEADA | [abrir](https://untappd.com/api/docs) |
 |  | **Whale Coupons API** | Public JSON feed of coupon and promo codes from Whale Coupons. Returns store name, category, code, discount, merchant UR… | desconhecida | 25 | SEM_CHECK | [abrir](https://whalecoupons.co/codes.json) |

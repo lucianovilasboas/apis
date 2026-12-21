@@ -1,6 +1,6 @@
 # Imagens, Vídeo & Design
 
-149 APIs · atualizado em 21/12/2026 09:39
+149 APIs · atualizado em 21/12/2026 09:40
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -10,7 +10,7 @@
 | ⭐ | **The Color API** | Convert and generate color schemes | livre | 95 | VERIFICADA | [abrir](https://www.thecolorapi.com) |
 | ⭐ | **STAPI** | Information on all things Star Trek | livre | 95 | VERIFICADA | [abrir](http://stapi.co) |
 | ⭐ | **An API of Ice And Fire** | Game Of Thrones API | livre | 95 | VERIFICADA | [abrir](https://anapioficeandfire.com/) |
-| ⭐ | **TMDb** | Community-based movie data | chave | http 403 | SEM_CHECK | [abrir](https://www.themoviedb.org/documentation/api) |
+| ⭐ | **TMDb** | Community-based movie data | chave | http 403 | BLOQUEADA | [abrir](https://www.themoviedb.org/documentation/api) |
 |  | **Art Institute of Chicago** | Art | livre | 78 | VERIFICADA | [abrir](https://api.artic.edu/docs/) |
 |  | **Homepage Screenshot API** | This API provides fast and efficient screenshots of specified web pages. Users can request screenshots for various dates… | desconhecida | 95 | VERIFICADA | [abrir](https://screenshotof.com) |
 |  | **Nebulum Mars Rovers API** | Access real-time photos taken by Mars rovers Perseverance and Curiosity through NASA missions. Developers can retrieve i… | desconhecida | 95 | VERIFICADA | [abrir](https://rovers.nebulum.one/) |

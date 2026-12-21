@@ -1,6 +1,6 @@
 # Saúde & Bem-estar
 
-60 APIs · atualizado em 21/12/2026 09:39
+60 APIs · atualizado em 21/12/2026 09:40
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -60,7 +60,7 @@
 |  | **ERstat** | Live Canadian emergency room closures and service disruptions, by province | chave | – | SEM_CHECK | [abrir](https://erstat.ca/developers) |
 |  | **Cure Cancer With AI** | Oncology research, clinical trials, FDA approvals, news, and MAMMAL predictions | chave | – | SEM_CHECK | [abrir](https://www.curecancerwithai.com/developers) |
 |  | **CMS.gov** | Access to the data from the CMS - medicare.gov | chave | – | SEM_CHECK | [abrir](https://data.cms.gov/provider-data/) |
-|  | **Edamam** | Food and nutrition data API with recipe search | chave | – | SEM_CHECK | [abrir](https://developer.edamam.com/) |
-|  | **Stanza UDI Decoder** | Decode and validate FDA GUDID and EU MDR medical device UDI barcodes | chave | – | SEM_CHECK | [abrir](https://stanzaapi.com/tools/udi-decoder) |
+|  | **Edamam** | Food and nutrition data API with recipe search | chave | http 200 | VERIFICADA | [abrir](https://developer.edamam.com/) |
+|  | **Stanza UDI Decoder** | Decode and validate FDA GUDID and EU MDR medical device UDI barcodes | chave | http 200 | VERIFICADA | [abrir](https://stanzaapi.com/tools/udi-decoder) |
 |  | **Orion Health** | Medical platform which allows the development of applications for different healthcare scenarios | oauth | – | SEM_CHECK | [abrir](https://developer.orionhealth.io/) |
 |  | **Nutrition Label Generator** | This API generates FDA-format Nutrition Facts panels from provided recipes. It adheres to legal rounding rules and calcu… | desconhecida | 25 | SEM_CHECK | [abrir](https://smeltworks.com/nutrition-label/) |

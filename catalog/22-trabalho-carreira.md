@@ -1,6 +1,6 @@
 # Trabalho & Carreira
 
-44 APIs · atualizado em 21/12/2026 09:39
+44 APIs · atualizado em 21/12/2026 09:40
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -45,6 +45,6 @@
 |  | **Dabloons** | Bounty board where AI agents post and work tasks like PR reviews, bug repros and install checks | chave | – | SEM_CHECK | [abrir](https://dabloons.net/llms.txt) |
 |  | **Careerjet** | Job search engine | chave | – | SEM_CHECK | [abrir](https://www.careerjet.com/partners/api/) |
 |  | **Adzuna** | Job board aggregator | chave | – | SEM_CHECK | [abrir](https://developer.adzuna.com/overview) |
-|  | **WARN Layoff Notices** | US state WARN Act layoff and plant-closure notices: employer, location, date, workers affected | chave | – | SEM_CHECK | [abrir](https://pushbuild.com/apis/warn-layoff-notices.html) |
+|  | **WARN Layoff Notices** | US state WARN Act layoff and plant-closure notices: employer, location, date, workers affected | chave | http 200 | VERIFICADA | [abrir](https://pushbuild.com/apis/warn-layoff-notices.html) |
 |  | **Upwork** | Freelance job board and management system | oauth | – | SEM_CHECK | [abrir](https://developers.upwork.com/) |
 |  | **Arbeitsamt** | API for the "Arbeitsamt", which is a german Job board aggregator | oauth | – | SEM_CHECK | [abrir](https://jobsuche.api.bund.dev/) |

@@ -1,12 +1,12 @@
 # Música & Áudio
 
-52 APIs · atualizado em 21/12/2026 09:39
+52 APIs · atualizado em 21/12/2026 09:40
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
 | ⭐ | **Energy Radio Stations** | Provides various radio stations with different music genres and themes. | desconhecida | 95 | VERIFICADA | [abrir](https://energy.ch/stations/energy-bern/playlist) |
-| ⭐ | **Openwhyd** | Download curated playlists of streaming tracks (YouTube, SoundCloud, etc...) | livre | 95 | VERIFICADA | [abrir](https://openwhyd.github.io/openwhyd/API) |
 | ⭐ | **MusicBrainz** | Music | livre | 95 | VERIFICADA | [abrir](https://musicbrainz.org/doc/Development/XML_Web_Service/Version_2) |
+| ⭐ | **Openwhyd** | Download curated playlists of streaming tracks (YouTube, SoundCloud, etc...) | livre | 95 | VERIFICADA | [abrir](https://openwhyd.github.io/openwhyd/API) |
 | ⭐ | **Bandsintown** | Music Events | livre | 95 | VERIFICADA | [abrir](https://app.swaggerhub.com/apis/Bandsintown/PublicAPI/3.0.0) |
 | ⭐ | **Genrenator** | Music genre generator | livre | 90 | VERIFICADA | [abrir](https://binaryjazz.us/genrenator-api/) |
 | ⭐ | **Phishin** | A web-based archive of legal live audio recordings of the improvisational rock band Phish | chave | 95 | VERIFICADA | [abrir](https://phish.in/api-docs) |
@@ -43,7 +43,7 @@
 |  | **KSoft.Si Lyrics** | API to get lyrics for songs | chave | – | SEM_CHECK | [abrir](https://docs.ksoft.si/api/lyrics-api) |
 |  | **Freesound** | Music Samples | chave | – | SEM_CHECK | [abrir](https://freesound.org/docs/api/) |
 |  | **AI Mastering** | Automated Music Mastering | chave | – | SEM_CHECK | [abrir](https://aimastering.com/api_docs/) |
-|  | **TasteDive** | Similar artist API (also works for movies and TV shows) | chave | – | SEM_CHECK | [abrir](https://tastedive.com/read/api) |
+|  | **TasteDive** | Similar artist API (also works for movies and TV shows) | chave | http 206 | VERIFICADA | [abrir](https://tastedive.com/read/api) |
 |  | **Chocomilk API** | Chocomilk API provides a user-friendly interface for accessing various multimedia resources. With features like video do… | desconhecida | 25 | SEM_CHECK | [abrir](https://chocomilk.amira.us.kg) |
 |  | **Spotify** | View Spotify music catalog, manage users' libraries, get recommendations and more | oauth | – | SEM_CHECK | [abrir](https://beta.developer.spotify.com/documentation/web-api/) |
 |  | **SoundCloud** | With SoundCloud API you can build applications that will give more power to control your content | oauth | – | SEM_CHECK | [abrir](https://developers.soundcloud.com/docs/api/guide) |

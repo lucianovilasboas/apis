@@ -1,14 +1,14 @@
 # Dados Abertos & Analytics
 
-143 APIs · atualizado em 21/12/2026 09:39
+143 APIs · atualizado em 21/12/2026 09:40
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
 | ⭐ | **Nobel Prize Open Data** | Open data about nobel prizes and events | livre | 92 | VERIFICADA | [abrir](https://www.nobelprize.org/about/developer-zone-2/) |
-| ⭐ | **TSE — Dados Abertos** | Resultados eleitorais por município/zona, candidatos, bens e prestação de contas. | livre | http 200 | SEM_CHECK | [abrir](https://dadosabertos.tse.jus.br) |
-| ⭐ | **Brasil.IO** | Datasets tratados: empresas (CNPJ), sócios, sanções, gastos e violência. | chave | http 401 | SEM_CHECK | [abrir](https://brasil.io/api) |
-| ⭐ | **dados.gov.br — CKAN** | Catálogo nacional de dados abertos (CKAN): busca de datasets por órgão e tema. | chave | http 401 | SEM_CHECK | [abrir](https://dados.gov.br/api/3/action/package_search) |
-| ⭐ | **IBGE — localidades e SIDRA** | Aggregate services of IBGE (Brazilian Institute of Geography and Statistics) | livre | http 403 | SEM_CHECK | [abrir](https://servicodados.ibge.gov.br/api/docs/) |
+| ⭐ | **TSE — Dados Abertos** | Resultados eleitorais por município/zona, candidatos, bens e prestação de contas. | livre | http 200 | VERIFICADA | [abrir](https://dadosabertos.tse.jus.br) |
+| ⭐ | **Brasil.IO** | Datasets tratados: empresas (CNPJ), sócios, sanções, gastos e violência. | chave | http 401 | BLOQUEADA | [abrir](https://brasil.io/api) |
+| ⭐ | **dados.gov.br — CKAN** | Catálogo nacional de dados abertos (CKAN): busca de datasets por órgão e tema. | chave | http 401 | BLOQUEADA | [abrir](https://dados.gov.br/api/3/action/package_search) |
+| ⭐ | **IBGE — localidades e SIDRA** | Aggregate services of IBGE (Brazilian Institute of Geography and Statistics) | livre | http 403 | BLOQUEADA | [abrir](https://servicodados.ibge.gov.br/api/docs/) |
 |  | **w14n** | Brazilian company profiles by CNPJ, CNAE establishment counts and municipality coordinates | livre | 95 | VERIFICADA | [abrir](https://api.w14n.dev/v1) |
 |  | **Paw Multiverse API** | Machine-readable pet-food recall records and an animal poison-service directory, exposed as a REST API, an /ask endpoint… | desconhecida | 95 | VERIFICADA | [abrir](https://pawmultiverse.com/developers/) |
 |  | **GPU Price Index** | On-demand GPU cloud prices per GPU-hour from 21 providers, plus a weekly median index (CSV, JSON) | livre | http 200 | VERIFICADA | [abrir](https://bestneoclouds.com/gpu-price-index/) |

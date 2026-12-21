@@ -1,6 +1,6 @@
 # Documentos & Produtividade
 
-128 APIs · atualizado em 21/12/2026 09:39
+128 APIs · atualizado em 21/12/2026 09:40
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -28,46 +28,46 @@
 |  | **EventCompletion** | Source-verified dates for sports events, festivals and French school holidays | livre | http 200 | SEM_CHECK | [abrir](https://eventcompletion.com/agents) |
 |  | **AgentPay Doc Tools** | PDF to text, RSS/Atom/JSON feeds to JSON and sitemaps to URL lists, paid per call via x402 | livre | http 200 | VERIFICADA | [abrir](https://agentpay-tools.agentpay-apis.workers.dev) |
 |  | **AmLichVietNam** | Vietnamese lunar calendar conversion, auspicious days, and Tử Vi / Bát Tự summaries | livre | http 200 | VERIFICADA | [abrir](https://amlichvietnam.vn/developers) |
-|  | **Clockify** | Clockify's REST-based API can be used to push/pull data to/from it & integrate it with other systems | chave | – | SEM_CHECK | [abrir](https://clockify.me/developers-api) |
+|  | **Clockify** | Clockify's REST-based API can be used to push/pull data to/from it & integrate it with other systems | chave | http 206 | VERIFICADA | [abrir](https://clockify.me/developers-api) |
 |  | **PDFDispatch** | HTML, URLs, Markdown and Office files to PDF, plus merge, split and PDF/A. EU-hosted, free tier | chave | http 200 | VERIFICADA | [abrir](https://docs.pdfdispatch.com/) |
 |  | **FormatJet** | Convert images, PDFs, Office files, audio and video, and documents to Markdown, with a free tier | chave | http 200 | NOVA | [abrir](https://formatjet.com/docs) |
 |  | **Emboss** | Make PDF forms fillable, fill them from JSON or documents, and read filled forms back | chave | http 200 | VERIFICADA | [abrir](https://getemboss.ai/docs) |
 |  | **DocSpring** | Fill PDF forms, generate PDFs and Word documents, and collect e-signatures. Free plan | chave | http 200 | VERIFICADA | [abrir](https://docspring.com/docs/api/) |
 |  | **DocMint** | Fill Word, Excel and PowerPoint templates from JSON and get the Office file or a PDF back; free tier | chave | http 200 | NOVA | [abrir](https://docmint.app.mintapis.com/docs) |
-|  | **ClickUp** | ClickUp is a robust, cloud-based project management tool for boosting productivity | oauth | – | SEM_CHECK | [abrir](https://clickup.com/api) |
-|  | **KaijuConverter** | Convert 201+ file formats, OCR, PDF/A & exact KB compression | livre | – | SEM_CHECK | [abrir](https://kaijuconverter.com/api-docs) |
+|  | **ClickUp** | ClickUp is a robust, cloud-based project management tool for boosting productivity | oauth | http 200 | VERIFICADA | [abrir](https://clickup.com/api) |
+|  | **KaijuConverter** | Convert 201+ file formats, OCR, PDF/A & exact KB compression | livre | http 200 | VERIFICADA | [abrir](https://kaijuconverter.com/api-docs) |
 |  | **DateClear** | Detect ambiguous numeric dates, list every reading and rewrite them unambiguously in any locale | livre | http 200 | NOVA | [abrir](https://dateclear.nuttakul-sv.workers.dev/) |
 |  | **CountdownsHQ** | Dates and timezone-correct countdowns for 150+ holidays and observances in 18 countries | livre | http 200 | VERIFICADA | [abrir](https://countdownshq.com/developers) |
 |  | **Zero Retention PDF** | Zero-retention HTML to PDF conversion | chave | – | SEM_CHECK | [abrir](https://xeropdf.com) |
-|  | **Webcite** | Parse documents to Markdown with OCR and verify claims against sources with citations | chave | – | SEM_CHECK | [abrir](https://webcite.co/api-docs) |
-|  | **TexToolsAI** | Convert Markdown to sanitized HTML | chave | – | SEM_CHECK | [abrir](https://texttoolsai.org) |
-|  | **SlipKiln** | Render HTML or JSON templates (invoice, receipt, certificate) to PDF | chave | – | SEM_CHECK | [abrir](https://slipkiln.com/docs/) |
-|  | **Sahifa** | HTML/URL to PDF and screenshots with Arabic and right-to-left support; free tier | chave | – | SEM_CHECK | [abrir](https://sahifa.dev/en/docs) |
-|  | **RunConvert** | Convert video, audio, image, and document files programmatically | chave | – | SEM_CHECK | [abrir](https://www.runconvert.com/docs) |
-|  | **Restpack** | Provides screenshot, HTML to PDF and content extraction APIs | chave | – | SEM_CHECK | [abrir](https://restpack.io/) |
-|  | **Rendex** | Render HTML, Markdown, or URLs to PNG/JPEG/WebP/PDF, with extraction and templating | chave | – | SEM_CHECK | [abrir](https://rendex.dev) |
-|  | **Renderly** | HTML to PDF conversion API built on Chromium | chave | – | SEM_CHECK | [abrir](https://renderlyapi.com) |
-|  | **PrexView** | Data from XML or JSON to PDF, HTML or Image | chave | – | SEM_CHECK | [abrir](https://prexview.com) |
-|  | **PolyDoc** | HTML/URL to PDF and screenshots, plus Factur-X/ZUGFeRD e-invoices; free tier | chave | – | SEM_CHECK | [abrir](https://polydoc.tech) |
+|  | **Webcite** | Parse documents to Markdown with OCR and verify claims against sources with citations | chave | http 200 | VERIFICADA | [abrir](https://webcite.co/api-docs) |
+|  | **TexToolsAI** | Convert Markdown to sanitized HTML | chave | http 206 | VERIFICADA | [abrir](https://texttoolsai.org) |
+|  | **SlipKiln** | Render HTML or JSON templates (invoice, receipt, certificate) to PDF | chave | http 206 | VERIFICADA | [abrir](https://slipkiln.com/docs/) |
+|  | **Sahifa** | HTML/URL to PDF and screenshots with Arabic and right-to-left support; free tier | chave | http 206 | VERIFICADA | [abrir](https://sahifa.dev/en/docs) |
+|  | **RunConvert** | Convert video, audio, image, and document files programmatically | chave | http 200 | VERIFICADA | [abrir](https://www.runconvert.com/docs) |
+|  | **Restpack** | Provides screenshot, HTML to PDF and content extraction APIs | chave | http 200 | VERIFICADA | [abrir](https://restpack.io/) |
+|  | **Rendex** | Render HTML, Markdown, or URLs to PNG/JPEG/WebP/PDF, with extraction and templating | chave | http 206 | VERIFICADA | [abrir](https://rendex.dev) |
+|  | **Renderly** | HTML to PDF conversion API built on Chromium | chave | http 206 | VERIFICADA | [abrir](https://renderlyapi.com) |
+|  | **PrexView** | Data from XML or JSON to PDF, HTML or Image | chave | http 206 | VERIFICADA | [abrir](https://prexview.com) |
+|  | **PolyDoc** | HTML/URL to PDF and screenshots, plus Factur-X/ZUGFeRD e-invoices; free tier | chave | http 200 | VERIFICADA | [abrir](https://polydoc.tech) |
 |  | **pdfrender** | HTML and CSS to PDF with page headers, footers and page numbers, no headless browser | chave | – | SEM_CHECK | [abrir](https://pdfrender.dev/docs) |
-|  | **PDFMint** | HTML, Markdown or a URL to PDF or PNG, with a no-key demo endpoint and a free tier | chave | – | SEM_CHECK | [abrir](https://pdf.mintapis.com/docs) |
-|  | **PDFFleet** | HTML and URL to PDF API with templates and a free tier | chave | – | SEM_CHECK | [abrir](https://pdffleet.com) |
-|  | **PagedPDF** | Convert HTML to PDF in current Chrome, with repeating table headers and page numbers | chave | – | SEM_CHECK | [abrir](https://pagedpdf.com/docs/) |
-|  | **Optiic** | OCR that extracts text from images and PDFs, with optional translation of the result | chave | – | SEM_CHECK | [abrir](https://optiic.dev) |
-|  | **OCR.Space** | OCR text extraction from images and PDFs with a free tier | chave | – | SEM_CHECK | [abrir](https://ocr.space/ocrapi) |
-|  | **MiConvert** | File conversion for 140+ formats incl. 3D/CAD (STEP, IGES, STL), OFD to PDF and WEM; free tier | chave | – | SEM_CHECK | [abrir](https://miconvert.com/en/api-docs#marketplace) |
-|  | **makesPDF** | Render Markdown or data-filled templates to accessible PDF/UA-1 and PDF/A-2A PDFs; free tier | chave | – | SEM_CHECK | [abrir](https://makespdf.com/docs/api) |
-|  | **LightningPDF** | HTML, Markdown and templates to PDF; ZUGFeRD and XRechnung e-invoices from JSON. Free tier | chave | – | SEM_CHECK | [abrir](https://lightningpdf.dev/docs) |
-|  | **Html2PDF** | HTML/URL to PDF | chave | – | SEM_CHECK | [abrir](https://html2pdf.app/) |
-|  | **FynePDF** | Compress, convert, OCR, redact, merge, split and generate PDFs, and read them with AI | chave | – | SEM_CHECK | [abrir](https://fynepdf.com/developers/docs) |
-|  | **EditPDF Tools** | Compress PDF files over HTTPS with 3 quality levels. Free tier: 30 files/month, up to 10 MB | chave | – | SEM_CHECK | [abrir](https://editpdf.tools/compress-pdf-api) |
-|  | **DocCheap** | Read passports, ID cards and driver's licences into JSON, $0.01 per recognised document | chave | – | SEM_CHECK | [abrir](https://doc.cheap/docs) |
-|  | **CraftMyPDF** | Generate PDF documents from templates with a drop-and-drop editor and a simple API | chave | – | SEM_CHECK | [abrir](https://craftmypdf.com) |
-|  | **Convert Online** | Online file converter for image, video, audio, document, ebook, font, archive and CAD formats | chave | – | SEM_CHECK | [abrir](https://convert.online/api-docs) |
-|  | **CloudConvert** | Online file converter for audio, video, document, ebook, archive, image, spreadsheet, presentation | chave | – | SEM_CHECK | [abrir](https://cloudconvert.com/api/v2) |
-|  | **BuildPDF** | Convert HTML, images, and text to PDF | chave | – | SEM_CHECK | [abrir](https://buildpdf.co/api/docs) |
-|  | **apilayer pdflayer** | HTML/URL to PDF | chave | – | SEM_CHECK | [abrir](https://pdflayer.com) |
-|  | **Api2Convert** | Online File Conversion API | chave | – | SEM_CHECK | [abrir](https://www.api2convert.com/) |
+|  | **PDFMint** | HTML, Markdown or a URL to PDF or PNG, with a no-key demo endpoint and a free tier | chave | http 206 | VERIFICADA | [abrir](https://pdf.mintapis.com/docs) |
+|  | **PDFFleet** | HTML and URL to PDF API with templates and a free tier | chave | http 502 | INSTAVEL | [abrir](https://pdffleet.com) |
+|  | **PagedPDF** | Convert HTML to PDF in current Chrome, with repeating table headers and page numbers | chave | http 200 | VERIFICADA | [abrir](https://pagedpdf.com/docs/) |
+|  | **Optiic** | OCR that extracts text from images and PDFs, with optional translation of the result | chave | http 206 | VERIFICADA | [abrir](https://optiic.dev) |
+|  | **OCR.Space** | OCR text extraction from images and PDFs with a free tier | chave | http 200 | VERIFICADA | [abrir](https://ocr.space/ocrapi) |
+|  | **MiConvert** | File conversion for 140+ formats incl. 3D/CAD (STEP, IGES, STL), OFD to PDF and WEM; free tier | chave | http 200 | VERIFICADA | [abrir](https://miconvert.com/en/api-docs#marketplace) |
+|  | **makesPDF** | Render Markdown or data-filled templates to accessible PDF/UA-1 and PDF/A-2A PDFs; free tier | chave | http 200 | VERIFICADA | [abrir](https://makespdf.com/docs/api) |
+|  | **LightningPDF** | HTML, Markdown and templates to PDF; ZUGFeRD and XRechnung e-invoices from JSON. Free tier | chave | http 200 | VERIFICADA | [abrir](https://lightningpdf.dev/docs) |
+|  | **Html2PDF** | HTML/URL to PDF | chave | http 206 | VERIFICADA | [abrir](https://html2pdf.app/) |
+|  | **FynePDF** | Compress, convert, OCR, redact, merge, split and generate PDFs, and read them with AI | chave | http 200 | VERIFICADA | [abrir](https://fynepdf.com/developers/docs) |
+|  | **EditPDF Tools** | Compress PDF files over HTTPS with 3 quality levels. Free tier: 30 files/month, up to 10 MB | chave | http 200 | VERIFICADA | [abrir](https://editpdf.tools/compress-pdf-api) |
+|  | **DocCheap** | Read passports, ID cards and driver's licences into JSON, $0.01 per recognised document | chave | http 530 | INSTAVEL | [abrir](https://doc.cheap/docs) |
+|  | **CraftMyPDF** | Generate PDF documents from templates with a drop-and-drop editor and a simple API | chave | http 200 | VERIFICADA | [abrir](https://craftmypdf.com) |
+|  | **Convert Online** | Online file converter for image, video, audio, document, ebook, font, archive and CAD formats | chave | http 200 | VERIFICADA | [abrir](https://convert.online/api-docs) |
+|  | **CloudConvert** | Online file converter for audio, video, document, ebook, archive, image, spreadsheet, presentation | chave | http 206 | VERIFICADA | [abrir](https://cloudconvert.com/api/v2) |
+|  | **BuildPDF** | Convert HTML, images, and text to PDF | chave | http 206 | VERIFICADA | [abrir](https://buildpdf.co/api/docs) |
+|  | **apilayer pdflayer** | HTML/URL to PDF | chave | http 200 | VERIFICADA | [abrir](https://pdflayer.com) |
+|  | **Api2Convert** | Online File Conversion API | chave | http 200 | VERIFICADA | [abrir](https://www.api2convert.com/) |
 |  | **Korpo Pro API** | The Korpo Pro API provides comprehensive access to the functionalities of the korpo.pro website including document manag… | desconhecida | 25 | SEM_CHECK | [abrir](https://korpo.pro/docs) |
 |  | **The Drive AI** | Extract and analyze data from 107+ file types and URLs into structured JSON, with a free tier | chave | http 200 | VERIFICADA | [abrir](https://dev.thedrive.ai/docs) |
 |  | **Revecto** | HTML or saved Mustache templates to tagged PDFs, with EU, US and APAC regions and a free tier | chave | http 200 | NOVA | [abrir](https://docs.revecto.dev/docs) |
@@ -77,15 +77,15 @@
 |  | **AI Form** | Create forms, share a link and read responses as JSON or CSV | chave | http 200 | VERIFICADA | [abrir](https://aiformapi.com/docs/quickstart) |
 |  | **Hàbil** | Holidays, business days and SLA due dates for 250 countries, plus Spanish legal deadlines | chave | http 200 | NOVA | [abrir](https://habil-api.mute-bush-e248.workers.dev/docs) |
 |  | **Africa Compliance Data** | Public holidays and business days for African countries, with sources and per-country coverage | chave | http 200 | VERIFICADA | [abrir](https://africacompliancedata.com/docs) |
-|  | **Things To Do** | Local events in plain words: concerts, pop-ups, markets, classes, gallery nights | livre | – | SEM_CHECK | [abrir](https://thingstodoapi.com/docs/) |
-|  | **Suumer** | Local US events by town and date (trivia, live music, karaoke), each checked at its source | livre | – | SEM_CHECK | [abrir](https://suumer.com/api) |
-|  | **NeedATicket** | UK and US resale ticket prices from StubHub | livre | – | SEM_CHECK | [abrir](https://needaticket.co.uk/developers) |
-|  | **Lineup Atlas** | Club nights, festivals and artist tour dates worldwide | livre | – | SEM_CHECK | [abrir](https://lineupatlas.com/en/data-partners) |
-|  | **Yople** | Retrieve workflow steps, responsible roles and approval gates as JSON | livre | – | SEM_CHECK | [abrir](https://yople.org/agents) |
-|  | **WakaTime** | Automated time tracking leaderboards for programmers | livre | – | SEM_CHECK | [abrir](https://wakatime.com/developers) |
-|  | **Vector Express v2.0** | Free vector file converting API | livre | – | SEM_CHECK | [abrir](https://vector.express) |
-|  | **TeamSort** | Create a ranked-choice poll from a text prompt and get a shareable link | livre | – | SEM_CHECK | [abrir](https://teamsort.world/developers) |
-|  | **DocStruct** | AI extraction of invoices, receipts, bank statements & contracts into structured JSON/CSV | livre | – | SEM_CHECK | [abrir](https://docstruct.pages.dev) |
+|  | **Things To Do** | Local events in plain words: concerts, pop-ups, markets, classes, gallery nights | livre | http 200 | VERIFICADA | [abrir](https://thingstodoapi.com/docs/) |
+|  | **Suumer** | Local US events by town and date (trivia, live music, karaoke), each checked at its source | livre | http 403 | BLOQUEADA | [abrir](https://suumer.com/api) |
+|  | **NeedATicket** | UK and US resale ticket prices from StubHub | livre | http 200 | VERIFICADA | [abrir](https://needaticket.co.uk/developers) |
+|  | **Lineup Atlas** | Club nights, festivals and artist tour dates worldwide | livre | http 403 | BLOQUEADA | [abrir](https://lineupatlas.com/en/data-partners) |
+|  | **Yople** | Retrieve workflow steps, responsible roles and approval gates as JSON | livre | http 200 | VERIFICADA | [abrir](https://yople.org/agents) |
+|  | **WakaTime** | Automated time tracking leaderboards for programmers | livre | http 200 | VERIFICADA | [abrir](https://wakatime.com/developers) |
+|  | **Vector Express v2.0** | Free vector file converting API | livre | http 200 | VERIFICADA | [abrir](https://vector.express) |
+|  | **TeamSort** | Create a ranked-choice poll from a text prompt and get a shareable link | livre | http 200 | VERIFICADA | [abrir](https://teamsort.world/developers) |
+|  | **DocStruct** | AI extraction of invoices, receipts, bank statements & contracts into structured JSON/CSV | livre | http 200 | VERIFICADA | [abrir](https://docstruct.pages.dev) |
 |  | **UK Bank Holidays** | Bank holidays in England and Wales, Scotland and Northern Ireland | livre | http 206 | SEM_CHECK | [abrir](https://www.gov.uk/bank-holidays.json) |
 |  | **The Calendar** | Public holidays for US states and 30 countries plus sports and finance calendars as static JSON | livre | http 206 | SEM_CHECK | [abrir](https://the-calendar.net/api/) |
 |  | **SalahTable** | Islamic prayer times for 400+ cities, by day or month, with six calculation methods | livre | http 200 | SEM_CHECK | [abrir](https://salahtable.com/prayer-times-api) |
@@ -99,36 +99,36 @@
 |  | **Hebrew Calendar** | Convert between Gregorian and Hebrew, fetch Shabbat and Holiday times, etc | livre | http 206 | SEM_CHECK | [abrir](https://www.hebcal.com/home/developer-apis) |
 |  | **Czech Namedays Calendar** | Lookup for a name and returns nameday date | livre | http 402 | SEM_CHECK | [abrir](https://svatky.adresa.info) |
 |  | **caldays** | Public holidays for 195+ countries | livre | http 200 | SEM_CHECK | [abrir](https://caldays.com/api) |
-|  | **Ticketmaster** | Search events, attractions, or venues | chave | – | SEM_CHECK | [abrir](http://developer.ticketmaster.com/products-and-docs/apis/getting-started/) |
-|  | **SeatGeek** | Search events, venues and performers | chave | – | SEM_CHECK | [abrir](https://platform.seatgeek.com/) |
-|  | **Sabaki Dance** | Salsa, bachata and kizomba parties, workshops and festivals in Europe and worldwide | chave | – | SEM_CHECK | [abrir](https://sabaki.dance/developers) |
-|  | **FindLocal** | Hyper-local US events: concerts, trivia, open mics, readings, storytimes | chave | – | SEM_CHECK | [abrir](https://findlocal.community/docs) |
-|  | **VendID MRZ** | Read passport and ID card MRZ from a photo, ICAO 9303 check digits verified | chave | – | SEM_CHECK | [abrir](https://vend-id.com/sdk/docs) |
-|  | **Thirds** | Create branded PDFs and images from HTML or reusable templates | chave | – | SEM_CHECK | [abrir](https://thirds.ai/docs/api) |
-|  | **staffSign** | Digital employment contract API with QES/eIDAS support for HR and staffing | chave | – | SEM_CHECK | [abrir](https://staffsign.de/docs) |
-|  | **SlashForms** | Create forms and landing pages, publish them, and read responses and analytics | chave | – | SEM_CHECK | [abrir](https://slashforms.ai/docs/quickstart) |
-|  | **Shortcut** | Manage stories, epics, iterations and objectives in a Shortcut workspace | chave | – | SEM_CHECK | [abrir](https://developer.shortcut.com) |
-|  | **PrintSocket** | Send PDFs, ZPL labels and ESC/POS receipts to your own printers from any language; free tier | chave | – | SEM_CHECK | [abrir](https://www.printsocket.com/docs) |
-|  | **PenlyDoc** | EU e-signature API: templates, embedded signing page, webhooks and sealed PDFs; free tier | chave | – | SEM_CHECK | [abrir](https://penlydoc.com/docs) |
-|  | **PandaDoc** | DocGen and eSignatures API | chave | – | SEM_CHECK | [abrir](https://developers.pandadoc.com) |
+|  | **Ticketmaster** | Search events, attractions, or venues | chave | http 206 | VERIFICADA | [abrir](http://developer.ticketmaster.com/products-and-docs/apis/getting-started/) |
+|  | **SeatGeek** | Search events, venues and performers | chave | http 206 | VERIFICADA | [abrir](https://platform.seatgeek.com/) |
+|  | **Sabaki Dance** | Salsa, bachata and kizomba parties, workshops and festivals in Europe and worldwide | chave | http 200 | VERIFICADA | [abrir](https://sabaki.dance/developers) |
+|  | **FindLocal** | Hyper-local US events: concerts, trivia, open mics, readings, storytimes | chave | http 200 | VERIFICADA | [abrir](https://findlocal.community/docs) |
+|  | **VendID MRZ** | Read passport and ID card MRZ from a photo, ICAO 9303 check digits verified | chave | http 200 | VERIFICADA | [abrir](https://vend-id.com/sdk/docs) |
+|  | **Thirds** | Create branded PDFs and images from HTML or reusable templates | chave | http 404 | URL_BASE | [abrir](https://thirds.ai/docs/api) |
+|  | **staffSign** | Digital employment contract API with QES/eIDAS support for HR and staffing | chave | http 206 | VERIFICADA | [abrir](https://staffsign.de/docs) |
+|  | **SlashForms** | Create forms and landing pages, publish them, and read responses and analytics | chave | http 200 | VERIFICADA | [abrir](https://slashforms.ai/docs/quickstart) |
+|  | **Shortcut** | Manage stories, epics, iterations and objectives in a Shortcut workspace | chave | http 206 | VERIFICADA | [abrir](https://developer.shortcut.com) |
+|  | **PrintSocket** | Send PDFs, ZPL labels and ESC/POS receipts to your own printers from any language; free tier | chave | http 200 | VERIFICADA | [abrir](https://www.printsocket.com/docs) |
+|  | **PenlyDoc** | EU e-signature API: templates, embedded signing page, webhooks and sealed PDFs; free tier | chave | http 206 | VERIFICADA | [abrir](https://penlydoc.com/docs) |
+|  | **PandaDoc** | DocGen and eSignatures API | chave | http 200 | VERIFICADA | [abrir](https://developers.pandadoc.com) |
 |  | **Monday** | Programmatically access and update data inside a monday.com account | chave | – | SEM_CHECK | [abrir](https://api.developer.monday.com/docs) |
-|  | **Mercury** | Web parser | chave | – | SEM_CHECK | [abrir](https://mercury.postlight.com/web-parser/) |
-|  | **iLovePDF** | Convert, merge, split, extract text and add page numbers for PDFs. Free for 250 documents/month | chave | – | SEM_CHECK | [abrir](https://developer.ilovepdf.com/) |
-|  | **Formfeed** | Render PDFs and images from HTML (Jinja2, Liquid, Handlebars) or Word templates, with a free tier | chave | – | SEM_CHECK | [abrir](https://docs.formfeed.dev/api/overview) |
-|  | **Flowdash** | Automate business workflows | chave | – | SEM_CHECK | [abrir](https://docs.flowdash.com/docs/api-introduction) |
-|  | **Code::Stats** | Automatic time tracking for programmers | chave | – | SEM_CHECK | [abrir](https://codestats.net/api-docs) |
-|  | **Asana** | Programmatic access to all data in your asana system | chave | – | SEM_CHECK | [abrir](https://developers.asana.com/docs) |
-|  | **Airtable** | Integrate with Airtable | chave | – | SEM_CHECK | [abrir](https://airtable.com/api) |
+|  | **Mercury** | Web parser | chave | http 403 | BLOQUEADA | [abrir](https://mercury.postlight.com/web-parser/) |
+|  | **iLovePDF** | Convert, merge, split, extract text and add page numbers for PDFs. Free for 250 documents/month | chave | http 200 | VERIFICADA | [abrir](https://developer.ilovepdf.com/) |
+|  | **Formfeed** | Render PDFs and images from HTML (Jinja2, Liquid, Handlebars) or Word templates, with a free tier | chave | http 200 | VERIFICADA | [abrir](https://docs.formfeed.dev/api/overview) |
+|  | **Flowdash** | Automate business workflows | chave | http 206 | VERIFICADA | [abrir](https://docs.flowdash.com/docs/api-introduction) |
+|  | **Code::Stats** | Automatic time tracking for programmers | chave | http 200 | VERIFICADA | [abrir](https://codestats.net/api-docs) |
+|  | **Asana** | Programmatic access to all data in your asana system | chave | http 200 | VERIFICADA | [abrir](https://developers.asana.com/docs) |
+|  | **Airtable** | Integrate with Airtable | chave | http 200 | VERIFICADA | [abrir](https://airtable.com/api) |
 |  | **TradingCalendars** | Market holidays and business days for FX, banks, payment systems and exchanges, with early closes | chave | http 200 | SEM_CHECK | [abrir](https://tradingcalendars.com/documentation) |
 |  | **MuslimSalat** | Islamic prayer times by city with local mosque timetables, Ramadan times, iCal feeds and Qibla | chave | http 200 | SEM_CHECK | [abrir](https://muslimsalat.com/api/) |
 |  | **Holidays** | Historical data regarding holidays | chave | http 200 | SEM_CHECK | [abrir](https://holidayapi.com/) |
 |  | **Festivo Public Holidays** | Fastest and most advanced public holiday and observance service on the market | chave | – | SEM_CHECK | [abrir](https://docs.getfestivo.com/docs/products/public-holidays-api/intro) |
 |  | **Calendarific** | Worldwide Holidays | chave | http 200 | SEM_CHECK | [abrir](https://calendarific.com/) |
-|  | **Eventbrite** | Find events | oauth | – | SEM_CHECK | [abrir](https://www.eventbrite.com/platform/api/) |
-|  | **Zube** | Full stack project management | oauth | – | SEM_CHECK | [abrir](https://zube.io/docs/api) |
-|  | **Todoist** | Todo Lists | oauth | – | SEM_CHECK | [abrir](https://developer.todoist.com) |
-|  | **Taskade** | Manage workspaces, projects, tasks, agents and automations with a bearer token or OAuth | oauth | – | SEM_CHECK | [abrir](https://www.taskade.com/docs/rest) |
-|  | **Podio** | File sharing and productivity | oauth | – | SEM_CHECK | [abrir](https://developers.podio.com) |
-|  | **Pocket** | Bookmarking service | oauth | – | SEM_CHECK | [abrir](https://getpocket.com/developer/) |
-|  | **Notion** | Integrate with Notion | oauth | – | SEM_CHECK | [abrir](https://developers.notion.com/docs/getting-started) |
-|  | **Mattermost** | An open source platform for developer collaboration | oauth | – | SEM_CHECK | [abrir](https://api.mattermost.com/) |
+|  | **Eventbrite** | Find events | oauth | http 200 | VERIFICADA | [abrir](https://www.eventbrite.com/platform/api/) |
+|  | **Zube** | Full stack project management | oauth | http 206 | VERIFICADA | [abrir](https://zube.io/docs/api) |
+|  | **Todoist** | Todo Lists | oauth | http 206 | VERIFICADA | [abrir](https://developer.todoist.com) |
+|  | **Taskade** | Manage workspaces, projects, tasks, agents and automations with a bearer token or OAuth | oauth | http 206 | VERIFICADA | [abrir](https://www.taskade.com/docs/rest) |
+|  | **Podio** | File sharing and productivity | oauth | http 200 | VERIFICADA | [abrir](https://developers.podio.com) |
+|  | **Pocket** | Bookmarking service | oauth | http 503 | INSTAVEL | [abrir](https://getpocket.com/developer/) |
+|  | **Notion** | Integrate with Notion | oauth | http 200 | VERIFICADA | [abrir](https://developers.notion.com/docs/getting-started) |
+|  | **Mattermost** | An open source platform for developer collaboration | oauth | http 206 | VERIFICADA | [abrir](https://api.mattermost.com/) |

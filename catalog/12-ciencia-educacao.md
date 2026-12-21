@@ -1,19 +1,19 @@
 # Ciência & Educação
 
-123 APIs · atualizado em 21/12/2026 09:39
+123 APIs · atualizado em 21/12/2026 09:40
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
+| ⭐ | **Open Library** | Books, book covers and related data | livre | 82 | VERIFICADA | [abrir](https://openlibrary.org/developers/api) |
 | ⭐ | **Launch Library 2** | Spaceflight launches and events database | livre | 89 | VERIFICADA | [abrir](https://thespacedevs.com/llapi) |
 | ⭐ | **Chinese Text Project** | Online open-access digital library for pre-modern Chinese texts | livre | 90 | VERIFICADA | [abrir](https://ctext.org/tools/api) |
-| ⭐ | **Open Library** | Books, book covers and related data | livre | 82 | VERIFICADA | [abrir](https://openlibrary.org/developers/api) |
 | ⭐ | **World Bank** | World Data | livre | 95 | VERIFICADA | [abrir](https://datahelpdesk.worldbank.org/knowledgebase/topics/125589) |
 | ⭐ | **USGS Earthquake Hazards Program** | Earthquakes data real-time | livre | 95 | VERIFICADA | [abrir](https://earthquake.usgs.gov/fdsnws/event/1/) |
 | ⭐ | **Sunrise and Sunset** | Sunset and sunrise times for a given latitude and longitude | livre | 95 | VERIFICADA | [abrir](https://sunrise-sunset.org/api) |
 | ⭐ | **Free Dictionary** | Definitions, phonetics, pronunciations, parts of speech, examples, synonyms | livre | 95 | VERIFICADA | [abrir](https://dictionaryapi.dev/) |
 | ⭐ | **Crossref** | The Crossref REST API allows users to search and retrieve metadata for scholarly works, including DOIs, ISSNs, and funde… | desconhecida | 95 | VERIFICADA | [abrir](http://api.crossref.org/swagger-ui/index.html) |
 | ⭐ | **NASA InSight** | Mars weather data from InSight lander | chave | 85 | VERIFICADA | [abrir](https://api.nasa.gov/) |
-| ⭐ | **arXiv** | Curated research-sharing platform: physics, mathematics, quantitative finance, and economics | livre | http 200 | SEM_CHECK | [abrir](https://info.arxiv.org/help/api/user-manual.html) |
+| ⭐ | **arXiv** | Curated research-sharing platform: physics, mathematics, quantitative finance, and economics | livre | http 200 | VERIFICADA | [abrir](https://info.arxiv.org/help/api/user-manual.html) |
 |  | **Sovereign Logos** | Septuagint, KJV with Apocrypha, Geneva and WEB Bible text with citation links | livre | 90 | VERIFICADA | [abrir](https://sovereignlogos.com/developers) |
 |  | **TLE** | Satellite information | livre | 89 | VERIFICADA | [abrir](https://tle.ivanstanojevic.me/#/docs) |
 |  | **AU Business Days** | JSON endpoints for Australian statewide public holidays, business-day calculations, school terms, BAS due dates and ABN… | desconhecida | 95 | VERIFICADA | [abrir](https://au-holiday-api.pages.dev/) |
@@ -88,11 +88,11 @@
 |  | **Europe PMC** | Life-science literature search with abstracts, citations and full-text links | livre | – | SEM_CHECK | [abrir](https://europepmc.org/RestfulWebService) |
 |  | **Botlero** | Sourced, quoted specs for humanoid robots | livre | – | SEM_CHECK | [abrir](https://botlero.com/api/robots) |
 |  | **arcsecond.io** | Multiple astronomy data sources | livre | – | SEM_CHECK | [abrir](https://api.arcsecond.io/) |
-|  | **WordSoHard** | Word definitions with Scrabble validity and tile score in one call, built for word games | livre | – | SEM_CHECK | [abrir](https://wordsohard.com/api) |
-|  | **Wiktionary** | Collaborative dictionary data | livre | – | SEM_CHECK | [abrir](https://en.wiktionary.org/w/api.php) |
-|  | **Random Lexicon** | Random words and definitions using optional filters | livre | – | SEM_CHECK | [abrir](https://randomlexicon.com/api-reference) |
-|  | **Open Dictionary** | English definitions, IPA, audio, etymologies and translations from Wiktionary | livre | – | SEM_CHECK | [abrir](https://opendictionary.dev/docs/) |
-|  | **Indonesia Dictionary** | Indonesia dictionary many words | livre | – | SEM_CHECK | [abrir](https://new-kbbi-api.herokuapp.com/) |
+|  | **WordSoHard** | Word definitions with Scrabble validity and tile score in one call, built for word games | livre | http 200 | VERIFICADA | [abrir](https://wordsohard.com/api) |
+|  | **Wiktionary** | Collaborative dictionary data | livre | http 429 | LIMITADA | [abrir](https://en.wiktionary.org/w/api.php) |
+|  | **Random Lexicon** | Random words and definitions using optional filters | livre | http 200 | VERIFICADA | [abrir](https://randomlexicon.com/api-reference) |
+|  | **Open Dictionary** | English definitions, IPA, audio, etymologies and translations from Wiktionary | livre | http 200 | VERIFICADA | [abrir](https://opendictionary.dev/docs/) |
+|  | **Indonesia Dictionary** | Indonesia dictionary many words | livre | http 404 | URL_BASE | [abrir](https://new-kbbi-api.herokuapp.com/) |
 |  | **Wolne Lektury** | API for obtaining information about e-books available on the WolneLektury.pl website | livre | http 200 | SEM_CHECK | [abrir](https://wolnelektury.pl/api/) |
 |  | **Wizard World** | Get information from the Harry Potter universe | livre | http 200 | SEM_CHECK | [abrir](https://wizard-world-api.herokuapp.com/swagger/index.html) |
 |  | **Urantia Papers** | Full-text + semantic search across the Urantia Papers, with audio narration, entities, translations | livre | http 200 | SEM_CHECK | [abrir](https://urantia.dev) |
@@ -113,14 +113,14 @@
 |  | **Numbers** | Number of the day, random number, number facts and anything else you want to do with numbers | chave | – | SEM_CHECK | [abrir](https://math.tools/api/numbers/) |
 |  | **Materials Platform for Data Science** | Curated experimental data for materials science | chave | – | SEM_CHECK | [abrir](https://mpds.io) |
 |  | **CORE** | Access the world's Open Access research papers | chave | – | SEM_CHECK | [abrir](https://core.ac.uk/services#api) |
-|  | **Words** | Definitions and synonyms for more than 150,000 words | chave | – | SEM_CHECK | [abrir](https://www.wordsapi.com/docs/) |
-|  | **Wordnik** | Dictionary Data | chave | – | SEM_CHECK | [abrir](https://developer.wordnik.com) |
-|  | **Synonyms** | Synonyms, thesaurus and antonyms information for any given word | chave | – | SEM_CHECK | [abrir](https://www.synonyms.com/synonyms_api.php) |
-|  | **SayItVid** | English video pronunciation search with timestamps, IPA phonetics and subtitle context | chave | – | SEM_CHECK | [abrir](https://sayitvid.com) |
-|  | **Oxford** | Dictionary Data | chave | – | SEM_CHECK | [abrir](https://developer.oxforddictionaries.com/) |
-|  | **Merriam-Webster** | Dictionary and Thesaurus Data | chave | – | SEM_CHECK | [abrir](https://dictionaryapi.com/) |
-|  | **Lingua Robot** | Word definitions, pronunciations, synonyms, antonyms and others | chave | – | SEM_CHECK | [abrir](https://www.linguarobot.io) |
-|  | **Collins** | Bilingual Dictionary and Thesaurus Data | chave | – | SEM_CHECK | [abrir](https://api.collinsdictionary.com/api/v1/documentation/html/) |
+|  | **Words** | Definitions and synonyms for more than 150,000 words | chave | http 206 | VERIFICADA | [abrir](https://www.wordsapi.com/docs/) |
+|  | **Wordnik** | Dictionary Data | chave | http 200 | VERIFICADA | [abrir](https://developer.wordnik.com) |
+|  | **Synonyms** | Synonyms, thesaurus and antonyms information for any given word | chave | http 202 | VERIFICADA | [abrir](https://www.synonyms.com/synonyms_api.php) |
+|  | **SayItVid** | English video pronunciation search with timestamps, IPA phonetics and subtitle context | chave | http 200 | VERIFICADA | [abrir](https://sayitvid.com) |
+|  | **Oxford** | Dictionary Data | chave | http 200 | VERIFICADA | [abrir](https://developer.oxforddictionaries.com/) |
+|  | **Merriam-Webster** | Dictionary and Thesaurus Data | chave | http 200 | VERIFICADA | [abrir](https://dictionaryapi.com/) |
+|  | **Lingua Robot** | Word definitions, pronunciations, synonyms, antonyms and others | chave | http 200 | VERIFICADA | [abrir](https://www.linguarobot.io) |
+|  | **Collins** | Bilingual Dictionary and Thesaurus Data | chave | http 403 | BLOQUEADA | [abrir](https://api.collinsdictionary.com/api/v1/documentation/html/) |
 |  | **The Bible** | Everything you need from the Bible in one discoverable place | chave | http 206 | SEM_CHECK | [abrir](https://docs.api.bible) |
 |  | **Bhagavad Gita** | Open Source Shrimad Bhagavad Gita API including 21+ authors translation in Sanskrit/English/Hindi | chave | http 200 | SEM_CHECK | [abrir](https://docs.bhagavadgitaapi.in) |
 |  | **Amanah Sunnah** | Semantic search across Quran, Hadith, Tafsir & 18K+ Rijal narrators | chave | http 200 | SEM_CHECK | [abrir](https://sunnah.amanahagent.cloud/developers) |

@@ -1,6 +1,6 @@
 # Segurança & Rede
 
-119 APIs · atualizado em 21/12/2026 09:39
+119 APIs · atualizado em 21/12/2026 09:40
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -9,8 +9,8 @@
 | ⭐ | **IP Address Details** | Find geolocation with ip address | livre | 95 | VERIFICADA | [abrir](https://ipinfo.io/) |
 | ⭐ | **IPify** | A simple IP Address API | livre | 95 | VERIFICADA | [abrir](https://www.ipify.org/) |
 | ⭐ | **EPSS** | Exploit Prediction Scoring System scores for CVEs, published daily by FIRST | livre | 90 | VERIFICADA | [abrir](https://api.first.org/epss/) |
-| ⭐ | **Traefik API** | Routers, services, middlewares e health dos backends do proxy, em JSON. | livre | http 404 | SEM_CHECK | [abrir](http://localhost:8080/api/http/routers) |
-| ⭐ | **ZeroTier Central API** | Gerenciar redes, membros, autorizações e rotas da malha ZeroTier via token. | chave | http 200 | SEM_CHECK | [abrir](https://api.zerotier.com/api/v1/status) |
+| ⭐ | **Traefik API** | Routers, services, middlewares e health dos backends do proxy, em JSON. | livre | http 404 | URL_BASE | [abrir](http://localhost:8080/api/http/routers) |
+| ⭐ | **ZeroTier Central API** | Gerenciar redes, membros, autorizações e rotas da malha ZeroTier via token. | chave | http 200 | VERIFICADA | [abrir](https://api.zerotier.com/api/v1/status) |
 |  | **TrustGate** | MCP server trust monitoring: rug-pull & toxic-combination diffs | chave | – | SEM_CHECK | [abrir](https://trustgate.getingeniousai.com/openapi.json) |
 |  | **MCPScan** | MCP server security scanner. Detects authentication gaps, exposed tools and dangerous capabilities in Model Context Prot… | desconhecida | 25 | SEM_CHECK | [abrir](https://mcpscan.chitacloud.dev) |
 |  | **Who Got Hacked** | Breach records from US regulator filings and Have I Been Pwned, by organization or domain | livre | 95 | VERIFICADA | [abrir](https://whogothacked.com/developers) |
@@ -103,7 +103,7 @@
 |  | **Censys** | Search engine for Internet connected host and devices | chave | – | SEM_CHECK | [abrir](https://search.censys.io/api) |
 |  | **Bugcrowd** | Bugcrowd API for interacting and tracking the reported issues programmatically | chave | – | SEM_CHECK | [abrir](https://docs.bugcrowd.com/api/getting-started/) |
 |  | **BinaryEdge** | Provide access to BinaryEdge 40fy scanning platform | chave | – | SEM_CHECK | [abrir](https://docs.binaryedge.io/api-v2.html) |
-|  | **Mapbox** | Maps, directions, geocoding | chave | – | SEM_CHECK | [abrir](https://docs.mapbox.com/api/) |
+|  | **Mapbox** | Maps, directions, geocoding | chave | http 206 | VERIFICADA | [abrir](https://docs.mapbox.com/api/) |
 |  | **Warrant** | APIs for authorization and access control | chave | http 206 | SEM_CHECK | [abrir](https://warrant.dev/) |
 |  | **Stytch** | User infrastructure for modern applications | chave | http 200 | SEM_CHECK | [abrir](https://stytch.com/) |
 |  | **SAWO Labs** | Simplify login and improve user experience by integrating passwordless authentication in your app | chave | http 200 | SEM_CHECK | [abrir](https://sawolabs.com) |

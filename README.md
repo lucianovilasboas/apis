@@ -2,7 +2,7 @@
 
 Repositório privado com a coleta contínua de APIs públicas gratuitas, organizada por categoria, com telemetria de saúde e histórico de mudanças.
 
-**3163 APIs** catalogadas · **150** destaques curados · atualizado em 21/12/2026 09:39.
+**3163 APIs** catalogadas · **150** destaques curados · atualizado em 21/12/2026 09:40.
 
 
 ## Como está montado
@@ -53,20 +53,20 @@ O banco `db/apis.db` é gerado localmente (fora do Git, para não engordar o his
 
 | Flag | Significado | APIs |
 |---|---|---|
-| `VERIFICADA` | respondeu 2xx/3xx no último health-check ao vivo | 945 |
-| `BLOQUEADA` | existe e responde, mas exige token ou bloqueia acesso automatizado (401/403) | 2 |
-| `LIMITADA` | respondeu 429 — limite de requisições atingido | 4 |
-| `URL_BASE` | a URL listada é a base/docs, não o endpoint de dados (404/405) | 2 |
+| `VERIFICADA` | respondeu 2xx/3xx no último health-check ao vivo | 1481 |
+| `BLOQUEADA` | existe e responde, mas exige token ou bloqueia acesso automatizado (401/403) | 34 |
+| `LIMITADA` | respondeu 429 — limite de requisições atingido | 5 |
+| `URL_BASE` | a URL listada é a base/docs, não o endpoint de dados (404/405) | 15 |
 | `NOVA` | apareceu nas listas há menos de 14 dias | 79 |
 | `MUDOU` | descrição/URL/telemetria mudou nos últimos 14 dias (ver tabela historico) | 5 |
-| `INSTAVEL` | health entre 40 e 69 ou confiabilidade abaixo de 60 | 32 |
+| `INSTAVEL` | health entre 40 e 69 ou confiabilidade abaixo de 60 | 43 |
 | `MORTA` | health abaixo de 40, confiabilidade abaixo de 30 ou 5+ quedas registradas | 16 |
-| `SEM_CHECK` | sem health-check ao vivo e sem telemetria confiável | 2078 |
+| `SEM_CHECK` | sem health-check ao vivo e sem telemetria confiável | 1485 |
 | `SUMIDA` | desapareceu das listas de origem na última varredura | 0 |
 
 ## Verificação ao vivo
 
-987 de 3163 APIs (31%) responderam ao último health-check · 1690 já testadas · 1200 checagens registradas na tabela `checagens`.
+1548 de 3163 APIs (49%) responderam ao último health-check · 2318 já testadas · 1800 checagens registradas na tabela `checagens`.
 
 O verificador é rotativo: a cada rodada testa ~1/3 do backlog que está sem verificação (máx. 600 URLs, 20 em paralelo, timeout 5 s), sempre as mais antigas primeiro. Hosts locais (`localhost`, faixas privadas, `.local`) ficam fora — não faz sentido testar de fora. 3 falhas seguidas sem resposta → flag `MORTA`.
 
@@ -118,10 +118,10 @@ python3 -c "import sqlite3;c=sqlite3.connect('db/apis.db');print(c.execute('SELE
 |---|---|---|---|---|
 | 2026-12-21 09:39 | 3146 | 3163 | 40 | 0 |
 | 2026-12-21 09:39 | 3146 | 3163 | 40 | 0 |
+| 2026-12-21 09:39 | 3146 | 3163 | 40 | 0 |
 | 2026-12-21 09:38 | 3146 | 3163 | 40 | 0 |
 | 2026-12-21 09:37 | 3146 | 3163 | 40 | 0 |
 | 2026-12-21 09:36 | 3146 | 3163 | 40 | 0 |
-| 2026-12-21 09:32 | 3146 | 3163 | 40 | 0 |
 
 ## Fontes
 

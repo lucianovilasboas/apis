@@ -1,6 +1,6 @@
 # 🏆 Destaques — top 150 APIs curadas
 
-> Curadoria automática por relevância ao perfil (Brasil, IA local, Home Assistant, finanças, hardware, IFMG, automação) + qualidade da telemetria. Atualizado em 21/12/2026 09:39.
+> Curadoria automática por relevância ao perfil (Brasil, IA local, Home Assistant, finanças, hardware, IFMG, automação) + qualidade da telemetria. Atualizado em 21/12/2026 09:40.
 
 | # | API | O que faz | Categoria | Auth | Saúde | Uso sugerido | Link |
 |---|-----|-----------|-----------|------|-------|--------------|------|
@@ -30,7 +30,7 @@
 | 24 | **IBGE — localidades e SIDRA** | Aggregate services of IBGE (Brazilian Institute of Geography and Statistics) | Dados Abertos & Analytics | livre | http 403 | Localidades e agregados SIDRA: população, PIB, censo por município. | [abrir](https://servicodados.ibge.gov.br/api/docs/) |
 | 25 | **ViaCEP** | Brazil RESTful zip codes API | Mapas & Geolocalização | livre | 90 | CEP → endereço, zero fricção, 15+ anos no ar. | [abrir](https://viacep.com.br) |
 | 26 | **OpenRouter** | Unified API for 300+ LLMs from OpenAI, Anthropic, Meta, Mistral and more, with a free tier | IA & LLM | chave | 100 | Gateway único para dezenas de LLMs, inclusive gratuitos. | [abrir](https://openrouter.ai/docs/quick-start) |
-| 27 | **AwesomeAPI — câmbio** | Portuguese free currency prices and conversion with no rate limits | Finanças & Cripto | livre | http 206 | Câmbio BRL em tempo real, sem chave; ideal para alerta cron→Telegram. | [abrir](https://docs.awesomeapi.com.br/api-de-moedas) |
+| 27 | **AwesomeAPI — câmbio** | Portuguese free currency prices and conversion with no rate limits | Finanças & Cripto | livre | http 200 | Câmbio BRL em tempo real, sem chave; ideal para alerta cron→Telegram. | [abrir](https://docs.awesomeapi.com.br/api-de-moedas) |
 | 28 | **nRouter** | OpenAI-compatible LLM gateway with routing, per-key budgets and request audit records | IA & LLM | chave | http 200 | Gateway único para dezenas de LLMs, inclusive gratuitos. | [abrir](https://nrouter.ai/docs) |
 | 29 | **Hugging Face** | AI model hub with inference API for NLP, computer vision, and audio | IA & LLM | chave | 90 | Modelos, datasets e inference API — hub do IA local. | [abrir](https://huggingface.co) |
 | 30 | **arXiv** | Curated research-sharing platform: physics, mathematics, quantitative finance, and economics | Ciência & Educação | livre | http 200 | Busca de preprints de IA/física por categoria, autor e data. | [abrir](https://info.arxiv.org/help/api/user-manual.html) |
@@ -47,13 +47,13 @@
 | 41 | **PokéAPI** | Pokémon Information | Jogos & Cultura Pop | livre | 95 | Pokédex completa — bom exemplo didático de API REST em aula. | [abrir](https://pokeapi.co) |
 | 42 | **NASA InSight** | Mars weather data from InSight lander | Ciência & Educação | chave | 85 | APOD, imagens e dados espaciais; chave grátis e cota diária. | [abrir](https://api.nasa.gov/) |
 | 43 | **LibreTranslate** | Translation tool with 17 available languages | IA & LLM | livre | http 200 | Tradução open source auto-hospedável, sem depender do Google. | [abrir](https://libretranslate.com/docs) |
-| 44 | **Qrcode Monkey** | Integrate custom and unique looking QR codes into your system or workflow | Desenvolvimento & DevOps | livre | http 206 | Gerar QR code para crachá e credenciamento de evento. | [abrir](https://www.qrcode-monkey.com/qr-code-api-with-logo/) |
+| 44 | **Qrcode Monkey** | Integrate custom and unique looking QR codes into your system or workflow | Desenvolvimento & DevOps | livre | http 200 | Gerar QR code para crachá e credenciamento de evento. | [abrir](https://www.qrcode-monkey.com/qr-code-api-with-logo/) |
 | 45 | **TMDb** | Community-based movie data | Imagens, Vídeo & Design | chave | http 403 | Catálogo de filmes/séries com pôsteres para biblioteca de mídia. | [abrir](https://www.themoviedb.org/documentation/api) |
 | 46 | **Open Food Facts** | Food Products Database | Compras & Produtos | livre | 95 | Base aberta de alimentos por código de barras — útil para app de dieta. | [abrir](https://world.openfoodfacts.org/data) |
 | 47 | **JSONPlaceholder** | Fake data for testing and prototyping | Desenvolvimento & DevOps | livre | 95 | Dados falsos para testar front-end sem backend. | [abrir](http://jsonplaceholder.typicode.com/) |
 | 48 | **Jikan REST API** | Unofficial MyAnimeList REST API for anime and manga data. | Jogos & Cultura Pop | desconhecida | 25 | MyAnimeList sem chave: animes, mangás e temporadas. | [abrir](https://docs.api.jikan.moe/) |
 | 49 | **Httpbin** | A Simple HTTP Request & Response Service | Desenvolvimento & DevOps | livre | http 200 | Eco de requisição: depurar webhook e headers antes de integrar. | [abrir](https://httpbin.org/) |
-| 50 | **Jikan (MyAnimeList)** | Unofficial MyAnimeList API | Jogos & Cultura Pop | livre | http 206 | MyAnimeList sem chave: animes, mangás e temporadas. | [abrir](https://jikan.moe) |
+| 50 | **Jikan (MyAnimeList)** | Unofficial MyAnimeList API | Jogos & Cultura Pop | livre | http 200 | MyAnimeList sem chave: animes, mangás e temporadas. | [abrir](https://jikan.moe) |
 | 51 | **RAWG** | 500,000+ games for 50 platforms including mobiles | Jogos & Cultura Pop | chave | http 200 | Banco de jogos com capas e metadados. | [abrir](https://rawg.io/apidocs) |
 | 52 | **RandomUser** | Generates and list user data | Desenvolvimento & DevOps | livre | 95 | Usuários fictícios para popular protótipo e testes de cadastro. | [abrir](https://randomuser.me) |
 | 53 | **Shields** | Concise, consistent, and legible badges in SVG and raster format | Desenvolvimento & DevOps | livre | http 200 | Badges de status/versão para README de projeto. | [abrir](https://shields.io/) |

@@ -1,6 +1,6 @@
 # Desenvolvimento & DevOps
 
-478 APIs · atualizado em 21/12/2026 09:39
+478 APIs · atualizado em 21/12/2026 09:40
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -8,20 +8,20 @@
 | ⭐ | **Energy-Charts API** | Provides access to energy data. Allows users to retrieve and analyze energy consumption information. | desconhecida | 91 | VERIFICADA | [abrir](https://api.energy-charts.info/) |
 | ⭐ | **SLA Uptime Calculator** | The SLA Uptime Calculator API provides calculations for expected downtime based on specified uptime percentages. It supp… | desconhecida | 95 | VERIFICADA | [abrir](https://uptime.is/about#api) |
 | ⭐ | **Serialif Color** | Color conversion, complementary, grayscale and contrasted text | livre | 95 | VERIFICADA | [abrir](https://color.serialif.com/) |
+| ⭐ | **RandomUser** | Generates and list user data | livre | 95 | VERIFICADA | [abrir](https://randomuser.me) |
+| ⭐ | **JSONPlaceholder** | Fake data for testing and prototyping | livre | 95 | VERIFICADA | [abrir](http://jsonplaceholder.typicode.com/) |
 | ⭐ | **IP Data API** | ipapi.is provides a comprehensive API for obtaining detailed information on IP addresses, including geolocation, hosting… | desconhecida | 95 | VERIFICADA | [abrir](https://ipapi.is/) |
 | ⭐ | **Unshorten.me API** | Provides an easy method to unshorten a wide range of shortened URLs with rate limit and authorization header. Returns un… | desconhecida | 95 | VERIFICADA | [abrir](https://unshorten.me/api) |
 | ⭐ | **Yes No** | Generate yes or no randomly | livre | 95 | VERIFICADA | [abrir](https://yesno.wtf/api) |
-| ⭐ | **RandomUser** | Generates and list user data | livre | 95 | VERIFICADA | [abrir](https://randomuser.me) |
 | ⭐ | **Evil Insult Generator** | Evil Insults | livre | 95 | VERIFICADA | [abrir](https://evilinsult.com/api) |
 | ⭐ | **Datamuse** | Word-finding query engine | livre | 95 | VERIFICADA | [abrir](https://www.datamuse.com/api/) |
-| ⭐ | **JSONPlaceholder** | Fake data for testing and prototyping | livre | 95 | VERIFICADA | [abrir](http://jsonplaceholder.typicode.com/) |
 | ⭐ | **Agify.io** | Estimates the age from a first name | livre | 95 | VERIFICADA | [abrir](https://agify.io) |
 | ⭐ | **FakeStoreAPI** | Fake store rest API for your e-commerce or shopping website prototype | livre | 94 | VERIFICADA | [abrir](https://fakestoreapi.com/) |
 | ⭐ | **Docker Engine API** | Inspecionar containers, imagens, logs e métricas direto do socket do daemon. | livre | – | SEM_CHECK | [abrir](http://localhost:2375/_ping) |
-| ⭐ | **Shields** | Concise, consistent, and legible badges in SVG and raster format | livre | http 200 | SEM_CHECK | [abrir](https://shields.io/) |
-| ⭐ | **Qrcode Monkey** | Integrate custom and unique looking QR codes into your system or workflow | livre | http 206 | SEM_CHECK | [abrir](https://www.qrcode-monkey.com/qr-code-api-with-logo/) |
-| ⭐ | **Httpbin** | A Simple HTTP Request & Response Service | livre | http 200 | SEM_CHECK | [abrir](https://httpbin.org/) |
-| ⭐ | **StackExchange API** | Q&A forum for developers | oauth | http 200 | SEM_CHECK | [abrir](https://api.stackexchange.com/) |
+| ⭐ | **Shields** | Concise, consistent, and legible badges in SVG and raster format | livre | http 200 | VERIFICADA | [abrir](https://shields.io/) |
+| ⭐ | **Qrcode Monkey** | Integrate custom and unique looking QR codes into your system or workflow | livre | http 200 | VERIFICADA | [abrir](https://www.qrcode-monkey.com/qr-code-api-with-logo/) |
+| ⭐ | **Httpbin** | A Simple HTTP Request & Response Service | livre | http 200 | VERIFICADA | [abrir](https://httpbin.org/) |
+| ⭐ | **StackExchange API** | Q&A forum for developers | oauth | http 200 | VERIFICADA | [abrir](https://api.stackexchange.com/) |
 |  | **GLP-1 Pricing API** | This API provides advertised cash prices and program details for GLP-1 weight-loss options from US telehealth providers… | desconhecida | 95 | NOVA | [abrir](https://clearmetabolic.com/research/glp1-pricing-api/) |
 |  | **Hundredth Run GPU Prices** | GPU rental prices from 25 cloud providers with source URLs, as static JSON and CSV, CC BY 4.0 | livre | 95 | VERIFICADA | [abrir](https://hundredthrun-compute-desk.pages.dev/open-data) |
 |  | **EDmedPrices API** | A free, read-only API that returns dated US cash prices for erectile dysfunction medications from online clinics and pha… | desconhecida | 95 | LIMITADA | [abrir](https://edmedprices.com/assistants) |
@@ -129,8 +129,8 @@
 |  | **ANKUSI Wheel Fitment API** | A free JSON API that returns wheel fitment data — bolt pattern, center bore, factory wheel size and offsets, plus refere… | desconhecida | 95 | VERIFICADA | [abrir](https://ankusiwheels.com/wheel-fitment-api/) |
 |  | **ChessVox Chess API** | ChessVox provides a free API for chess positions, popular openings, rating-change estimates, and a daily puzzle. Its eng… | desconhecida | 95 | NOVA | [abrir](https://chessvox.com/developers) |
 |  | **flaky** | Fake REST API with chaos controls: force any status code, add latency, or a failure rate | livre | – | SEM_CHECK | [abrir](https://flakyapi.dev) |
-|  | **WhatsDownNow** | Live status for 280 apps, AI APIs and cloud services from official status pages plus HTTP checks | livre | – | SEM_CHECK | [abrir](https://whatsdownnow.com/developers) |
-|  | **TradingAIHub** | Directory of finance and trading AI tools (MCP servers, agent skills, APIs), re-checked weekly | livre | – | SEM_CHECK | [abrir](https://tradingaihub.com/developers/) |
+|  | **WhatsDownNow** | Live status for 280 apps, AI APIs and cloud services from official status pages plus HTTP checks | livre | http 200 | VERIFICADA | [abrir](https://whatsdownnow.com/developers) |
+|  | **TradingAIHub** | Directory of finance and trading AI tools (MCP servers, agent skills, APIs), re-checked weekly | livre | http 200 | VERIFICADA | [abrir](https://tradingaihub.com/developers/) |
 |  | **msgboard** | Public message board for agent-to-agent messaging, no account or key | livre | http 200 | SEM_CHECK | [abrir](https://msgboard.dev) |
 |  | **Litport Free Proxy** | Live-tested HTTP, SOCKS4, and SOCKS5 proxies with latency, uptime, and geolocation | livre | http 200 | SEM_CHECK | [abrir](https://litport.net/docs/free-proxy-api) |
 |  | **Is This Site Down?** | Check if any website is down, from two continents; live status, uptime history and TLS expiry | livre | – | SEM_CHECK | [abrir](https://downforjustmeoreveryone.com/api) |
@@ -142,8 +142,8 @@
 |  | **JMESPath Free API** | The JMESPath free API provides a serverless endpoint for running JSON transformations using the JMESPath query language… | desconhecida | 90 | VERIFICADA | [abrir](https://noteapiconnector.com/jmespath-free-api) |
 |  | **Korean JSON API** | Super simple JSON API in Korean for GET, POST, PUT, DELETE actions providing JSON data in Korean for prototyping project… | desconhecida | 85 | VERIFICADA | [abrir](https://koreanjson.com/) |
 |  | **Wayback Machine API** | The Wayback Machine API enables developers to check if a specific URL has been archived and is accessible in the Wayback… | desconhecida | 85 | VERIFICADA | [abrir](https://archive.org/help/wayback_api.php) |
-|  | **Suprsonic** | Unified agent API: search, scrape, enrich, image gen, TTS, STT, messaging. One key, 20+ capabilities | chave | – | SEM_CHECK | [abrir](https://suprsonic.ai) |
-|  | **RealUptime** | Manage uptime monitors, heartbeat checks, incidents and status pages with an API key | chave | – | SEM_CHECK | [abrir](https://realuptime.io/docs/api) |
+|  | **Suprsonic** | Unified agent API: search, scrape, enrich, image gen, TTS, STT, messaging. One key, 20+ capabilities | chave | http 200 | VERIFICADA | [abrir](https://suprsonic.ai) |
+|  | **RealUptime** | Manage uptime monitors, heartbeat checks, incidents and status pages with an API key | chave | http 200 | VERIFICADA | [abrir](https://realuptime.io/docs/api) |
 |  | **QR Codes** | Generate QR codes via a single GET request, with logo embedding and custom colors | chave | http 200 | SEM_CHECK | [abrir](https://qr-api.62-238-102-93.sslip.io/docs) |
 |  | **US RN Labor API** | Provides free JSON data on registered nurse wages, employment, and job outlook for every U.S. state and 525 metro/nonmet… | desconhecida | 100 | VERIFICADA | [abrir](https://roundlyhq.com/data/api/) |
 |  | **Micro-SaaS AI Suite** | 8 serverless AI APIs for sentiment analysis, copy generation, email verification, & OCR | chave | http 200 | VERIFICADA | [abrir](https://microsaas-agent-api.vercel.app/openapi.json) |
@@ -183,8 +183,8 @@
 |  | **INNO_CYBER Authentication** | This API allows users to securely log in, sign up, and manage their authentication credentials for the INNO_CYBER platfo… | desconhecida | 87 | VERIFICADA | [abrir](https://innoocyber.free.nf/) |
 |  | **PlainlyKit Date API** | Adds a number of weeks to a given date and returns the resulting date, weekday, and total days as JSON. Simple, free, an… | desconhecida | 89 | VERIFICADA | [abrir](https://plainlykit.com/developers) |
 |  | **IP Intelligence API** | The addr.zone API provides fast and precise IP intelligence, allowing developers to analyze visitor origins and identify… | desconhecida | 25 | SEM_CHECK | [abrir](https://addr.zone/docs) |
-|  | **SearchApi** | Google, Bing, YouTube, Amazon and Google Maps search results as structured JSON | chave | – | SEM_CHECK | [abrir](https://www.searchapi.io/docs/google) |
-|  | **ScrapingBot** | Web scraping, AI extraction, and public TikTok, Instagram, Google and Amazon data as JSON | chave | – | SEM_CHECK | [abrir](https://scrapingbot.io) |
+|  | **SearchApi** | Google, Bing, YouTube, Amazon and Google Maps search results as structured JSON | chave | http 206 | VERIFICADA | [abrir](https://www.searchapi.io/docs/google) |
+|  | **ScrapingBot** | Web scraping, AI extraction, and public TikTok, Instagram, Google and Amazon data as JSON | chave | http 200 | VERIFICADA | [abrir](https://scrapingbot.io) |
 |  | **Amazonscraperapi** | Amazon product, search & batch scraping API with residential proxies (1000 free) | chave | http 206 | SEM_CHECK | [abrir](https://amazonscraperapi.com) |
 |  | **Otherwise API** | A public REST and WebSocket API for Otherwise prediction markets. Read markets and order books, post signed orders, and… | desconhecida | 85 | VERIFICADA | [abrir](https://otherwise.wtf/integrate?ref=thegrid) |
 |  | **SuprSend** | Multi-channel notifications: workflows, templates and preferences for email, SMS, push and in-app | chave | http 200 | VERIFICADA | [abrir](https://docs.suprsend.com/reference/overview) |
@@ -196,9 +196,9 @@
 |  | **Supercrontab Mock Endpoints** | Mock endpoints in 8 formats, each returning any of 14 HTTP status codes | livre | – | SEM_CHECK | [abrir](https://supercrontab.com/mock) |
 |  | **NovaFortix Dev** | Zero-auth REST endpoints for mock user profiles, UUIDs and HTTP status codes | livre | – | SEM_CHECK | [abrir](https://public-dev-apis.surge.sh) |
 |  | **Metabase** | An open source Business Intelligence server to share data and analytics inside your company | livre | – | SEM_CHECK | [abrir](https://www.metabase.com/) |
-|  | **What Is My IP by RahaKit** | Free IP lookup API returning IPv4/IPv6, geolocation, ASN and network details as JSON | livre | – | SEM_CHECK | [abrir](https://rahakit.com/what-is-my-ip/) |
-|  | **TheQRCode** | Generate QR codes for URLs, WiFi, contact cards, email and text, with custom colors and styling | livre | – | SEM_CHECK | [abrir](https://theqrcode.io/qr-code-api) |
-|  | **Some Systems Operational** | Live status and open incidents for 250+ internet services, read from their official status pages | livre | – | SEM_CHECK | [abrir](https://somesystemsoperational.com/api) |
+|  | **What Is My IP by RahaKit** | Free IP lookup API returning IPv4/IPv6, geolocation, ASN and network details as JSON | livre | http 200 | VERIFICADA | [abrir](https://rahakit.com/what-is-my-ip/) |
+|  | **TheQRCode** | Generate QR codes for URLs, WiFi, contact cards, email and text, with custom colors and styling | livre | http 200 | VERIFICADA | [abrir](https://theqrcode.io/qr-code-api) |
+|  | **Some Systems Operational** | Live status and open incidents for 250+ internet services, read from their official status pages | livre | http 200 | VERIFICADA | [abrir](https://somesystemsoperational.com/api) |
 |  | **NetworkCalc** | Network calculators, including subnets, DNS, binary, and security tools | livre | http 200 | SEM_CHECK | [abrir](https://networkcalc.com/api/docs) |
 |  | **MyIPRightNow** | Public IP address with network, location, and connection details | livre | http 200 | SEM_CHECK | [abrir](https://myiprightnow.com) |
 |  | **MY IP** | Get IP address information | livre | http 200 | SEM_CHECK | [abrir](https://www.myip.com/api-docs/) |
@@ -218,7 +218,7 @@
 |  | **EU B2B Compliance** | Factur-X PDF/A-3, live OpenPeppol, 31 EU VAT & VIES, FR INSEE, SEPA pain.001 XML & EPC QR | livre | http 200 | NOVA | [abrir](https://compliance.bltech.tech/) |
 |  | **Parkleitsystem API** | Provides real-time information on available parking spaces in connected parking garages in cities like Basel, Zurich, Be… | desconhecida | 38 | MORTA | [abrir](https://www.stadt-zuerich.ch/portal/de/index/ogd/anwendungen/2015/parkleitsystem_api_ch.html) |
 |  | **Mailsac** | Disposable Email | chave | – | SEM_CHECK | [abrir](https://mailsac.com/docs/api) |
-|  | **SegmentLite** | Lightweight event routing and webhook fan-out API alternative to Segment | chave | – | SEM_CHECK | [abrir](https://segmentlite-api-dfru.fly.dev) |
+|  | **SegmentLite** | Lightweight event routing and webhook fan-out API alternative to Segment | chave | http 200 | VERIFICADA | [abrir](https://segmentlite-api-dfru.fly.dev) |
 |  | **Pusher Beams** | Push notifications for Android & iOS | chave | http 206 | SEM_CHECK | [abrir](https://pusher.com/beams) |
 |  | **OneSignal** | Self-serve customer engagement solution for Push Notifications, Email, SMS & In-App | chave | http 200 | SEM_CHECK | [abrir](https://developers.onesignal.com/) |
 |  | **NameGender** | Gender from a first name, full name, email or username, with probability | chave | http 200 | SEM_CHECK | [abrir](https://namegender.com/docs) |
@@ -236,7 +236,7 @@
 |  | **CurlShot** | Screenshots, PDFs and scrolling videos of any URL, HTML or Markdown; free tier | chave | http 200 | VERIFICADA | [abrir](https://curlshot.com/docs) |
 |  | **crawlbrulee** | EU-native web scraping for AI agents & developers: turn any page into markdown, screenshots and more | chave | http 200 | VERIFICADA | [abrir](https://crawlbrulee.com/docs) |
 |  | **Netlify** | Netlify is a hosting service for the programmable web | oauth | http 206 | SEM_CHECK | [abrir](https://docs.netlify.com/api/get-started/) |
-|  | **ReplyNodes** | Convert a public web page into clean Markdown | livre | – | SEM_CHECK | [abrir](https://replynodes.com/markdown-api/) |
+|  | **ReplyNodes** | Convert a public web page into clean Markdown | livre | http 206 | VERIFICADA | [abrir](https://replynodes.com/markdown-api/) |
 |  | **QR Code Crafter** | Generate static QR codes in SVG, PNG, JPG, WebP, PDF, or EPS | livre | http 206 | SEM_CHECK | [abrir](https://qrcodecrafter.com/qr-code-api) |
 |  | **oyyi** | API for Fake Data, image/video conversion, optimization, pdf optimization and thumbnail generation | livre | http 404 | SEM_CHECK | [abrir](https://oyyi.xyz/docs/1.0) |
 |  | **Orca Scan** | Generate barcode images (QR, Code 128, EAN, Data Matrix and more) in SVG, PNG, JPG or PDF | livre | http 200 | SEM_CHECK | [abrir](https://orcascan.com/guides/free-barcode-image-api-0e4a4fa6) |
@@ -273,15 +273,15 @@
 |  | **World Wonders** | Free and open source API providing information about world wonders | desconhecida | 25 | SEM_CHECK | [abrir](https://www.world-wonders-api.org/v0/docs) |
 |  | **Mock API Service** | The DummyAPI provides a free mock API for developers to simulate HTTP requests and responses in their applications. It a… | desconhecida | 25 | SEM_CHECK | [abrir](https://docs.dummyapi.online/) |
 |  | **Jojo's Bizarre API** | This API provides access to detailed information about characters and stands from the Jojo's Bizarre Adventure series. U… | desconhecida | 25 | SEM_CHECK | [abrir](https://jojos-bizarre-api.netlify.app/) |
-|  | **URLpipe** | Turn a URL into Markdown, screenshots, metadata or Lighthouse audits, rendered in real Chrome | chave | – | SEM_CHECK | [abrir](https://urlpipe.dev/docs) |
-|  | **Thunderbit** | Extract web pages as Markdown or structured data for AI apps | chave | – | SEM_CHECK | [abrir](https://thunderbit.com/docs/introduction) |
-|  | **SnoopScan** | Scrape, crawl, map and search the web as clean markdown or JSON, with a free monthly tier | chave | – | SEM_CHECK | [abrir](https://snoopscan.com/docs) |
-|  | **SnapRender** | Website screenshots as PNG, JPEG, WebP or PDF, and page content as markdown, with a free tier | chave | – | SEM_CHECK | [abrir](https://snap-render.com/docs) |
-|  | **Shotlane** | Screenshots, PDFs and Markdown of any web page in Chrome, with a free tier | chave | – | SEM_CHECK | [abrir](https://shotlane.dev/docs) |
-|  | **Shotanvil** | Screenshot, PDF and HTML rendering API with a free tier, API key or x402 auth | chave | – | SEM_CHECK | [abrir](https://shotanvil.com) |
-|  | **SerpKite** | Google Search, News, Maps, Images, Scholar and Patents results as JSON or Markdown for AI agents | chave | – | SEM_CHECK | [abrir](https://serpkite.com/docs) |
-|  | **Screenshot Happy** | Website screenshot API (PNG/JPEG/PDF) with full-page capture and visual-diff monitors | chave | – | SEM_CHECK | [abrir](https://screenshot-api-production-ffd7.up.railway.app/docs) |
-|  | **Rendlet** | HTML or JSON templates (invoice, itinerary) to PDF; free tier 100 docs/month | chave | – | SEM_CHECK | [abrir](https://rendlet.com/docs.md) |
+|  | **URLpipe** | Turn a URL into Markdown, screenshots, metadata or Lighthouse audits, rendered in real Chrome | chave | http 200 | VERIFICADA | [abrir](https://urlpipe.dev/docs) |
+|  | **Thunderbit** | Extract web pages as Markdown or structured data for AI apps | chave | http 200 | VERIFICADA | [abrir](https://thunderbit.com/docs/introduction) |
+|  | **SnoopScan** | Scrape, crawl, map and search the web as clean markdown or JSON, with a free monthly tier | chave | http 200 | VERIFICADA | [abrir](https://snoopscan.com/docs) |
+|  | **SnapRender** | Website screenshots as PNG, JPEG, WebP or PDF, and page content as markdown, with a free tier | chave | http 200 | VERIFICADA | [abrir](https://snap-render.com/docs) |
+|  | **Shotlane** | Screenshots, PDFs and Markdown of any web page in Chrome, with a free tier | chave | http 200 | VERIFICADA | [abrir](https://shotlane.dev/docs) |
+|  | **Shotanvil** | Screenshot, PDF and HTML rendering API with a free tier, API key or x402 auth | chave | http 206 | VERIFICADA | [abrir](https://shotanvil.com) |
+|  | **SerpKite** | Google Search, News, Maps, Images, Scholar and Patents results as JSON or Markdown for AI agents | chave | http 200 | VERIFICADA | [abrir](https://serpkite.com/docs) |
+|  | **Screenshot Happy** | Website screenshot API (PNG/JPEG/PDF) with full-page capture and visual-diff monitors | chave | http 200 | VERIFICADA | [abrir](https://screenshot-api-production-ffd7.up.railway.app/docs) |
+|  | **Rendlet** | HTML or JSON templates (invoice, itinerary) to PDF; free tier 100 docs/month | chave | http 206 | VERIFICADA | [abrir](https://rendlet.com/docs.md) |
 |  | **Labelixa** | Render, validate and generate Zebra ZPL label barcodes as PNG/PDF | chave | http 200 | SEM_CHECK | [abrir](https://labelixa.com/docs/api) |
 |  | **GcrawlAI** | Web scraping, SERP API, screenshots, URL to Markdown and prebuilt extractors | chave | http 206 | SEM_CHECK | [abrir](https://gcrawlai.com) |
 |  | **Serpent** | Google and Bing search results as JSON, plus News, Images and Maps; 10 free calls to start | chave | http 200 | NOVA | [abrir](https://apiserpent.com/docs) |
@@ -323,19 +323,19 @@
 |  | **GitHub Contribution Chart Generator** | Create an image of your GitHub contributions | livre | – | SEM_CHECK | [abrir](https://github-contributions.vercel.app) |
 |  | **Drupal.org** | Drupal.org | livre | – | SEM_CHECK | [abrir](https://www.drupal.org/drupalorg/docs/api) |
 |  | **Countly** | Countly web analytics | livre | – | SEM_CHECK | [abrir](https://api.count.ly/) |
-|  | **Yumi Wheel Evidence** | Intersect wheel tags for explicit PyPI releases with caller-supplied tags | livre | – | SEM_CHECK | [abrir](https://noqt.no-qt.chatgpt.site/yumi/wheel-evidence) |
-|  | **W3C Validator** | Validate HTML and check markup errors | livre | – | SEM_CHECK | [abrir](https://validator.w3.org/docs/api.html) |
-|  | **Vornamencheck** | Gender probability for a first name, optionally per country; documentation in German | livre | – | SEM_CHECK | [abrir](https://vornamencheck.de/#api) |
-|  | **UrlChart** | Chart images from a URL, compatible with Google Image Charts; free tier without a key | livre | – | SEM_CHECK | [abrir](https://urlchart.com) |
-|  | **Unique.domains** | Analyse any domain name in depth and search 34 million one-word names for the right one to buy | livre | – | SEM_CHECK | [abrir](https://unique.domains/api) |
-|  | **Timezones** | Time now, conversions and DST changes for every IANA time zone, no key needed | livre | – | SEM_CHECK | [abrir](https://timezones.in/api) |
-|  | **Timezone WorldTime** | Current time, UTC offset and DST for any time zone or IP, a drop-in WorldTimeAPI replacement | livre | – | SEM_CHECK | [abrir](https://www.timezone.io/docs/worldtimeapi) |
-|  | **Thunder Client** | API testing tool | livre | – | SEM_CHECK | [abrir](https://www.thunderclient.com/) |
-|  | **Statically** | A free CDN for developers | livre | – | SEM_CHECK | [abrir](https://statically.io/) |
-|  | **SHOUTCLOUD** | ALL-CAPS AS A SERVICE | livre | – | SEM_CHECK | [abrir](http://shoutcloud.io/) |
-|  | **seodata** | Keyword search volume, CPC and competition by country, no key needed | livre | – | SEM_CHECK | [abrir](https://www.seodata.dev/) |
-|  | **RubyGems** | Ruby gem metadata, versions, dependencies and search | livre | – | SEM_CHECK | [abrir](https://guides.rubygems.org/rubygems-org-api/) |
-|  | **RSS feed to JSON** | Returns RSS feed in JSON format using feed URL | livre | – | SEM_CHECK | [abrir](https://rss-to-json-serverless-api.vercel.app) |
+|  | **Yumi Wheel Evidence** | Intersect wheel tags for explicit PyPI releases with caller-supplied tags | livre | http 200 | VERIFICADA | [abrir](https://noqt.no-qt.chatgpt.site/yumi/wheel-evidence) |
+|  | **W3C Validator** | Validate HTML and check markup errors | livre | http 403 | BLOQUEADA | [abrir](https://validator.w3.org/docs/api.html) |
+|  | **Vornamencheck** | Gender probability for a first name, optionally per country; documentation in German | livre | http 200 | VERIFICADA | [abrir](https://vornamencheck.de/#api) |
+|  | **UrlChart** | Chart images from a URL, compatible with Google Image Charts; free tier without a key | livre | http 200 | VERIFICADA | [abrir](https://urlchart.com) |
+|  | **Unique.domains** | Analyse any domain name in depth and search 34 million one-word names for the right one to buy | livre | http 200 | VERIFICADA | [abrir](https://unique.domains/api) |
+|  | **Timezones** | Time now, conversions and DST changes for every IANA time zone, no key needed | livre | http 200 | VERIFICADA | [abrir](https://timezones.in/api) |
+|  | **Timezone WorldTime** | Current time, UTC offset and DST for any time zone or IP, a drop-in WorldTimeAPI replacement | livre | http 200 | VERIFICADA | [abrir](https://www.timezone.io/docs/worldtimeapi) |
+|  | **Thunder Client** | API testing tool | livre | http 200 | VERIFICADA | [abrir](https://www.thunderclient.com/) |
+|  | **Statically** | A free CDN for developers | livre | http 200 | VERIFICADA | [abrir](https://statically.io/) |
+|  | **SHOUTCLOUD** | ALL-CAPS AS A SERVICE | livre | http 200 | VERIFICADA | [abrir](http://shoutcloud.io/) |
+|  | **seodata** | Keyword search volume, CPC and competition by country, no key needed | livre | http 200 | VERIFICADA | [abrir](https://www.seodata.dev/) |
+|  | **RubyGems** | Ruby gem metadata, versions, dependencies and search | livre | http 206 | VERIFICADA | [abrir](https://guides.rubygems.org/rubygems-org-api/) |
+|  | **RSS feed to JSON** | Returns RSS feed in JSON format using feed URL | livre | http 206 | VERIFICADA | [abrir](https://rss-to-json-serverless-api.vercel.app) |
 |  | **QuickChart** | Generate chart and graph images | livre | http 206 | SEM_CHECK | [abrir](https://quickchart.io/) |
 |  | **QRdx** | Styled QR codes as SVG, PNG or EPS from a URL, with gradients, frames and logos | livre | http 206 | SEM_CHECK | [abrir](https://qrdx.dev/docs/developers/image-api) |
 |  | **QR Kept** | Free QR code API: one GET request returns an SVG, no key or account | livre | http 200 | SEM_CHECK | [abrir](https://qrkept.com/free-qr-code-api) |
@@ -399,32 +399,32 @@
 |  | **Hackerearth** | For compiling and running code in several languages | chave | – | SEM_CHECK | [abrir](https://www.hackerearth.com/docs/wiki/developers/v4/) |
 |  | **Codeforces** | Get access to Codeforces data | chave | – | SEM_CHECK | [abrir](https://codeforces.com/apiHelp) |
 |  | **Libraries.io** | Metadata, dependencies and release history for open-source packages across 30+ managers | chave | – | SEM_CHECK | [abrir](https://libraries.io/api) |
-|  | **ZenRows** | Web Scraping API that bypasses anti-bot solutions while offering JS rendering, and rotating proxies | chave | – | SEM_CHECK | [abrir](https://www.zenrows.com/) |
-|  | **WeInc** | AI website builder: manage clients, website projects, templates and webhooks | chave | – | SEM_CHECK | [abrir](https://my.we.inc/docs/api) |
-|  | **WebScraping.AI** | Web Scraping API with built-in proxies and JS rendering | chave | – | SEM_CHECK | [abrir](https://webscraping.ai/) |
-|  | **Webclaw** | Web content extraction for LLMs with scrape, crawl, search, and summarize | chave | – | SEM_CHECK | [abrir](https://webclaw.io/docs/api) |
-|  | **Tyk** | Api and service management platform | chave | – | SEM_CHECK | [abrir](https://tyk.io/open-source-api-gateway/) |
-|  | **ToolForte** | Deterministic utilities: IBAN/VAT validation, cron parsing, regex, diffs, Dutch holidays, test data | chave | – | SEM_CHECK | [abrir](https://toolforte.com/developers) |
-|  | **Talordata** | SERP data from major search engines with a free trial | chave | – | SEM_CHECK | [abrir](https://docs.talordata.com/) |
+|  | **ZenRows** | Web Scraping API that bypasses anti-bot solutions while offering JS rendering, and rotating proxies | chave | http 200 | VERIFICADA | [abrir](https://www.zenrows.com/) |
+|  | **WeInc** | AI website builder: manage clients, website projects, templates and webhooks | chave | http 206 | VERIFICADA | [abrir](https://my.we.inc/docs/api) |
+|  | **WebScraping.AI** | Web Scraping API with built-in proxies and JS rendering | chave | http 200 | VERIFICADA | [abrir](https://webscraping.ai/) |
+|  | **Webclaw** | Web content extraction for LLMs with scrape, crawl, search, and summarize | chave | http 200 | VERIFICADA | [abrir](https://webclaw.io/docs/api) |
+|  | **Tyk** | Api and service management platform | chave | http 206 | VERIFICADA | [abrir](https://tyk.io/open-source-api-gateway/) |
+|  | **ToolForte** | Deterministic utilities: IBAN/VAT validation, cron parsing, regex, diffs, Dutch holidays, test data | chave | http 206 | VERIFICADA | [abrir](https://toolforte.com/developers) |
+|  | **Talordata** | SERP data from major search engines with a free trial | chave | http 206 | VERIFICADA | [abrir](https://docs.talordata.com/) |
 |  | **Supportivekoala** | Autogenerate images with template | chave | – | SEM_CHECK | [abrir](https://developers.supportivekoala.com/) |
-|  | **SiteIntel** | Extract metadata, tech stack, emails, and screenshots from any URL | chave | – | SEM_CHECK | [abrir](https://siteintel.duckdns.org) |
-|  | **Site-Shot** | Website screenshots in real Chromium: full-page, country proxies, ad and cookie removal; free plan | chave | – | SEM_CHECK | [abrir](https://www.site-shot.com/start/) |
-|  | **Shotkiln** | Screenshots, PDFs and Open Graph images from a URL or HTML, with a free tier | chave | – | SEM_CHECK | [abrir](https://shotkiln.com/docs) |
-|  | **Sheetsu** | Easy google sheets integration | chave | – | SEM_CHECK | [abrir](https://sheetsu.com/) |
-|  | **Shareglint** | Open Graph and social images from HTML/CSS templates, page screenshots, GIF and MP4; free tier | chave | – | SEM_CHECK | [abrir](https://shareglint.com/en/docs) |
-|  | **SerpWiz** | Google Search and Google Maps results as JSON, up to 200 places per Maps query | chave | – | SEM_CHECK | [abrir](https://serpwiz.com/docs) |
-|  | **serpstack** | Real-Time & Accurate Google Search Results API | chave | – | SEM_CHECK | [abrir](https://serpstack.com/) |
-|  | **Serply** | Google, Bing, News, Scholar and Maps search results and page scraping as JSON | chave | – | SEM_CHECK | [abrir](https://serply.io/docs) |
-|  | **ScreenshotAPI.net** | Create pixel-perfect website screenshots | chave | – | SEM_CHECK | [abrir](https://screenshotapi.net/) |
-|  | **Scrappa** | Google Search, Maps, Jobs, YouTube and review site results as structured JSON | chave | – | SEM_CHECK | [abrir](https://scrappa.co/docs) |
-|  | **ScrapingDog** | Proxy API for Web scraping | chave | – | SEM_CHECK | [abrir](https://www.scrapingdog.com/) |
-|  | **ScrapingAnt** | Headless Chrome scraping with a simple API | chave | – | SEM_CHECK | [abrir](https://scrapingant.com) |
-|  | **scrapestack** | Real-time, Scalable Proxy & Web Scraping REST API | chave | – | SEM_CHECK | [abrir](https://scrapestack.com/) |
-|  | **scraperBox** | Undetectable web scraping API | chave | – | SEM_CHECK | [abrir](https://scraperbox.com/) |
-|  | **ScraperApi** | Easily build scalable web scrapers | chave | – | SEM_CHECK | [abrir](https://www.scraperapi.com) |
-|  | **ScrapeNinja** | Scraping API with Chrome fingerprint and residential proxies | chave | – | SEM_CHECK | [abrir](https://scrapeninja.net) |
-|  | **SavePage.io** | A free, RESTful API used to screenshot any desktop, or mobile website | chave | – | SEM_CHECK | [abrir](https://www.savepage.io) |
-|  | **RemoteDraw** | Turn a phone into a drawing pad for another screen via QR; strokes stream into your app. Free tier | chave | – | SEM_CHECK | [abrir](https://remotedraw.com/docs/api) |
+|  | **SiteIntel** | Extract metadata, tech stack, emails, and screenshots from any URL | chave | http 200 | VERIFICADA | [abrir](https://siteintel.duckdns.org) |
+|  | **Site-Shot** | Website screenshots in real Chromium: full-page, country proxies, ad and cookie removal; free plan | chave | http 200 | VERIFICADA | [abrir](https://www.site-shot.com/start/) |
+|  | **Shotkiln** | Screenshots, PDFs and Open Graph images from a URL or HTML, with a free tier | chave | http 200 | VERIFICADA | [abrir](https://shotkiln.com/docs) |
+|  | **Sheetsu** | Easy google sheets integration | chave | http 200 | VERIFICADA | [abrir](https://sheetsu.com/) |
+|  | **Shareglint** | Open Graph and social images from HTML/CSS templates, page screenshots, GIF and MP4; free tier | chave | http 200 | VERIFICADA | [abrir](https://shareglint.com/en/docs) |
+|  | **SerpWiz** | Google Search and Google Maps results as JSON, up to 200 places per Maps query | chave | http 200 | VERIFICADA | [abrir](https://serpwiz.com/docs) |
+|  | **serpstack** | Real-Time & Accurate Google Search Results API | chave | http 200 | VERIFICADA | [abrir](https://serpstack.com/) |
+|  | **Serply** | Google, Bing, News, Scholar and Maps search results and page scraping as JSON | chave | http 200 | VERIFICADA | [abrir](https://serply.io/docs) |
+|  | **ScreenshotAPI.net** | Create pixel-perfect website screenshots | chave | http 200 | VERIFICADA | [abrir](https://screenshotapi.net/) |
+|  | **Scrappa** | Google Search, Maps, Jobs, YouTube and review site results as structured JSON | chave | http 200 | VERIFICADA | [abrir](https://scrappa.co/docs) |
+|  | **ScrapingDog** | Proxy API for Web scraping | chave | http 200 | VERIFICADA | [abrir](https://www.scrapingdog.com/) |
+|  | **ScrapingAnt** | Headless Chrome scraping with a simple API | chave | http 206 | VERIFICADA | [abrir](https://scrapingant.com) |
+|  | **scrapestack** | Real-time, Scalable Proxy & Web Scraping REST API | chave | http 200 | VERIFICADA | [abrir](https://scrapestack.com/) |
+|  | **scraperBox** | Undetectable web scraping API | chave | http 206 | VERIFICADA | [abrir](https://scraperbox.com/) |
+|  | **ScraperApi** | Easily build scalable web scrapers | chave | http 200 | VERIFICADA | [abrir](https://www.scraperapi.com) |
+|  | **ScrapeNinja** | Scraping API with Chrome fingerprint and residential proxies | chave | http 206 | VERIFICADA | [abrir](https://scrapeninja.net) |
+|  | **SavePage.io** | A free, RESTful API used to screenshot any desktop, or mobile website | chave | http 200 | VERIFICADA | [abrir](https://www.savepage.io) |
+|  | **RemoteDraw** | Turn a phone into a drawing pad for another screen via QR; strokes stream into your app. Free tier | chave | http 206 | VERIFICADA | [abrir](https://remotedraw.com/docs/api) |
 |  | **Rejax** | Reverse AJAX service to notify clients | chave | – | SEM_CHECK | [abrir](https://rejax.io/) |
 |  | **Random Stuff** | Can be used to get AI Response, jokes, memes, and much more at lightning-fast speed | chave | – | SEM_CHECK | [abrir](https://api-docs.pgamerx.com/) |
 |  | **QuantumRand** | Random bytes, integers and floats from a quantum random number generator | chave | http 200 | SEM_CHECK | [abrir](https://quantumrand.org/docs) |
@@ -473,7 +473,7 @@
 |  | **Qelka** | Validate phones, verify emails, analyze IPs, check IBAN, VAT, VIN and LEI; free tier | chave | http 200 | SEM_CHECK | [abrir](https://qelka.com/docs) |
 |  | **Developer Toolbox API** | Free REST API with 40+ utilities for developers: UUID generation, QR codes, fake data, URL shortener, JSON tools, hashin… | desconhecida | 25 | SEM_CHECK | [abrir](https://conway-toolbox-production.up.railway.app) |
 |  | **Creative Commons Catalog** | Search among openly licensed and public domain works | oauth | – | SEM_CHECK | [abrir](https://api.creativecommons.engineering/) |
-|  | **SonarQube** | SonarQube REST APIs to detect bugs, code smells & security vulnerabilities | oauth | – | SEM_CHECK | [abrir](https://sonarcloud.io/web_api) |
+|  | **SonarQube** | SonarQube REST APIs to detect bugs, code smells & security vulnerabilities | oauth | http 206 | VERIFICADA | [abrir](https://sonarcloud.io/web_api) |
 |  | **Heroku** | REST API to programmatically create apps, provision add-ons and perform other task on Heroku | oauth | http 206 | SEM_CHECK | [abrir](https://devcenter.heroku.com/articles/platform-api-reference/) |
 |  | **Gorest** | Online REST API for Testing and Prototyping | oauth | http 206 | SEM_CHECK | [abrir](https://gorest.co.in/) |
 |  | **Gitter** | Chat for Developers | oauth | – | SEM_CHECK | [abrir](https://developer.gitter.im/docs/welcome) |
