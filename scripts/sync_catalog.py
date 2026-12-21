@@ -838,7 +838,8 @@ def upsert(con, rows, ult_nov_date, known):
         if antigo and (antigo.get('falhas_seguidas') or 0) >= 3:
             row['flag'] = 'MORTA'          # 3+ falhas ao vivo seguidas vencem a telemetria
         row['mudou_em'] = mudou_em
-        row['last_checked'] = agora if (row['http_status'] or row['health']) else ''
+        row['last_checked'] = (agora if (row['http_status'] or row['health'])
+                               else (antigo.get('last_checked') or '') if antigo else '')
         row['ultima_vez'] = agora
         if antigo and not row.get('http_status'):
             row['http_status'] = antigo.get('http_status') or 0   # não perder verificação anterior
@@ -1025,12 +1026,13 @@ def write_readme(con, rows, cats, n_dest, novas_hist):
         L.append(f'| `{f}` | {doc} | {flags.get(f, 0)} |')
     L.append(f'| `SUMIDA` | desapareceu das listas de origem na última varredura | {flags.get("SUMIDA", 0)} |')
 
-    verificadas = cur.execute("SELECT COUNT(*) FROM apis WHERE last_checked <> ''").fetchone()[0]
+    verificadas = cur.execute('SELECT COUNT(*) FROM apis WHERE http_status > 0').fetchone()[0]
+    tentativas = cur.execute("SELECT COUNT(*) FROM apis WHERE last_checked <> ''").fetchone()[0]
     n_checks = cur.execute('SELECT COUNT(*) FROM checagens').fetchone()[0]
     pct = round(verificadas * 100 / len(rows)) if rows else 0
     L.append('\n## Verificação ao vivo\n')
-    L.append(f'{verificadas} de {len(rows)} APIs ({pct}%) já tiveram health-check ao vivo · '
-             f'{n_checks} checagens registradas em `checagens`.')
+    L.append(f'{verificadas} de {len(rows)} APIs ({pct}%) responderam ao último health-check · '
+             f'{tentativas} já testadas · {n_checks} checagens registradas na tabela `checagens`.')
     L.append('\nO verificador é rotativo: a cada rodada testa ~1/3 do backlog que está sem '
              'verificação (máx. 600 URLs, 20 em paralelo, timeout 5 s), sempre as mais antigas '
              'primeiro. Hosts locais (`localhost`, faixas privadas, `.local`) ficam fora — não faz '

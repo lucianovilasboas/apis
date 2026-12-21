@@ -66,7 +66,7 @@ O banco `db/apis.db` é gerado localmente (fora do Git, para não engordar o his
 
 ## Verificação ao vivo
 
-1190 de 3163 APIs (38%) já tiveram health-check ao vivo · 1200 checagens registradas em `checagens`.
+987 de 3163 APIs (31%) responderam ao último health-check · 1690 já testadas · 1200 checagens registradas na tabela `checagens`.
 
 O verificador é rotativo: a cada rodada testa ~1/3 do backlog que está sem verificação (máx. 600 URLs, 20 em paralelo, timeout 5 s), sempre as mais antigas primeiro. Hosts locais (`localhost`, faixas privadas, `.local`) ficam fora — não faz sentido testar de fora. 3 falhas seguidas sem resposta → flag `MORTA`.
 
@@ -117,11 +117,11 @@ python3 -c "import sqlite3;c=sqlite3.connect('db/apis.db');print(c.execute('SELE
 | Quando | Total na fonte | No banco | Novas | Alterações |
 |---|---|---|---|---|
 | 2026-12-21 09:39 | 3146 | 3163 | 40 | 0 |
+| 2026-12-21 09:39 | 3146 | 3163 | 40 | 0 |
 | 2026-12-21 09:38 | 3146 | 3163 | 40 | 0 |
 | 2026-12-21 09:37 | 3146 | 3163 | 40 | 0 |
 | 2026-12-21 09:36 | 3146 | 3163 | 40 | 0 |
 | 2026-12-21 09:32 | 3146 | 3163 | 40 | 0 |
-| 2026-12-21 09:32 | 3146 | 3163 | 40 | 13 |
 
 ## Fontes
 
