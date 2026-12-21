@@ -4,16 +4,16 @@
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
-| ⭐ | **Open Library** | Books, book covers and related data | livre | 82 | VERIFICADA | [abrir](https://openlibrary.org/developers/api) |
 | ⭐ | **Launch Library 2** | Spaceflight launches and events database | livre | 89 | VERIFICADA | [abrir](https://thespacedevs.com/llapi) |
 | ⭐ | **Chinese Text Project** | Online open-access digital library for pre-modern Chinese texts | livre | 90 | VERIFICADA | [abrir](https://ctext.org/tools/api) |
+| ⭐ | **Open Library** | Books, book covers and related data | livre | 82 | VERIFICADA | [abrir](https://openlibrary.org/developers/api) |
 | ⭐ | **World Bank** | World Data | livre | 95 | VERIFICADA | [abrir](https://datahelpdesk.worldbank.org/knowledgebase/topics/125589) |
 | ⭐ | **USGS Earthquake Hazards Program** | Earthquakes data real-time | livre | 95 | VERIFICADA | [abrir](https://earthquake.usgs.gov/fdsnws/event/1/) |
 | ⭐ | **Sunrise and Sunset** | Sunset and sunrise times for a given latitude and longitude | livre | 95 | VERIFICADA | [abrir](https://sunrise-sunset.org/api) |
 | ⭐ | **Free Dictionary** | Definitions, phonetics, pronunciations, parts of speech, examples, synonyms | livre | 95 | VERIFICADA | [abrir](https://dictionaryapi.dev/) |
 | ⭐ | **Crossref** | The Crossref REST API allows users to search and retrieve metadata for scholarly works, including DOIs, ISSNs, and funde… | desconhecida | 95 | VERIFICADA | [abrir](http://api.crossref.org/swagger-ui/index.html) |
 | ⭐ | **NASA InSight** | Mars weather data from InSight lander | chave | 85 | VERIFICADA | [abrir](https://api.nasa.gov/) |
-| ⭐ | **arXiv** | Curated research-sharing platform: physics, mathematics, quantitative finance, and economics | livre | http 200 | VERIFICADA | [abrir](https://info.arxiv.org/help/api/user-manual.html) |
+| ⭐ | **arXiv** | Curated research-sharing platform: physics, mathematics, quantitative finance, and economics | livre | – | SEM_CHECK | [abrir](https://info.arxiv.org/help/api/user-manual.html) |
 |  | **Sovereign Logos** | Septuagint, KJV with Apocrypha, Geneva and WEB Bible text with citation links | livre | 90 | VERIFICADA | [abrir](https://sovereignlogos.com/developers) |
 |  | **TLE** | Satellite information | livre | 89 | VERIFICADA | [abrir](https://tle.ivanstanojevic.me/#/docs) |
 |  | **isEven (humor)** | Check if a number is even | livre | 90 | VERIFICADA | [abrir](https://isevenapi.xyz/) |

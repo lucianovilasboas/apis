@@ -9,8 +9,8 @@
 | ⭐ | **IP Address Details** | Find geolocation with ip address | livre | 95 | VERIFICADA | [abrir](https://ipinfo.io/) |
 | ⭐ | **IPify** | A simple IP Address API | livre | 95 | VERIFICADA | [abrir](https://www.ipify.org/) |
 | ⭐ | **EPSS** | Exploit Prediction Scoring System scores for CVEs, published daily by FIRST | livre | 90 | VERIFICADA | [abrir](https://api.first.org/epss/) |
-| ⭐ | **Traefik API** | Routers, services, middlewares e health dos backends do proxy, em JSON. | livre | http 404 | URL_BASE | [abrir](http://localhost:8080/api/http/routers) |
-| ⭐ | **ZeroTier Central API** | Gerenciar redes, membros, autorizações e rotas da malha ZeroTier via token. | chave | http 200 | VERIFICADA | [abrir](https://api.zerotier.com/api/v1/status) |
+| ⭐ | **Traefik API** | Routers, services, middlewares e health dos backends do proxy, em JSON. | livre | – | SEM_CHECK | [abrir](http://localhost:8080/api/http/routers) |
+| ⭐ | **ZeroTier Central API** | Gerenciar redes, membros, autorizações e rotas da malha ZeroTier via token. | chave | – | SEM_CHECK | [abrir](https://api.zerotier.com/api/v1/status) |
 |  | **TrustGate** | MCP server trust monitoring: rug-pull & toxic-combination diffs | chave | – | SEM_CHECK | [abrir](https://trustgate.getingeniousai.com/openapi.json) |
 |  | **MCPScan** | MCP server security scanner. Detects authentication gaps, exposed tools and dangerous capabilities in Model Context Prot… | desconhecida | 25 | SEM_CHECK | [abrir](https://mcpscan.chitacloud.dev) |
 |  | **Who Got Hacked** | Breach records from US regulator filings and Have I Been Pwned, by organization or domain | livre | 95 | VERIFICADA | [abrir](https://whogothacked.com/developers) |

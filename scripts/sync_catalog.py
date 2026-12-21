@@ -677,6 +677,20 @@ def connect():
 
 CAMPOS_DIFF = ['nome', 'categoria', 'descricao', 'url', 'auth_tipo', 'health',
                'reliability', 'popularidade', 'dead_count']
+# variação abaixo do limite não conta como mudança (ruído de telemetria)
+TOLERANCIA = {'health': 5, 'reliability': 5, 'popularidade': 50, 'dead_count': 1}
+
+
+def mudou_de_fato(campo, antigo, novo):
+    if str(antigo or '') == str(novo or ''):
+        return False
+    tol = TOLERANCIA.get(campo)
+    if tol is not None:
+        try:
+            return abs(int(float(antigo)) - int(float(novo))) >= tol
+        except (TypeError, ValueError):
+            return True
+    return True
 
 
 def upsert(con, rows, ult_nov_date, known):
@@ -696,7 +710,7 @@ def upsert(con, rows, ult_nov_date, known):
         if antigo:
             for campo in CAMPOS_DIFF:
                 a, b = antigo.get(campo), row.get(campo)
-                if str(a or '') != str(b or ''):
+                if mudou_de_fato(campo, a, b):
                     cur.execute(
                         'INSERT INTO historico (slug, campo, valor_antigo, valor_novo, detectado_em, tipo) '
                         'VALUES (?,?,?,?,?,?)',
@@ -848,6 +862,7 @@ def write_catalog(con, rows):
 
 def write_readme(con, rows, cats, n_dest, novas_hist):
     cur = con.cursor()
+    n_manual = sum(1 for r in rows if (r.get('prioridade') or 0) > 0)
     flags = dict(cur.execute('SELECT flag, COUNT(*) FROM apis GROUP BY flag').fetchall())
     auths = dict(cur.execute('SELECT auth_tipo, COUNT(*) FROM apis GROUP BY auth_tipo').fetchall())
     varreduras = cur.execute('SELECT * FROM varreduras ORDER BY id DESC LIMIT 6').fetchall()
@@ -891,6 +906,17 @@ def write_readme(con, rows, cats, n_dest, novas_hist):
         L.append(f'| `{f}` | {doc} | {flags.get(f, 0)} |')
     L.append(f'| `SUMIDA` | desapareceu das listas de origem na última varredura | {flags.get("SUMIDA", 0)} |')
 
+    L.append('\n## Curadoria\n')
+    L.append(f'- **{n_manual} APIs com curadoria manual** (`prioridade` > 0): notas escritas à mão e '
+             'uso sugerido no contexto do Luciano. Estão sempre no topo de `catalog/00-destaques.md`.')
+    L.append('- **Destaques automáticos** exigem `confianca >= 4` (uso real medido por popularidade, '
+             'curadoria da fonte ou health-check ao vivo) e popularidade >= 10 — é o filtro que barra '
+             'as APIs de spam geradas em massa que entraram nas listas abertas.')
+    L.append('- **Teto de 18 destaques por categoria**, para a curadoria não virar só IA ou só finanças.')
+    L.append('- Variação de telemetria abaixo de 5 pontos (health/reliability) não conta como mudança.')
+    L.append('- Para incluir uma API que as fontes não cobrem: edite `MANUAL_SEED` em '
+             '`scripts/sync_catalog.py` e rode o sync.')
+
     L.append('\n## Auth\n')
     L.append('| Tipo | APIs |')
     L.append('|---|---|')
@@ -913,7 +939,8 @@ def write_readme(con, rows, cats, n_dest, novas_hist):
     L.append('python3 scripts/sync_catalog.py            # atualiza tudo (sem commit)')
     L.append('python3 scripts/sync_catalog.py --push     # atualiza + commit + push')
     L.append('python3 scripts/build_db.py                # reconstrói db/apis.db a partir de data/')
-    L.append('sqlite3 db/apis.db "SELECT categoria, COUNT(*) FROM apis GROUP BY 1 ORDER BY 2 DESC;"')
+    L.append('python3 -c "import sqlite3;c=sqlite3.connect(\'db/apis.db\');'
+             'print(c.execute(\'SELECT categoria,COUNT(*) FROM apis GROUP BY 1 ORDER BY 2 DESC\').fetchall())"')
     L.append('```')
 
     if ult:

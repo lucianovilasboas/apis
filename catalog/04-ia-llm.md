@@ -4,18 +4,18 @@
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
-| ⭐ | **Home Assistant — REST API** | REST + WebSocket para estados, serviços, histórico e automações do HA. | chave | http 200 | VERIFICADA | [abrir](https://developers.home-assistant.io/docs/api/rest/) |
-| ⭐ | **OpenRouter** | Unified API for 300+ LLMs from OpenAI, Anthropic, Meta, Mistral and more, with a free tier | chave | 100 | VERIFICADA | [abrir](https://openrouter.ai/docs/quick-start) |
 | ⭐ | **ai-cats API** | The ai-cats API provides access to various functionalities related to AI and cat management, offering features such as t… | desconhecida | 95 | VERIFICADA | [abrir](https://ai-cats.net/api-doc) |
 | ⭐ | **Pollinations AI** | Pollinations AI is an open-source platform providing simple text and image generation APIs without the need for sign-ups… | desconhecida | 95 | VERIFICADA | [abrir](https://pollinations.ai/) |
 | ⭐ | **User Agent Lookup API** | This API allows users to parse and retrieve information about user agents for free. It has no limitations or rate limiti… | desconhecida | 95 | VERIFICADA | [abrir](https://www.useragentlookup.com/) |
 | ⭐ | **Stitch AI Design** | Stitch is an API that generates user interfaces for mobile and web applications, streamlining the design process. It lev… | desconhecida | 95 | VERIFICADA | [abrir](https://stitch.withgoogle.com/) |
 | ⭐ | **AI Background Remover** | This API allows users to instantly remove backgrounds from images using advanced AI technology. The tool is designed to… | desconhecida | 95 | VERIFICADA | [abrir](https://www.aibackgroundremover.site/) |
+| ⭐ | **Home Assistant — REST API** | REST + WebSocket para estados, serviços, histórico e automações do HA. | chave | – | SEM_CHECK | [abrir](https://developers.home-assistant.io/docs/api/rest/) |
 | ⭐ | **Dymo API Introduction** | The Dymo API provides a comprehensive solution for businesses by integrating security, AI, marketing, and analytics into… | desconhecida | 95 | VERIFICADA | [abrir](https://tpe.li/D-DMAPI) |
+| ⭐ | **OpenRouter** | Unified API for 300+ LLMs from OpenAI, Anthropic, Meta, Mistral and more, with a free tier | chave | 100 | VERIFICADA | [abrir](https://openrouter.ai/docs/quick-start) |
 | ⭐ | **Hugging Face** | AI model hub with inference API for NLP, computer vision, and audio | chave | 90 | VERIFICADA | [abrir](https://huggingface.co) |
-| ⭐ | **Ollama — API local** | API compatível com OpenAI para modelos locais (gera, embeddings, visão). | livre | http 200 | VERIFICADA | [abrir](http://localhost:11434/api/tags) |
-| ⭐ | **LibreTranslate** | Translation tool with 17 available languages | livre | http 200 | VERIFICADA | [abrir](https://libretranslate.com/docs) |
-| ⭐ | **nRouter** | OpenAI-compatible LLM gateway with routing, per-key budgets and request audit records | chave | http 200 | VERIFICADA | [abrir](https://nrouter.ai/docs) |
+| ⭐ | **Ollama — API local** | API compatível com OpenAI para modelos locais (gera, embeddings, visão). | livre | – | SEM_CHECK | [abrir](http://localhost:11434/api/tags) |
+| ⭐ | **LibreTranslate** | Translation tool with 17 available languages | livre | – | SEM_CHECK | [abrir](https://libretranslate.com/docs) |
+| ⭐ | **nRouter** | OpenAI-compatible LLM gateway with routing, per-key budgets and request audit records | chave | – | SEM_CHECK | [abrir](https://nrouter.ai/docs) |
 |  | **LimitReset API** | Public API that reports AI tool usage limit resets and history for products like Codex, Claude, ChatGPT, Gemini and Copi… | desconhecida | 95 | VERIFICADA | [abrir](https://limitreset.net/api-docs) |
 |  | **Strong Saga Gear** | A home-gym gear lookup API that returns product specs, size and ceiling requirements, weight capacity, price ranges and… | desconhecida | 85 | VERIFICADA | [abrir](https://strongsaga.com/gear-api/) |
 |  | **Codex Reset API** | Read-only open data API that publishes Codex reset status, event records and global radar snapshots. Provides JSON endpo… | desconhecida | 95 | VERIFICADA | [abrir](https://nextreset.org/developers/) |

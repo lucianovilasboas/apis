@@ -5,8 +5,8 @@
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
 | ⭐ | **Energy Radio Stations** | Provides various radio stations with different music genres and themes. | desconhecida | 95 | VERIFICADA | [abrir](https://energy.ch/stations/energy-bern/playlist) |
-| ⭐ | **MusicBrainz** | Music | livre | 95 | VERIFICADA | [abrir](https://musicbrainz.org/doc/Development/XML_Web_Service/Version_2) |
 | ⭐ | **Openwhyd** | Download curated playlists of streaming tracks (YouTube, SoundCloud, etc...) | livre | 95 | VERIFICADA | [abrir](https://openwhyd.github.io/openwhyd/API) |
+| ⭐ | **MusicBrainz** | Music | livre | 95 | VERIFICADA | [abrir](https://musicbrainz.org/doc/Development/XML_Web_Service/Version_2) |
 | ⭐ | **Bandsintown** | Music Events | livre | 95 | VERIFICADA | [abrir](https://app.swaggerhub.com/apis/Bandsintown/PublicAPI/3.0.0) |
 | ⭐ | **Genrenator** | Music genre generator | livre | 90 | VERIFICADA | [abrir](https://binaryjazz.us/genrenator-api/) |
 | ⭐ | **Phishin** | A web-based archive of legal live audio recordings of the improvisational rock band Phish | chave | 95 | VERIFICADA | [abrir](https://phish.in/api-docs) |

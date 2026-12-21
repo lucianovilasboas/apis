@@ -53,16 +53,24 @@ O banco `db/apis.db` é gerado localmente (fora do Git, para não engordar o his
 
 | Flag | Significado | APIs |
 |---|---|---|
-| `VERIFICADA` | respondeu 2xx/3xx no último health-check ao vivo | 701 |
-| `BLOQUEADA` | existe e responde, mas exige token ou bloqueia acesso automatizado (401/403) | 4 |
+| `VERIFICADA` | respondeu 2xx/3xx no último health-check ao vivo | 673 |
+| `BLOQUEADA` | existe e responde, mas exige token ou bloqueia acesso automatizado (401/403) | 0 |
 | `LIMITADA` | respondeu 429 — limite de requisições atingido | 0 |
-| `URL_BASE` | a URL listada é a base/docs, não o endpoint de dados (404/405) | 1 |
+| `URL_BASE` | a URL listada é a base/docs, não o endpoint de dados (404/405) | 0 |
 | `NOVA` | apareceu nas listas há menos de 14 dias | 80 |
 | `MUDOU` | descrição/URL/telemetria mudou nos últimos 14 dias (ver tabela historico) | 5 |
-| `INSTAVEL` | health entre 40 e 69 ou confiabilidade abaixo de 60 | 30 |
+| `INSTAVEL` | health entre 40 e 69 ou confiabilidade abaixo de 60 | 29 |
 | `MORTA` | health abaixo de 40, confiabilidade abaixo de 30 ou 5+ quedas registradas | 16 |
-| `SEM_CHECK` | sem health-check ao vivo e sem telemetria confiável | 2326 |
+| `SEM_CHECK` | sem health-check ao vivo e sem telemetria confiável | 2360 |
 | `SUMIDA` | desapareceu das listas de origem na última varredura | 0 |
+
+## Curadoria
+
+- **54 APIs com curadoria manual** (`prioridade` > 0): notas escritas à mão e uso sugerido no contexto do Luciano. Estão sempre no topo de `catalog/00-destaques.md`.
+- **Destaques automáticos** exigem `confianca >= 4` (uso real medido por popularidade, curadoria da fonte ou health-check ao vivo) e popularidade >= 10 — é o filtro que barra as APIs de spam geradas em massa que entraram nas listas abertas.
+- **Teto de 18 destaques por categoria**, para a curadoria não virar só IA ou só finanças.
+- Variação de telemetria abaixo de 5 pontos (health/reliability) não conta como mudança.
+- Para incluir uma API que as fontes não cobrem: edite `MANUAL_SEED` em `scripts/sync_catalog.py` e rode o sync.
 
 ## Auth
 
@@ -91,13 +99,14 @@ O cron **"Varredura APIs semanal"** (seg 07:15) roda `api_watch.py`, que baixa a
 python3 scripts/sync_catalog.py            # atualiza tudo (sem commit)
 python3 scripts/sync_catalog.py --push     # atualiza + commit + push
 python3 scripts/build_db.py                # reconstrói db/apis.db a partir de data/
-sqlite3 db/apis.db "SELECT categoria, COUNT(*) FROM apis GROUP BY 1 ORDER BY 2 DESC;"
+python3 -c "import sqlite3;c=sqlite3.connect('db/apis.db');print(c.execute('SELECT categoria,COUNT(*) FROM apis GROUP BY 1 ORDER BY 2 DESC').fetchall())"
 ```
 
 ## Últimas varreduras
 
 | Quando | Total na fonte | No banco | Novas | Alterações |
 |---|---|---|---|---|
+| 2026-12-21 09:32 | 3146 | 3163 | 40 | 0 |
 | 2026-12-21 09:32 | 3146 | 3163 | 40 | 13 |
 | 2026-12-21 09:31 | 3146 | 3163 | 40 | 0 |
 

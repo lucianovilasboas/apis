@@ -6,8 +6,8 @@
 |---|-----|-----------|------|-------|------|------|
 | ⭐ | **Tempmail API** | The Tempmail API provides users with disposable email addresses that can be used for temporary registrations or verifica… | desconhecida | 91 | MUDOU | [abrir](https://api.tempmail.lol/v2/) |
 | ⭐ | **BIZ FACTORY** | BIZ FACTORY is a Telegram group dedicated to sharing paid methods, APIs, tricks, scripts, and coding resources. Members… | desconhecida | 100 | VERIFICADA | [abrir](https://t.me/+NaATB64x9z4zNTZl) |
-| ⭐ | **ntfy — push notification** | Notificação push por HTTP POST em tópico; app Android/iOS, self-host possível. | livre | http 200 | VERIFICADA | [abrir](https://ntfy.sh) |
-| ⭐ | **Telegram MTProto** | Read and write Telegram data | oauth | 25 | VERIFICADA | [abrir](https://core.telegram.org/api#getting-started) |
+| ⭐ | **ntfy — push notification** | Notificação push por HTTP POST em tópico; app Android/iOS, self-host possível. | livre | – | SEM_CHECK | [abrir](https://ntfy.sh) |
+| ⭐ | **Telegram MTProto** | Read and write Telegram data | oauth | 25 | SEM_CHECK | [abrir](https://core.telegram.org/api#getting-started) |
 |  | **BotOrNot API** | Read-only JSON API and MCP server exposing BotOrNot's database of trading-bot records, regulator actions, incidents, lea… | desconhecida | 95 | VERIFICADA | [abrir](https://getbotornot.com/api/) |
 |  | **BrewLoop API** | Public REST and MCP APIs that return craft-brewery location and trip-planning data across the United States, with deep e… | desconhecida | 95 | VERIFICADA | [abrir](https://brewloop.io/for-agents) |
 |  | **Custom Temp Mail** | The FreeCustom.Email API allows users to instantly generate disposable email addresses without registration or ads. This… | desconhecida | 95 | VERIFICADA | [abrir](https://www.freecustom.email/api/docs) |

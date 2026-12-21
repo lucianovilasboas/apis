@@ -4,24 +4,24 @@
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
-| ⭐ | **PokéAPI** | Pokémon Information | livre | 95 | VERIFICADA | [abrir](https://pokeapi.co) |
-| ⭐ | **JokeAPI** | Programmable jokes in multiple languages with filtering options | livre | 95 | VERIFICADA | [abrir](https://v2.jokeapi.dev/) |
 | ⭐ | **kanye.rest** | REST API for random Kanye West quotes | livre | 95 | VERIFICADA | [abrir](https://kanye.rest) |
 | ⭐ | **Advice Slip** | Generate random advice slips | livre | 95 | VERIFICADA | [abrir](http://api.adviceslip.com/) |
 | ⭐ | **Rick and Morty** | All the Rick and Morty information, including images | livre | 95 | VERIFICADA | [abrir](https://rickandmortyapi.com) |
+| ⭐ | **PokéAPI** | Pokémon Information | livre | 95 | VERIFICADA | [abrir](https://pokeapi.co) |
 | ⭐ | **GamerPower** | Game Giveaways Tracker | livre | 95 | VERIFICADA | [abrir](https://www.gamerpower.com/api-read) |
 | ⭐ | **FreeToGame** | Free-To-Play Games Database | livre | 95 | VERIFICADA | [abrir](https://www.freetogame.com/api-doc) |
 | ⭐ | **Disney** | Information of Disney characters | livre | 95 | VERIFICADA | [abrir](https://disneyapi.dev) |
 | ⭐ | **Random Useless Facts** | Get useless, but true facts | livre | 95 | VERIFICADA | [abrir](https://uselessfacts.jsph.pl/) |
+| ⭐ | **JokeAPI** | Programmable jokes in multiple languages with filtering options | livre | 95 | VERIFICADA | [abrir](https://v2.jokeapi.dev/) |
 | ⭐ | **Imgflip** | Gets an array of popular memes | livre | 95 | VERIFICADA | [abrir](https://imgflip.com/api) |
 | ⭐ | **chucknorris.io** | JSON API for hand curated Chuck Norris jokes | livre | 95 | VERIFICADA | [abrir](https://api.chucknorris.io) |
 | ⭐ | **Scryfall** | Magic: The Gathering database | livre | 95 | VERIFICADA | [abrir](https://scryfall.com/docs/api) |
 | ⭐ | **Quotes on Design** | Inspirational Quotes | livre | 95 | VERIFICADA | [abrir](https://quotesondesign.com/api/) |
 | ⭐ | **xkcd** | Retrieve xkcd comics as JSON | livre | 95 | VERIFICADA | [abrir](https://xkcd.com/json.html) |
 | ⭐ | **Dungeons and Dragons** | Reference for 5th edition spells, classes, monsters, and more | livre | 90 | VERIFICADA | [abrir](https://www.dnd5eapi.co/docs/) |
-| ⭐ | **Jikan REST API** | Unofficial MyAnimeList REST API for anime and manga data. | desconhecida | 25 | VERIFICADA | [abrir](https://docs.api.jikan.moe/) |
-| ⭐ | **Jikan (MyAnimeList)** | Unofficial MyAnimeList API | livre | http 200 | VERIFICADA | [abrir](https://jikan.moe) |
-| ⭐ | **RAWG** | 500,000+ games for 50 platforms including mobiles | chave | http 200 | VERIFICADA | [abrir](https://rawg.io/apidocs) |
+| ⭐ | **Jikan REST API** | Unofficial MyAnimeList REST API for anime and manga data. | desconhecida | 25 | SEM_CHECK | [abrir](https://docs.api.jikan.moe/) |
+| ⭐ | **Jikan (MyAnimeList)** | Unofficial MyAnimeList API | livre | – | SEM_CHECK | [abrir](https://jikan.moe) |
+| ⭐ | **RAWG** | 500,000+ games for 50 platforms including mobiles | chave | – | SEM_CHECK | [abrir](https://rawg.io/apidocs) |
 |  | **Rblxdb** | Verified Roblox music codes and decal IDs with live working status | livre | 95 | VERIFICADA | [abrir](https://rblxdb.com/developers) |
 |  | **RuneScape** | RuneScape and OSRS RPGs information | livre | 90 | VERIFICADA | [abrir](https://runescape.wiki/w/Application_programming_interface) |
 |  | **Hypixel** | Hypixel player stats | chave | 95 | VERIFICADA | [abrir](https://api.hypixel.net/) |
