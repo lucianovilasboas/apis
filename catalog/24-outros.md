@@ -9,6 +9,7 @@
 |  | **Parking St.Gallen** | Allows searching and downloading parking records in Stadt St.Gallen with various parameters. Data includes parking locat… | desconhecida | 95 | VERIFICADA | [abrir](https://daten.stadt.sg.ch/explore/dataset/freie-parkplatze-in-der-stadt-stgallen-pls/api/?disjunctive.phid&disjunctive.phname) |
 |  | **Visitor Frequencies Lucerne (CH)** | Live visitor frequencies in public spaces in Lucerne, Switzerland. | desconhecida | 95 | VERIFICADA | [abrir](https://opendata.swiss/de/dataset/besucherfrequenzen-im-offentlichen-raum-api/resource/f5ee2f59-07fc-4142-b2be-416e3f4666eb) |
 |  | **UK PPC Management Fee Index** | Provides the UK PPC Management Fee Index as machine-readable data, showing median, min/max and per-source published PPC… | desconhecida | 95 | VERIFICADA | [abrir](https://googleadsconsultant.co.uk/datasets/uk-ppc-management-fee-index/) |
+|  | **aikstockdata.com** |  | desconhecida | 95 | VERIFICADA | [abrir](https://aikstockdata.com/en/api) |
 |  | **CelesTrak GP Data** | CelesTrak provides access to General Perturbations (GP) orbital data, including Two-Line Element Sets (TLEs) and newer f… | desconhecida | 82 | VERIFICADA | [abrir](https://celestrak.org/NORAD/documentation/gp-data-formats.php) |
 |  | **Magic: The Gathering** | Access Magic: The Gathering card and set information through HTTPS endpoints. SDKs available for easier consumption. | desconhecida | 81 | VERIFICADA | [abrir](https://api.magicthegathering.io/) |
 |  | **sunrisesunset.io** |  | desconhecida | 95 | VERIFICADA | [abrir](https://sunrisesunset.io/api/) |
@@ -16,7 +17,6 @@
 |  | **himalayas.app** |  | desconhecida | 95 | VERIFICADA | [abrir](https://himalayas.app/api) |
 |  | **JurisGrid Data** | JurisGrid is a curated directory of Indian legaltech, verification and public-data providers with machine-readable JSON… | desconhecida | 95 | VERIFICADA | [abrir](https://jurisgrid.com/llms.txt) |
 |  | **Japanese Public Holidays** | Provides Japan public holiday data (English and Japanese names) as downloadable JSON, CSV, or iCalendar files. Data is f… | desconhecida | 95 | VERIFICADA | [abrir](https://marubox.jp/holidays/) |
-|  | **aikstockdata.com** |  | desconhecida | 95 | VERIFICADA | [abrir](https://aikstockdata.com/en/api) |
 |  | **Designsbyframe Laser Settings** | A read-only collection of published laser starting settings served as static JSON endpoints. Use it to fetch per‑laser a… | desconhecida | 95 | VERIFICADA | [abrir](https://lasersettingsguide.pages.dev/openapi.json) |
 |  | **Reddit Stocks** | Get top 50 stocks discussed on Reddit subeddit - Wallstreetbets | desconhecida | 50 | INSTAVEL | [abrir](https://tradestie.com/apps/reddit/api/) |
 |  | **docs.weryai.com** |  | desconhecida | 90 | VERIFICADA | [abrir](https://docs.weryai.com) |

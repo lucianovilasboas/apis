@@ -14,13 +14,13 @@
 |  | **Spotwatts** | Nordic and Baltic day-ahead electricity prices, 15-minute and hourly, with VAT, for 15 price areas | livre | 91 | VERIFICADA | [abrir](https://spotwatts.com/en/api) |
 |  | **NatalChart API** | Swiss Ephemeris astrology calculations delivered as JSON: natal charts, planetary positions (sky), transits, synastry an… | desconhecida | 90 | VERIFICADA | [abrir](https://api.natalchart.ai/openapi.json) |
 |  | **PM2.5 Open Data Portal** | Open low-cost PM2.5 sensor data | livre | – | SEM_CHECK | [abrir](https://pm25.lass-net.org/#apis) |
+|  | **FreeFlightMap API** | A free aviation data API for aircraft lookup, live ADS‑B positions, ground radar, flight plans, airport status, weather… | desconhecida | 94 | VERIFICADA | [abrir](https://freeflightmap.com/api) |
 |  | **AviationWeather** | NOAA aviation weather forecasts and observations | livre | 82 | VERIFICADA | [abrir](https://www.aviationweather.gov/dataserver) |
 |  | **EIA Open Data** | US energy statistics: electricity, petroleum, gas | chave | – | SEM_CHECK | [abrir](https://www.eia.gov/opendata/) |
 |  | **veriql Forecast** | A free JSON API that serves calibrated price forecasts for cryptocurrencies and metals. Provides range forecasts, hourly… | desconhecida | 83 | MUDOU | [abrir](https://forecast.veriql.app/api) |
 |  | **Aare.guru API** | Public API for Aare river data including temperature, flow rate, weather forecasts, and more. Non-commercial use allowed… | desconhecida | 100 | VERIFICADA | [abrir](https://aareguru.existenz.ch/) |
 |  | **Weather Data API** | This API provides weather data, including current conditions, forecasts, and historical weather information. It allows u… | desconhecida | 95 | VERIFICADA | [abrir](https://api.openweathermap.org/data/2.5/weather) |
 |  | **Glax Weather API** | This API provides current weather data for a specified location, presenting information visually through Glax. Users can… | desconhecida | 95 | VERIFICADA | [abrir](https://dragon.best/api/glax_weather/) |
-|  | **FreeFlightMap API** | A free aviation data API for aircraft lookup, live ADS‑B positions, ground radar, flight plans, airport status, weather… | desconhecida | 94 | VERIFICADA | [abrir](https://freeflightmap.com/api) |
 |  | **Meteoprog Weather API** | The Meteoprog Weather API provides comprehensive weather data, allowing integration of fast and accurate weather forecas… | desconhecida | 95 | VERIFICADA | [abrir](https://billing.meteoprog.com/documentation) |
 |  | **Carbon Intensity API** | Official API for Carbon Intensity in Great Britain provided by National Grid. Allows access to current and historical ca… | desconhecida | 94 | VERIFICADA | [abrir](https://api.carbonintensity.org.uk/) |
 |  | **US Weather** | US National Weather Service | livre | 95 | VERIFICADA | [abrir](https://www.weather.gov/documentation/services-web-api) |
@@ -44,26 +44,30 @@
 |  | **OpenAQ** | Open air quality data | chave | 25 | SEM_CHECK | [abrir](https://docs.openaq.org/) |
 |  | **Weather Data API** | WeatherXu provides comprehensive weather data through a simple JSON-based REST API. Users can access current conditions… | desconhecida | 25 | SEM_CHECK | [abrir](https://weatherxu.com/documentation) |
 |  | **Weather Forecast API** | This API provides real-time weather data, including temperature, humidity, and forecasts for various locations. Users ca… | desconhecida | 25 | SEM_CHECK | [abrir](https://www.baguette-radar.com/) |
+|  | **World Time & Weather** | Current weather, local time, UTC offset and DST rules for 400 cities as static JSON | livre | http 200 | VERIFICADA | [abrir](https://worldtimeweather.com/api.html) |
+|  | **NOAA CO-OPS** | US coastal tides, water levels, currents and meteorological observations | livre | http 200 | VERIFICADA | [abrir](https://api.tidesandcurrents.noaa.gov/api/prod/) |
+|  | **Hail History** | Radar-detected hail history for any US address from NOAA NEXRAD Level-III hail detections, by year | livre | http 200 | VERIFICADA | [abrir](https://hail-history-noaa.netlify.app/api-docs.html) |
+|  | **WattFigure** | US electricity rates by state, with appliance and EV charging running costs | livre | http 200 | VERIFICADA | [abrir](https://api.wattfigure.com/) |
+|  | **Rebase Grid** | European electricity prices, load, generation, forecasts and cross-border flows | livre | http 200 | VERIFICADA | [abrir](https://grid.rebase.energy/docs/v1) |
 |  | **CO2 Offset** | API calculates and validates the carbon footprint | livre | http 200 | VERIFICADA | [abrir](https://co2offset.io/api.html) |
 |  | **NDBC Buoy Data API** | Description: Access real-time buoy readings and information from the National Data Buoy Center (NDBC) with this API. Cur… | desconhecida | 25 | SEM_CHECK | [abrir](https://surftruths.com/api.html) |
+|  | **Meteosource** | Weather forecasts, alerts, 20 years of history and air quality for any location | chave | http 200 | VERIFICADA | [abrir](https://www.meteosource.com) |
+|  | **Met Office DataHub** | UK weather forecasts and climate data | chave | http 200 | VERIFICADA | [abrir](https://datahub.metoffice.gov.uk/docs/) |
+|  | **Mycelium** | Corporate carbon emissions disclosures (scope 1, 2 and 3), company-reported and estimated | chave | http 200 | VERIFICADA | [abrir](https://api.mycelium.global/docs/v1) |
+|  | **KWeather** | Korean neighborhood-level weather, forecasts, fine dust and warnings | chave | http 200 | NOVA | [abrir](https://api.kweather.co.kr/docs/kw-current) |
 |  | **Global Weather** | Global current weather and forecasts, powered by MET Norway | chave | 25 | SEM_CHECK | [abrir](https://rapidapi.com/calmlet/api/global-weather-api5) |
-|  | **World Time & Weather** | Current weather, local time, UTC offset and DST rules for 400 cities as static JSON | livre | – | SEM_CHECK | [abrir](https://worldtimeweather.com/api.html) |
 |  | **Terrace Weather** | Terrace open/closed verdict for restaurants, from the weather forecast | livre | – | SEM_CHECK | [abrir](https://terrace.javiermateo.dev/swagger-ui.html) |
 |  | **RainViewer** | Radar data collected from different websites across the Internet | livre | – | SEM_CHECK | [abrir](https://www.rainviewer.com/api.html) |
 |  | **Pirate Weather** | Free weather API with forecast data similar to Dark Sky | livre | – | SEM_CHECK | [abrir](https://pirateweather.readthedocs.io/en/latest/) |
 |  | **openSenseMap** | Data from Personal Weather Stations called senseBoxes | livre | – | SEM_CHECK | [abrir](https://api.opensensemap.org/) |
 |  | **ODWeather** | Weather and weather webcams | livre | – | SEM_CHECK | [abrir](http://api.oceandrivers.com/static/docs.html) |
-|  | **NOAA CO-OPS** | US coastal tides, water levels, currents and meteorological observations | livre | – | SEM_CHECK | [abrir](https://api.tidesandcurrents.noaa.gov/api/prod/) |
 |  | **Meltema** | Multi-model weather: GFS, ECMWF AIFS/IFS and a 31-member GEFS ensemble, keyless point forecasts | livre | – | SEM_CHECK | [abrir](https://meltema.com/docs) |
 |  | **IPMA** | Portuguese weather and climate data | livre | – | SEM_CHECK | [abrir](https://api.ipma.pt/open-data/) |
 |  | **Hong Kong Observatory** | Provide weather information, earthquake information, and climate data | livre | – | SEM_CHECK | [abrir](https://www.hko.gov.hk/en/abouthko/opendata_intro.htm) |
-|  | **Hail History** | Radar-detected hail history for any US address from NOAA NEXRAD Level-III hail detections, by year | livre | – | SEM_CHECK | [abrir](https://hail-history-noaa.netlify.app/api-docs.html) |
-|  | **WattFigure** | US electricity rates by state, with appliance and EV charging running costs | livre | – | SEM_CHECK | [abrir](https://api.wattfigure.com/) |
 |  | **UK Carbon Intensity** | The Official Carbon Intensity API for Great Britain developed by National Grid | livre | – | SEM_CHECK | [abrir](https://carbon-intensity.github.io/api-definitions/#carbon-intensity-api-v1-0-0) |
 |  | **Sähkön hinta nyt** | Finnish and Nordic day-ahead electricity spot prices (15-minute), cheapest hours | livre | – | SEM_CHECK | [abrir](https://xn--shknhintanyt-gcb8w.org/integraatiot/) |
 |  | **SpotWave** | Day-ahead electricity prices for 40+ European market zones, incl. taxes and VAT | livre | – | SEM_CHECK | [abrir](https://spotwave.eu/api-docs) |
 |  | **SoilPoint** | US soil properties at a lat/lon from USDA SSURGO: texture, drainage, pH, organic matter | livre | – | SEM_CHECK | [abrir](https://soilpoint.dev/docs) |
-|  | **Rebase Grid** | European electricity prices, load, generation, forecasts and cross-border flows | livre | – | SEM_CHECK | [abrir](https://grid.rebase.energy/docs/v1) |
 |  | **PixelGust Soil** | Soil properties at 6 depths for any point (SoilGrids 2.0, 250 m), ISRIC-compatible | livre | – | SEM_CHECK | [abrir](https://pixelgust.com/docs#soil) |
 |  | **Luchtmeetnet** | Predicted and actual air quality components for The Netherlands (RIVM) | livre | – | SEM_CHECK | [abrir](https://api-docs.luchtmeetnet.nl/) |
 |  | **kanari** | Real-time worldwide wildfire detections, water bomber tracking and open fire archive | livre | – | SEM_CHECK | [abrir](https://kanari.io/en/api) |
@@ -80,9 +84,7 @@
 |  | **OpenWeatherMap** | Weather | chave | – | SEM_CHECK | [abrir](https://openweathermap.org/api) |
 |  | **OpenUV** | Real-time UV Index Forecast | chave | – | SEM_CHECK | [abrir](https://www.openuv.io) |
 |  | **Oikolab** | 70+ years of global, hourly historical and forecast weather data from NOAA and ECMWF | chave | – | SEM_CHECK | [abrir](https://docs.oikolab.com) |
-|  | **Meteosource** | Weather forecasts, alerts, 20 years of history and air quality for any location | chave | – | SEM_CHECK | [abrir](https://www.meteosource.com) |
 |  | **Météo-France** | French weather forecasts and alerts | chave | – | SEM_CHECK | [abrir](https://portail-api.meteofrance.fr/) |
-|  | **Met Office DataHub** | UK weather forecasts and climate data | chave | – | SEM_CHECK | [abrir](https://datahub.metoffice.gov.uk/docs/) |
 |  | **KNMI** | Dutch weather, radar and climate data | chave | – | SEM_CHECK | [abrir](https://developer.dataplatform.knmi.nl/) |
 |  | **Euskalmet** | Meteorological data of the Basque Country | chave | – | SEM_CHECK | [abrir](https://opendata.euskadi.eus/api-euskalmet/-/api-de-euskalmet/) |
 |  | **ColorfulClouds** | Weather | chave | – | SEM_CHECK | [abrir](https://open.caiyunapp.com/ColorfulClouds_Weather_API) |
@@ -94,7 +96,6 @@
 |  | **Yandex.Weather** | Assesses weather condition in specific locations | chave | – | SEM_CHECK | [abrir](https://yandex.com/dev/weather/) |
 |  | **SustainMetrics** | 18,000+ GHG emission factors from DEFRA, EPA, ADEME, Ember | chave | – | SEM_CHECK | [abrir](https://www.sustainmetrics.net/api) |
 |  | **PM25.in** | Air quality of China | chave | – | SEM_CHECK | [abrir](http://www.pm25.in/api_doc) |
-|  | **Mycelium** | Corporate carbon emissions disclosures (scope 1, 2 and 3), company-reported and estimated | chave | – | SEM_CHECK | [abrir](https://api.mycelium.global/docs/v1) |
 |  | **IQAir** | Air quality and weather data | chave | – | SEM_CHECK | [abrir](https://www.iqair.com/air-pollution-data-api) |
 |  | **GridHub** | Live wholesale electricity prices and demand across 25 grid zones | chave | – | SEM_CHECK | [abrir](https://grid-hub.app/developers) |
 |  | **Cloverly** | API calculates the impact of common carbon-intensive activities in real time | chave | – | SEM_CHECK | [abrir](https://www.cloverly.com/carbon-offset-documentation) |
@@ -102,6 +103,5 @@
 |  | **Carbon Interface** | API to calculate carbon (C02) emissions estimates for common C02 emitting activities | chave | – | SEM_CHECK | [abrir](https://docs.carboninterface.com/) |
 |  | **BreezoMeter Pollen** | Daily Forecast pollen conditions data for a specific location | chave | – | SEM_CHECK | [abrir](https://docs.breezometer.com/api-documentation/pollen-api/v2/) |
 |  | **AirNow** | US EPA air quality data and forecasts | chave | – | SEM_CHECK | [abrir](https://docs.airnowapi.org/) |
-|  | **KWeather** | Korean neighborhood-level weather, forecasts, fine dust and warnings | chave | – | NOVA | [abrir](https://api.kweather.co.kr/docs/kw-current) |
 |  | **Meteorologisk Institutt** | Weather and climate data | user-agent | – | SEM_CHECK | [abrir](https://api.met.no/weatherapi/documentation) |
 |  | **Foreca** | Weather | oauth | – | SEM_CHECK | [abrir](https://developer.foreca.com) |

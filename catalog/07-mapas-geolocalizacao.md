@@ -27,15 +27,16 @@
 |  | **IP-API.io** | IP geolocation with VPN/proxy/Tor detection, reputation and risk score | chave | 95 | VERIFICADA | [abrir](https://ip-api.io) |
 |  | **Throwaway Email API** | The Throwaway Email API allows users to check if an email address is from a disposable domain. It provides endpoints to… | desconhecida | 85 | VERIFICADA | [abrir](https://throwaway.cloud/api) |
 |  | **Kölner Adressen API** | This API provides access to a dataset containing addresses within the city of Cologne. It includes geospatial informatio… | desconhecida | 95 | VERIFICADA | [abrir](https://offenedaten-koeln.de/dataset/adressen-k%C3%B6ln) |
+|  | **ForLab Geo API** | Lookup countries, administrative units, boundaries, timezones, postal codes, nearby places and validate phone numbers fr… | desconhecida | 95 | VERIFICADA | [abrir](https://api.forlab.io/docs/geo) |
+|  | **EsimTao Open Data** | EsimTao provides machine-readable data about travel eSIM plan prices, destination coverage, hotspot support, and Fair Us… | desconhecida | 95 | NOVA | [abrir](https://esimtao.com/data) |
 |  | **IP Address API** | IpQuery is a versatile API that provides essential information about an IP address, including geolocation data and VPN d… | desconhecida | 90 | VERIFICADA | [abrir](https://ipquery.io) |
 |  | **bng2latlong** | Convert British OSGB36 easting and northing (British National Grid) to WGS84 latitude and longitude | livre | 95 | VERIFICADA | [abrir](https://www.getthedata.com/bng2latlong) |
 |  | **eSIM Data API** | Free, no-key REST endpoints and CSV/JSON datasets exposing live eSIM plans and prices worldwide. Provides country and pr… | desconhecida | 90 | VERIFICADA | [abrir](https://esimadvice.com/developers) |
-|  | **ForLab Geo API** | Lookup countries, administrative units, boundaries, timezones, postal codes, nearby places and validate phone numbers fr… | desconhecida | 95 | VERIFICADA | [abrir](https://api.forlab.io/docs/geo) |
 |  | **Onde City API** | Onde provides City and Country APIs for autocomplete, lookup, and reverse geocoding with timezone, flags, and localized… | desconhecida | 95 | VERIFICADA | [abrir](https://onde.earth/docs) |
-|  | **EsimTao Open Data** | EsimTao provides machine-readable data about travel eSIM plan prices, destination coverage, hotspot support, and Fair Us… | desconhecida | 95 | NOVA | [abrir](https://esimtao.com/data) |
 |  | **Free IP API** | The Free IP API provides fast and reliable geolocation information for IP addresses, including details like country, cit… | desconhecida | 95 | VERIFICADA | [abrir](https://freeipapi.com/) |
 |  | **Railway Station Photos** | OpenData project to collect railway station photos from many countries. More and more countries are added over time. Mos… | desconhecida | 95 | VERIFICADA | [abrir](https://api.railway-stations.org/openapi.yaml) |
 |  | **Free Elevation API** | This API provides access to elevation data for any point on Earth without any cost. Users can retrieve elevation informa… | desconhecida | 95 | VERIFICADA | [abrir](https://www.elevation-api.eu/) |
+|  | **bytEM API** | bytEM API exposes a public data index and tools for discovering, searching and requesting access to DEID-identified city… | desconhecida | 84 | VERIFICADA | [abrir](https://bytem.de.cities.app/openapi.json) |
 |  | **Phone Number Validator** | This API validates phone numbers, providing details such as the local and international format. It identifies the countr… | desconhecida | 92 | VERIFICADA | [abrir](https://api.numlookupapi.com/v1/validate/01613950781?apikey=num_live_Nf2vjeM19tHdi42qQ2LaVVMg2IGk1ReU2BYBKnvm&country_code=BD) |
 |  | **PontoFato** | Brazilian postal codes (CEP) with IBGE coordinates, addresses and the companies registered there | livre | – | SEM_CHECK | [abrir](https://pontofato.com/api/) |
 |  | **ipgeolocationapi** | IP geolocation with ASN, timezone, currency and threat data, 5,000 keyless calls a day | livre | – | SEM_CHECK | [abrir](https://ipgeolocationapi.io/docs) |
@@ -44,7 +45,6 @@
 |  | **IIN Lookup API** | This API retrieves metadata about credit or debit cards based on the initial digits (IIN/BIN) of the card number. Users… | desconhecida | 95 | VERIFICADA | [abrir](https://iinapi.com/iin_api_specs.yaml) |
 |  | **LatLng** | Geocoding, reverse geocoding, places, and static maps | livre | 95 | VERIFICADA | [abrir](https://www.latlng.work/docs) |
 |  | **Hirak IP to Country** | Ip to location with country code, currency code & currency name, fast response, unlimited requests | chave | – | SEM_CHECK | [abrir](https://iplocation.hirak.site/) |
-|  | **bytEM API** | bytEM API exposes a public data index and tools for discovering, searching and requesting access to DEID-identified city… | desconhecida | 84 | VERIFICADA | [abrir](https://bytem.de.cities.app/openapi.json) |
 |  | **IP Reputation API** | The Netbait API provides an abuse score for any IPv4 address, indicating its maliciousness on a scale from 0 to 1. It al… | desconhecida | 87 | VERIFICADA | [abrir](https://netbait.org/docs) |
 |  | **HackMyIP** | IP geolocation, ISP and privacy/VPN scoring, email breach checks, DNS and WHOIS lookups | livre | – | SEM_CHECK | [abrir](https://hackmyip.com/api) |
 |  | **Location Sharing API** | This API enables users to search for locations and share their coordinates easily. It includes features like reverse geo… | desconhecida | 85 | VERIFICADA | [abrir](https://mcinenews.net/LAT/) |
@@ -55,13 +55,17 @@
 |  | **Top News API** | This API provides the top news articles from a specified country in a specific language for a given date. The news artic… | desconhecida | 56 | INSTAVEL | [abrir](https://worldnewsapi.com/docs/top-news/) |
 |  | **Hello as Service** | This API allows developers to greet visitors in their native language by utilizing their IP address or browser language… | desconhecida | 25 | SEM_CHECK | [abrir](https://hellosalut.stefanbohacek.dev/hello/) |
 |  | **My IP API** | This API allows users to programmatically retrieve their IP address along with the country it is located in and the corr… | desconhecida | 25 | SEM_CHECK | [abrir](https://www.miip.my/api-docs/) |
+|  | **Japan Places** | Japan POI datasets and derived signals: municipality census, station catchments, chains, grants | livre | http 200 | VERIFICADA | [abrir](https://japan-places.local-connect-design.trade/) |
+|  | **17NAS** | Free IP geolocation API with IPv4/IPv6 detection, ASN and country info, no auth required | livre | http 200 | VERIFICADA | [abrir](https://17nas.com) |
 |  | **NYC GeoSearch** | City-hosted geosearch and autocomplete for New York City addresses and places, returning results as GeoJSON. It’s a Peli… | desconhecida | 90 | VERIFICADA | [abrir](https://geosearch.planninglabs.nyc/docs/) |
 |  | **My Geocode** | Geocoding and location API that converts addresses and IPs to coordinates, and provides reverse geocoding, address autoc… | desconhecida | 90 | VERIFICADA | [abrir](https://www.mygeocode.com/docs/) |
 |  | **Las Vegas City API** | This API provides access to various city services, resources, and information for residents, visitors, and businesses in… | desconhecida | 85 | VERIFICADA | [abrir](https://www.lasvegasnevada.gov/) |
 |  | **IP Address Lookup** | This API provides the public IP address of a user along with their network information. It allows users to easily find a… | desconhecida | 25 | SEM_CHECK | [abrir](https://ipty.org) |
+|  | **IPIDB** | IP geolocation, ASN, blacklist and MAC vendor lookup | chave | http 200 | VERIFICADA | [abrir](https://ipidb.com/docs) |
+|  | **GeoIPHub** | IP geolocation, ASN, VPN/proxy/Tor detection, threat flags and a rules-based 0-100 fraud score | chave | http 200 | VERIFICADA | [abrir](https://help.geoiphub.com/docs/api?utm_source=public-apis&utm_medium=directory&utm_campaign=listings) |
+|  | **FindIP** | IP geolocation with VPN, proxy, Tor, datacenter and malicious IP detection, free | chave | http 200 | VERIFICADA | [abrir](https://www.findip.net/Docs/api-response) |
 |  | **Aptologia Datos Abiertos** | Nightly-updated JSON API of rental market statistics in Colombia, with medians, quartiles, counts and 30-day series by c… | desconhecida | 82 | VERIFICADA | [abrir](https://www.aptologia.com/datos-abiertos) |
 |  | **Unblock Master IP** | IP geolocation plus datacenter and VPN detection for any IPv4 or IPv6 address | livre | – | SEM_CHECK | [abrir](https://www.unblockmaster.com/free-ip-api/) |
-|  | **Japan Places** | Japan POI datasets and derived signals: municipality census, station catchments, chains, grants | livre | – | SEM_CHECK | [abrir](https://japan-places.local-connect-design.trade/) |
 |  | **ipwhois** | IP geolocation with country, city, coordinates, ISP, timezone and flag data | livre | – | SEM_CHECK | [abrir](https://ipwhois.io/documentation) |
 |  | **IPSnapshot** | IP geolocation, ASN and ISP, plus VPN, datacenter and Tor detection for IPv4 and IPv6 | livre | – | SEM_CHECK | [abrir](https://ipsnapshot.com/ip-lookup-api) |
 |  | **IPGEO** | Unlimited free IP Address API with useful information | livre | – | SEM_CHECK | [abrir](https://api.techniknews.net/ipgeo/) |
@@ -72,7 +76,6 @@
 |  | **IP 2 Country** | Map an IP to a country | livre | – | SEM_CHECK | [abrir](https://ip2country.info) |
 |  | **GeoJS** | IP geolocation with ChatOps integration | livre | – | SEM_CHECK | [abrir](https://www.geojs.io/) |
 |  | **Airtel IP** | IP Geolocation API. Collecting data from multiple sources | livre | – | SEM_CHECK | [abrir](https://sys.airtel.lv/ip2country/1.1.1.1/?full=true) |
-|  | **17NAS** | Free IP geolocation API with IPv4/IPv6 detection, ASN and country info, no auth required | livre | – | SEM_CHECK | [abrir](https://17nas.com) |
 |  | **Postali** | Mexico Zip Codes API | livre | 25 | SEM_CHECK | [abrir](https://postali.app/api) |
 |  | **TrustyData** | French address checks, INSEE company search and routing on official open data | chave | – | SEM_CHECK | [abrir](https://trustydata.fr/docs/) |
 |  | **OpenGeocoding** | Forward and reverse geocoding and address autocomplete on open data | chave | – | SEM_CHECK | [abrir](https://opengeocoding.com/docs) |
@@ -81,19 +84,19 @@
 |  | **Mapricot** | Geocoding, places, routing, and IP geolocation, with 250,000 free requests every 30 days | chave | – | SEM_CHECK | [abrir](https://mapricot.com/docs/) |
 |  | **keycdn IP Location Finder** | Get the IP geolocation data through the simple REST API. All the responses are JSON encoded | chave | – | SEM_CHECK | [abrir](https://tools.keycdn.com/geo) |
 |  | **IPInfoDB** | Free Geolocation tools and APIs for country, region, city and time zone lookup by IP address | chave | – | SEM_CHECK | [abrir](https://www.ipinfodb.com/api) |
-|  | **IPIDB** | IP geolocation, ASN, blacklist and MAC vendor lookup | chave | – | SEM_CHECK | [abrir](https://ipidb.com/docs) |
 |  | **ip2geo.dev** | Programmatically convert IP addresses into geolocation data | chave | – | SEM_CHECK | [abrir](https://ip2geo.dev) |
 |  | **IP2Proxy** | Detect proxy and VPN using IP address | chave | – | SEM_CHECK | [abrir](https://www.ip2location.com/web-service/ip2proxy) |
-|  | **GeoIPHub** | IP geolocation, ASN, VPN/proxy/Tor detection, threat flags and a rules-based 0-100 fraud score | chave | – | SEM_CHECK | [abrir](https://help.geoiphub.com/docs/api?utm_source=public-apis&utm_medium=directory&utm_campaign=listings) |
-|  | **FindIP** | IP geolocation with VPN, proxy, Tor, datacenter and malicious IP detection, free | chave | – | SEM_CHECK | [abrir](https://www.findip.net/Docs/api-response) |
 |  | **BigDataCloud** | Provides fast and accurate IP geolocation APIs along with security checks and confidence area | chave | – | SEM_CHECK | [abrir](https://www.bigdatacloud.com/docs) |
 |  | **Apiip** | Get location information by IP address | chave | – | SEM_CHECK | [abrir](https://apiip.net/) |
 |  | **ApogeoAPI** | Bundled API for countries, states, cities, IP geolocation, and live exchange rates | chave | – | SEM_CHECK | [abrir](https://apogeoapi.com) |
 |  | **ipapi.com** | Real-time Geolocation & Reverse IP Lookup REST API | chave | – | SEM_CHECK | [abrir](https://ipapi.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers) |
-|  | **ipstack** | Locate and identify website visitors by IP address | chave | http 200 | VERIFICADA | [abrir](https://ipstack.com/) |
+|  | **ipstack** | Locate and identify website visitors by IP address | chave | http 200 | SEM_CHECK | [abrir](https://ipstack.com/) |
 |  | **MyPincode** | Indian PIN code and postal office lookup | livre | 32 | MORTA | [abrir](https://mypincode.live) |
 |  | **World Time API** | Simple JSON/plain-text API to obtain the current time in, and related data about, a timezone. | desconhecida | 25 | SEM_CHECK | [abrir](https://worldtimeapi.org/pages/examples) |
 |  | **Oldest People Records API** | This API provides information about the oldest living person and the oldest person ever recorded. It manages local data… | desconhecida | 25 | SEM_CHECK | [abrir](https://whoistheoldest.com/) |
+|  | **Zornade** | Cadastral parcels, geocoding, OMI valuations, risk and demographics for Italy (88M parcels) | chave | http 200 | VERIFICADA | [abrir](https://app.zornade.com/api/) |
+|  | **Geocoding Info** | Forward and reverse geocoding based on OpenStreetMap data | chave | http 200 | NOVA | [abrir](https://geocoding.info/geocoding-api.aspx) |
+|  | **Danadresse** | Danish addresses: autocomplete, lookup, reverse geocoding, cleansing (DAWA-compatible) | chave | http 200 | VERIFICADA | [abrir](https://api.danadresse.dk/docs) |
 |  | **Which District India** | Indian PIN codes to post offices, district and state; towns and villages to districts | livre | – | SEM_CHECK | [abrir](https://which-district-india.at01.io/api/) |
 |  | **SearchPinCode** | Indian postal PIN code lookup, post office locator and district data | livre | – | SEM_CHECK | [abrir](https://searchpincode.in/api) |
 |  | **Queimadas INPE** | Access to heat focus data (probable wildfire) | livre | – | SEM_CHECK | [abrir](https://terrabrasilis.dpi.inpe.br/queimadas/portal/) |
@@ -115,7 +118,6 @@
 |  | **Ducks Unlimited** | API explorer that gives a query URL with a JSON response of locations and cities | livre | – | SEM_CHECK | [abrir](https://gis.ducks.org/datasets/du-university-chapters/api) |
 |  | **CitySDK** | Open APIs for select European cities | livre | – | SEM_CHECK | [abrir](http://www.citysdk.eu/citysdk-toolkit/) |
 |  | **BdAPIs** | Get divisions, districts, and upazzilas of Bangladesh | livre | – | SEM_CHECK | [abrir](https://bdapis.com/) |
-|  | **Zornade** | Cadastral parcels, geocoding, OMI valuations, risk and demographics for Italy (88M parcels) | chave | – | SEM_CHECK | [abrir](https://app.zornade.com/api/) |
 |  | **ZipCodeAPI** | US zip code distance, radius and location API | chave | – | SEM_CHECK | [abrir](https://www.zipcodeapi.com) |
 |  | **What3Words** | Three words as rememberable and unique coordinates worldwide | chave | – | SEM_CHECK | [abrir](https://what3words.com) |
 |  | **Utah AGRC** | Utah Web API for geocoding Utah addresses | chave | – | SEM_CHECK | [abrir](https://api.mapserv.utah.gov) |
@@ -138,17 +140,15 @@
 |  | **GetParcelData** | US parcel boundaries, owners and assessor values by APN, point or polygon | chave | – | SEM_CHECK | [abrir](https://getparceldata.com/api) |
 |  | **GeoDB Cities** | Get global city, region, and country data | chave | – | SEM_CHECK | [abrir](http://geodb-cities-api.wirefreethought.com/) |
 |  | **GeoDataSource** | Geocoding of city name by using latitude and longitude coordinates | chave | – | SEM_CHECK | [abrir](https://www.geodatasource.com/web-service) |
-|  | **Geocoding Info** | Forward and reverse geocoding based on OpenStreetMap data | chave | – | NOVA | [abrir](https://geocoding.info/geocoding-api.aspx) |
 |  | **Geocodify.com** | Worldwide geocoding, geoparsing and autocomplete for addresses | chave | – | SEM_CHECK | [abrir](https://geocodify.com/) |
 |  | **Geocod.io** | Address geocoding / reverse geocoding in bulk | chave | – | SEM_CHECK | [abrir](https://www.geocod.io/) |
 |  | **Geoapify** | Forward and reverse geocoding, address autocomplete | chave | – | SEM_CHECK | [abrir](https://www.geoapify.com/api/geocoding-api/) |
-|  | **Danadresse** | Danish addresses: autocomplete, lookup, reverse geocoding, cleansing (DAWA-compatible) | chave | – | SEM_CHECK | [abrir](https://api.danadresse.dk/docs) |
 |  | **CountryStateCity** | World countries, states, regions, provinces, cities & towns in JSON, SQL, XML, YAML, & CSV format | chave | – | SEM_CHECK | [abrir](https://countrystatecity.in/) |
 |  | **Bing Maps** | Create/customize digital maps based on Bing Maps data | chave | – | SEM_CHECK | [abrir](https://www.microsoft.com/maps/) |
 |  | **Battuta** | A (country/region/city) in-cascade location API | chave | – | SEM_CHECK | [abrir](http://battuta.medunes.net) |
 |  | **AtlasFetch** | Reverse geocode coordinates to country, region and municipality with ISO 3166 codes | chave | – | SEM_CHECK | [abrir](https://atlasfetch.xyz/docs) |
 |  | **Actinia Grass GIS** | Actinia is an open source REST API for geographical data that uses GRASS GIS | chave | – | SEM_CHECK | [abrir](https://actinia.mundialis.de/api_docs/) |
-|  | **US ZipCode** | Validate and append data for any US ZipCode | chave | http 206 | VERIFICADA | [abrir](https://www.smarty.com/docs/cloud/us-zipcode-api) |
-|  | **sthan.io Reverse Geocoding** | Convert latitude and longitude to the nearest US street address | chave | http 200 | VERIFICADA | [abrir](https://sthan.io/products/reverse-geocoding-usa) |
+|  | **US ZipCode** | Validate and append data for any US ZipCode | chave | http 206 | SEM_CHECK | [abrir](https://www.smarty.com/docs/cloud/us-zipcode-api) |
+|  | **sthan.io Reverse Geocoding** | Convert latitude and longitude to the nearest US street address | chave | http 200 | SEM_CHECK | [abrir](https://sthan.io/products/reverse-geocoding-usa) |
 |  | **OpenStreetMap** | Navigation, geolocation and geographical data | oauth | – | SEM_CHECK | [abrir](http://wiki.openstreetmap.org/wiki/API) |
 |  | **Who Represents Address** | This API allows users to input a U.S. street address and retrieve detailed information about congressional districts, st… | desconhecida | 25 | SEM_CHECK | [abrir](https://whorepresents.rjhsignaltech.workers.dev) |

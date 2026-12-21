@@ -599,6 +599,14 @@ def build_rows(uni, fp, pub_by_url, verify, novidades, apipheny):
             if dom and (dom not in primeira or d < primeira[dom]):
                 primeira[dom] = d
 
+    # health-check que o api_watch já fez nas novidades (evita re-testar)
+    http_nov = {}
+    for bloco in sorted(novidades, key=lambda b: b.get('date') or ''):
+        for n in bloco.get('novas', []):
+            dom_n = dominio(n.get('url', ''))
+            if dom_n and n.get('http'):
+                http_nov[dom_n] = int(n['http'])
+
     curadas_urls = {(a.get('url') or '').strip().rstrip('/').lower() for a in apipheny}
 
     rows, vistos = [], {}
@@ -639,7 +647,7 @@ def build_rows(uni, fp, pub_by_url, verify, novidades, apipheny):
             popularidade=num(r.get('popularidade') or (f.get('popularity') if f else 0)),
             dead_count=num(f.get('dead_count') if f else 0),
             origem=r.get('origem') or ('freepublicapis' if f else 'publicapis'),
-            http_status=verify.get(url.rstrip('/').lower(), 0),
+            http_status=verify.get(url.rstrip('/').lower(), http_nov.get(dom, 0)),
             curada_origem='apipheny' if url.rstrip('/').lower() in curadas_urls else '',
             primeira_vez=primeira.get(dom, BASELINE_DATE),
         )

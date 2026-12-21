@@ -11,19 +11,24 @@
 |  | **Naturkompass24 API** | A read-only register API of health-insurance reimbursements for naturopathic and complementary treatments in Germany. Re… | desconhecida | 95 | VERIFICADA | [abrir](https://naturkompass24.de/de/schnittstelle) |
 |  | **openFDA** | Public FDA data about drugs, devices and foods | chave | 90 | VERIFICADA | [abrir](https://open.fda.gov) |
 |  | **Open Disease** | API for Current cases and more stuff about COVID-19 and Influenza | livre | 87 | VERIFICADA | [abrir](https://disease.sh/) |
+|  | **THC Open Mindfulness Resources** | Free mindfulness resources and research metadata | livre | 95 | VERIFICADA | [abrir](https://api.theholisticcare.com/docs) |
 |  | **NPPES** | National Plan & Provider Enumeration System, info on healthcare providers registered in US | livre | 90 | VERIFICADA | [abrir](https://npiregistry.cms.hhs.gov/registry/help-api) |
 |  | **CME Conferences API** | Free, read-only JSON:API providing US continuing medical education (CME/CE) conference listings and state CE/CME license… | desconhecida | 95 | VERIFICADA | [abrir](https://medce-hub.github.io/cme-conferences-api/) |
 |  | **Affirmation Generator API** | This API provides inspirational affirmations to boost positivity and self-esteem. Users can retrieve random affirmations… | desconhecida | 95 | VERIFICADA | [abrir](https://www.affirmations.dev/) |
-|  | **THC Open Mindfulness Resources** | Free mindfulness resources and research metadata | livre | 95 | VERIFICADA | [abrir](https://api.theholisticcare.com/docs) |
 |  | **TRTcompare** | US online testosterone (TRT) clinic cash prices, first-year costs and public records | livre | 95 | VERIFICADA | [abrir](https://trtcompare.co/data) |
 |  | **Mentality Skill Training** | This API provides resources and tools focused on improving mental skills and techniques for athletes. It offers structur… | desconhecida | 95 | VERIFICADA | [abrir](https://melodious-squirrel-e72cff.netlify.app/) |
+|  | **Joy2Move Catalog** | A read-only public catalog API for Joy2Move home workouts and curated programs. Search and fetch workout metadata and pr… | desconhecida | 95 | NOVA | [abrir](https://www.joy2move.net/api/catalog/v1/openapi) |
 |  | **Longevity World Cup** | Public biological age competition data with biomarkers and rankings | livre | 85 | VERIFICADA | [abrir](https://longevityworldcup.com/api/data/athletes) |
 |  | **CIE-10 API** | The CIE-10 API provides a public JSON endpoint for searching CIE-10/ICD-10 codes in Spanish by code or term. It serves a… | desconhecida | 95 | VERIFICADA | [abrir](https://notasalud.com/api-cie-10) |
-|  | **Joy2Move Catalog** | A read-only public catalog API for Joy2Move home workouts and curated programs. Search and fetch workout metadata and pr… | desconhecida | 95 | NOVA | [abrir](https://www.joy2move.net/api/catalog/v1/openapi) |
 |  | **The Nursing Directory** | US nurse pay by metro and state, travel nurse per diem by ZIP, nursing school costs | livre | – | SEM_CHECK | [abrir](https://thenursingdirectory.com/api) |
 |  | **Open Data NHS Scotland** | Medical reference data and statistics by Public Health Scotland | livre | – | SEM_CHECK | [abrir](https://www.opendata.nhs.scot) |
 |  | **CEORater API** | The CEORater API provides programmatic access to CEO performance metrics, compensation efficiency, and detailed company… | desconhecida | 25 | SEM_CHECK | [abrir](https://ceorater-api.onrender.com/docs) |
 |  | **BMI Calculator API** | This API calculates the Body Mass Index (BMI) based on a user's weight and height. It provides details such as the BMI v… | desconhecida | 13 | MORTA | [abrir](https://bmicalculatorapi.vercel.app/api/) |
+|  | **FertilityClinics** | US fertility and IVF clinics built from CDC public data | livre | http 200 | VERIFICADA | [abrir](https://fertilityclinics.fyi/developers) |
+|  | **DailyMed** | FDA drug labeling and package insert information | livre | http 200 | VERIFICADA | [abrir](https://dailymed.nlm.nih.gov/dailymed/app-support-web-services.cfm) |
+|  | **CheckWaitingTimes** | NHS England waiting times by hospital and area: planned care, A&E with live waits, scans, ambulances | livre | http 200 | VERIFICADA | [abrir](https://checkwaitingtimes.co.uk/developers) |
+|  | **BabyData** | UK pregnancy due date, ovulation and Statutory Maternity Pay calculators | livre | http 200 | VERIFICADA | [abrir](https://babydata.co.uk/api/) |
+|  | **OMOPHub** | Search and map OHDSI OMOP medical vocabularies (SNOMED CT, ICD-10, LOINC, RxNorm) | chave | http 200 | VERIFICADA | [abrir](https://docs.omophub.com) |
 |  | **Urgences Québec** | Hourly emergency room occupancy, stretcher counts and wait times for every hospital in Quebec, Canada | livre | – | SEM_CHECK | [abrir](https://sante.handled.tools/api) |
 |  | **RxNorm** | Normalized drug names, RxCUIs and NDC codes | livre | – | SEM_CHECK | [abrir](https://lhncbc.nlm.nih.gov/RxNav/APIs/RxNormAPIs.html) |
 |  | **Reachout** | Recovery meetings of every fellowship (AA, NA, Al-Anon and more), worldwide, with a secular score | livre | – | SEM_CHECK | [abrir](https://reachout.kurtrasmussen.com/api/v1/docs) |
@@ -33,10 +38,8 @@
 |  | **LAPIS** | SARS-CoV-2 genomic sequences from public sources | livre | – | SEM_CHECK | [abrir](https://cov-spectrum.ethz.ch/public) |
 |  | **Humanitarian Data Exchange** | Humanitarian Data Exchange (HDX) is open platform for sharing data across crises and organisations | livre | – | SEM_CHECK | [abrir](https://data.humdata.org/) |
 |  | **FindSaunaPlunge** | US cold plunge and sauna venues with dated, source-quoted temperatures and prices | livre | – | SEM_CHECK | [abrir](https://findsaunaplunge.com/api/) |
-|  | **FertilityClinics** | US fertility and IVF clinics built from CDC public data | livre | – | SEM_CHECK | [abrir](https://fertilityclinics.fyi/developers) |
 |  | **DeepDNA** | Cited gene, variant and CPIC drug-gene lookups for developers and AI agents | livre | – | SEM_CHECK | [abrir](https://deepdna.ai/docs/) |
 |  | **Dataflow Kit COVID-19** | COVID-19 live statistics into sites per hour | livre | – | SEM_CHECK | [abrir](https://covid-19.dataflowkit.com) |
-|  | **DailyMed** | FDA drug labeling and package insert information | livre | – | SEM_CHECK | [abrir](https://dailymed.nlm.nih.gov/dailymed/app-support-web-services.cfm) |
 |  | **COVID-ID** | Indonesian government Covid data per province | livre | – | SEM_CHECK | [abrir](https://data.covid19.go.id/public/api/prov.json) |
 |  | **COVID-19 Tracker Sri Lanka** | Provides situation of the COVID-19 patients reported in Sri Lanka | livre | – | SEM_CHECK | [abrir](https://www.hpb.health.gov.lk/en/api-documentation) |
 |  | **COVID-19 Tracker Canada** | Details on Covid-19 cases across Canada | livre | – | SEM_CHECK | [abrir](https://api.covid19tracker.ca/docs/1.0/overview) |
@@ -48,11 +51,8 @@
 |  | **Covid Tracking Project** | Covid-19 data for the US | livre | – | SEM_CHECK | [abrir](https://covidtracking.com/data/api/version-2) |
 |  | **Coronavirus in the UK** | UK Government coronavirus data, including deaths and cases by region | livre | – | SEM_CHECK | [abrir](https://coronavirus.data.gov.uk/details/developers-guide) |
 |  | **Coronavirus** | HTTP API for Latest Covid-19 Data | livre | – | SEM_CHECK | [abrir](https://pipedream.com/@pravin/http-api-for-latest-wuhan-coronavirus-data-2019-ncov-p_G6CLVM/readme) |
-|  | **CheckWaitingTimes** | NHS England waiting times by hospital and area: planned care, A&E with live waits, scans, ambulances | livre | – | SEM_CHECK | [abrir](https://checkwaitingtimes.co.uk/developers) |
-|  | **BabyData** | UK pregnancy due date, ovulation and Statutory Maternity Pay calculators | livre | – | SEM_CHECK | [abrir](https://babydata.co.uk/api/) |
-|  | **OMOPHub** | Search and map OHDSI OMOP medical vocabularies (SNOMED CT, ICD-10, LOINC, RxNorm) | chave | – | SEM_CHECK | [abrir](https://docs.omophub.com) |
 |  | **Nutritionix** | Worlds largest verified nutrition database | chave | – | SEM_CHECK | [abrir](https://developer.nutritionix.com/) |
-|  | **NHS Health A-Z** | NHS conditions, medicines and guidance | chave | – | SEM_CHECK | [abrir](https://digital.nhs.uk/developer/api-catalogue/health-a-to-z) |
+|  | **NHS Health A-Z** | NHS conditions, medicines and guidance | chave | http 403 | BLOQUEADA | [abrir](https://digital.nhs.uk/developer/api-catalogue/health-a-to-z) |
 |  | **Meducate** | Structured MedlinePlus health topics with ICD-11 codes | chave | – | SEM_CHECK | [abrir](https://meducateapi.com/docs) |
 |  | **Lexigram** | NLP that extracts mentions of clinical concepts from text, gives access to clinical ontology | chave | – | SEM_CHECK | [abrir](https://docs.lexigram.io/) |
 |  | **Infermedica** | NLP based symptom checker and patient triage API for health diagnosis from text | chave | – | SEM_CHECK | [abrir](https://developer.infermedica.com/docs/) |

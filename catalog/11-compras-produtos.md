@@ -30,8 +30,10 @@
 |  | **Yadore Publisher API** | The Yadore Publisher API provides endpoints for accessing product offers, deeplinks, and smartlinks from various merchan… | desconhecida | 95 | VERIFICADA | [abrir](https://docs.yadore.com/) |
 |  | **UK Drain Price Index** | A small, machine-readable index of UK CCTV drain survey prices aggregated from provider websites. Offers downloadable JS… | desconhecida | 95 | VERIFICADA | [abrir](https://cctvdrainsurveycost.co.uk/datasets/uk-drain-survey-price-index/) |
 |  | **Commercial Waste Index** | A machine-readable Commercial Waste Collection Price Index for the UK, available as JSON, CSV and Markdown. It aggregate… | desconhecida | 95 | VERIFICADA | [abrir](https://workplacerecyclingrules.co.uk/datasets/commercial-waste-collection-price-index/) |
+|  | **Fill Line Data** | Free JSON API of The Fill Line's published numbers: state and regional propane prices, inventories, spot, supply, heatin… | desconhecida | 95 | VERIFICADA | [abrir](https://fill-line.com/api) |
 |  | **CheapShark API** | CheapShark is a price comparison website for digital PC Games, tracking prices across multiple stores including Steam, G… | desconhecida | 86 | VERIFICADA | [abrir](https://apidocs.cheapshark.com/) |
 |  | **Lianex** | Australian product prices compared across eBay, Amazon, JB Hi-Fi and more, as read-only JSON | livre | 84 | VERIFICADA | [abrir](https://lianex.ai/developers) |
+|  | **Disclosed Labs API** | Disclosed Labs API provides programmatic access to lab Certificates of Analysis (COAs), vendor trust scores, and price c… | desconhecida | 90 | VERIFICADA | [abrir](https://www.disclosedlabs.com/developers/getting-started) |
 |  | **Free Store API** | The Store API is a dynamic REST API designed to simulate a real-world e-commerce backend. It allows developers to practi… | desconhecida | 80 | VERIFICADA | [abrir](https://www.iamtiksha.com/blog/free-store-api-web-dev-practice/) |
 |  | **ListLoco API** | The ListLoco API localizes e-commerce product listings into marketplace-compliant and glossary-consistent text, primaril… | desconhecida | 95 | VERIFICADA | [abrir](https://listloco.hayasaka.app/) |
 |  | **Mydentify Public API** | The Mydentify Public API allows users to access product directories and weekly leaderboard data. It enables the creation… | desconhecida | 95 | VERIFICADA | [abrir](https://mydentify.com/openapi.json) |
@@ -41,45 +43,48 @@
 |  | **SourceTier API** | SourceTier API provides a searchable discovery and buying platform for technology products and vendors. It returns produ… | desconhecida | 95 | VERIFICADA | [abrir](https://sourcetier.com/openapi.json) |
 |  | **The Scramble Data API** | Public JSON endpoints for The Scramble’s egg-market data, including national and regional prices, inventory, cold storag… | desconhecida | 95 | VERIFICADA | [abrir](https://the-scramble.com/api) |
 |  | **SaaS Price Watch** | SaaS Price Watch offers public JSON endpoints that list tracked SaaS vendors, their plan prices, and detected price chan… | desconhecida | 95 | VERIFICADA | [abrir](https://saaspricealerts.com/api/) |
-|  | **Fill Line Data** | Free JSON API of The Fill Line's published numbers: state and regional propane prices, inventories, spot, supply, heatin… | desconhecida | 95 | VERIFICADA | [abrir](https://fill-line.com/api) |
+|  | **Cost Segregation API** | A public HTTP API to quote, price and request cost segregation studies for US rental and commercial properties. It retur… | desconhecida | 85 | VERIFICADA | [abrir](https://www.clickdragfinance.com/developers) |
 |  | **VantaSpec** | UK PC hardware prices, price history and specs across UK retailers | livre | – | SEM_CHECK | [abrir](https://vantaspec.com/api-docs) |
 |  | **OneFindMe** | Search AliExpress in any language: price, rating and orders for the delivery country | livre | – | SEM_CHECK | [abrir](https://onefindme.com/mcp) |
 |  | **Bevwire API** | The Bevwire API provides access to various beverage-related information, including product details, nutrition facts, and… | desconhecida | 85 | VERIFICADA | [abrir](https://bevwire.com/api-docs) |
-|  | **Disclosed Labs API** | Disclosed Labs API provides programmatic access to lab Certificates of Analysis (COAs), vendor trust scores, and price c… | desconhecida | 90 | VERIFICADA | [abrir](https://www.disclosedlabs.com/developers/getting-started) |
-|  | **GLPcompare API** | Public API and data feed of current US self-pay GLP-1 medication prices, plus embeddable price lists and a read-only Mod… | desconhecida | 90 | VERIFICADA | [abrir](https://glpcompare.co/partners) |
+|  | **GLPcompare API** | Public API and data feed of current US self-pay GLP-1 medication prices, plus embeddable price lists and a read-only Mod… | desconhecida | 90 | LIMITADA | [abrir](https://glpcompare.co/partners) |
 |  | **RoamSonar MCP** | RoamSonar provides a read-only API and MCP endpoint to compare eSIM plans, prices and coverage for travel destinations… | desconhecida | 80 | VERIFICADA | [abrir](https://roamsonar.com/developers) |
 |  | **Setup Gear Guide API** | The Setup Gear Guide API provides a keyless interface for accessing a comprehensive catalog of products, including detai… | desconhecida | 90 | VERIFICADA | [abrir](https://setupgearguide.com/api-docs) |
 |  | **PriceBell** | Google Shopping product search, sellers and price history, compared across 33 countries | chave | – | SEM_CHECK | [abrir](https://www.pricebell.dev/docs) |
-|  | **Cost Segregation API** | A public HTTP API to quote, price and request cost segregation studies for US rental and commercial properties. It retur… | desconhecida | 85 | VERIFICADA | [abrir](https://www.clickdragfinance.com/developers) |
+|  | **BAKO API** | Provides historical daily close prices and ML-powered price forecasts for 40,000+ stocks, ETFs, and cryptocurrencies via… | desconhecida | 72 | VERIFICADA | [abrir](https://api.bako.co/docs) |
 |  | **XAUConnect Swap API** | Non-custodial, multi-chain DEX aggregator API that returns price quotes and unsigned transactions for same-chain and cro… | desconhecida | 80 | VERIFICADA | [abrir](https://xauconnect.com/developers) |
 |  | **IndiaRestros** | Indian restaurants, menus with rupee prices, dish search and timings across 9,000+ cities | livre | 95 | VERIFICADA | [abrir](https://indiarestros.com/api/docs) |
-|  | **BAKO API** | Provides historical daily close prices and ML-powered price forecasts for 40,000+ stocks, ETFs, and cryptocurrencies via… | desconhecida | 72 | VERIFICADA | [abrir](https://api.bako.co/docs) |
 |  | **Oktias Bakery API** | This API provides functionality for an online bakery store, enabling users to browse products, place orders, and manage… | desconhecida | 92 | VERIFICADA | [abrir](https://beni.xo.je) |
+|  | **Glowjakt** | Beauty product prices from stores in Sweden, Norway, Denmark, Finland and Germany, matched by EAN | livre | http 200 | NOVA | [abrir](https://glowjakt.se/openapi.json) |
+|  | **SI5 Global** | Product name, brand, photo, category and Brazilian NCM/CEST tax codes by GTIN/EAN barcode | chave | http 200 | NOVA | [abrir](https://global.si5.com.br/documentacao) |
+|  | **DeepScout** | Scrape product data from any e-shop and match the same products across shops, without EAN | chave | http 200 | VERIFICADA | [abrir](https://docs.deepscout.ai) |
+|  | **CompsAPI** | Sold eBay listings with 3 years of price history, plus sold prices from 12 more marketplaces | chave | http 200 | VERIFICADA | [abrir](https://compsapi.com/docs) |
+|  | **Barcode Lookup** | Product name, brand, ingredients, Nutri-Score and nutrition for 4.3M EAN, UPC and GTIN barcodes | chave | http 200 | VERIFICADA | [abrir](https://dataandapis.com/apis/barcode-lookup) |
 |  | **OpenAxia** | Source-linked specifications and certifications for blind, shutter, awning and door motors | livre | 81 | VERIFICADA | [abrir](https://openaxia.com/agent) |
 |  | **Prezzi in Vista** | Offers in the weekly flyers of Italian supermarket and electronics chains, with the nearest store | livre | – | SEM_CHECK | [abrir](https://www.prezzinvista.it/developers/) |
 |  | **Nuvinty** | UK luxury list prices, price history, increases and partner pre-owned asking prices | livre | – | SEM_CHECK | [abrir](https://nuvinty.com/api-docs) |
-|  | **Glowjakt** | Beauty product prices from stores in Sweden, Norway, Denmark, Finland and Germany, matched by EAN | livre | – | NOVA | [abrir](https://glowjakt.se/openapi.json) |
 |  | **NEAR Price Tracker API** | Real-time NEAR Protocol cryptocurrency price tracking with threshold alerts and price history endpoints. Free and open a… | desconhecida | 37 | MORTA | [abrir](https://near-price-tracker.chitacloud.dev) |
+|  | **CheckedPromo** | Promo codes for hosting, AI tools and eSIMs, each with its last check date and method | livre | http 200 | NOVA | [abrir](https://checkedpromo.com/feed/) |
+|  | **ARC** | Open data on whether AI shopping agents can reach checkout at specific online stores | livre | http 200 | VERIFICADA | [abrir](https://www.arcreport.ai/developers) |
 |  | **Skinory API** | Read-only API for Counter-Strike 2 item data: aggregated buy-now prices, market offers and Steam inventory appraisal. Al… | desconhecida | 25 | MUDOU | [abrir](https://skinory.io/api/openapi.json) |
 |  | **Swanum Comps** | Sold resale prices from Vinted (7 European countries) and eBay US, with median and price range | chave | – | SEM_CHECK | [abrir](https://swanum.com/comps/docs) |
 |  | **Sparepilot** | Spare parts catalog, OEM cross-references & price comparison for garden power equipment | chave | – | SEM_CHECK | [abrir](https://sparepilot.com/developers) |
 |  | **SoldStack** | Sold resale listings from Poshmark with median price, days to sell and net payout after fees | chave | – | SEM_CHECK | [abrir](https://soldstack.fly.dev/docs) |
-|  | **SI5 Global** | Product name, brand, photo, category and Brazilian NCM/CEST tax codes by GTIN/EAN barcode | chave | – | NOVA | [abrir](https://global.si5.com.br/documentacao) |
 |  | **Pangolinfo Amazon Data** | Amazon product, review, search and Best Sellers data across 20+ marketplaces | chave | – | SEM_CHECK | [abrir](https://docs.pangolinfo.com) |
 |  | **Lazada** | Retrieve product ratings and seller performance metrics | chave | – | SEM_CHECK | [abrir](https://open.lazada.com/doc/doc.htm) |
 |  | **Descripio Amazon Reviews** | Amazon product reviews for 12 marketplaces | chave | – | SEM_CHECK | [abrir](https://docs.descripio.com) |
-|  | **DeepScout** | Scrape product data from any e-shop and match the same products across shops, without EAN | chave | – | SEM_CHECK | [abrir](https://docs.deepscout.ai) |
-|  | **CompsAPI** | Sold eBay listings with 3 years of price history, plus sold prices from 12 more marketplaces | chave | – | SEM_CHECK | [abrir](https://compsapi.com/docs) |
 |  | **BuyWhere** | Real-time product catalog API for AI agents across merchants in 7 countries (SG, MY, TH, VN, PH, ID, US) | chave | – | SEM_CHECK | [abrir](https://buywhere.ai) |
-|  | **Barcode Lookup** | Product name, brand, ingredients, Nutri-Score and nutrition for 4.3M EAN, UPC and GTIN barcodes | chave | http 200 | VERIFICADA | [abrir](https://dataandapis.com/apis/barcode-lookup) |
 |  | **Flipkart Marketplace** | Product listing management, Order Fulfilment in the Flipkart Marketplace | oauth | – | SEM_CHECK | [abrir](https://seller.flipkart.com/api-docs/FMSAPI.html) |
 |  | **Digi-Key** | Retrieve price and inventory of electronic components as well as place orders | oauth | – | SEM_CHECK | [abrir](https://www.digikey.com/en/resources/api-solutions) |
 |  | **uglyHD** | Cost per TB of new, used and refurbished drives and per GB of server RAM, from eBay and retailers | livre | – | SEM_CHECK | [abrir](https://uglyhd.com/api-docs) |
-|  | **CheckedPromo** | Promo codes for hosting, AI tools and eSIMs, each with its last check date and method | livre | – | NOVA | [abrir](https://checkedpromo.com/feed/) |
-|  | **ARC** | Open data on whether AI shopping agents can reach checkout at specific online stores | livre | – | SEM_CHECK | [abrir](https://www.arcreport.ai/developers) |
+|  | **SoldSignal** | Weekly resale prices for sneakers, consoles and watches with sample size and fees | livre | http 200 | VERIFICADA | [abrir](https://www.aiplannermail.com/free-resale-price-api/) |
+|  | **FiberUp Fiber Database** | Dietary fiber per serving and per 100 g, split into soluble and insoluble, for ~200 common foods | livre | http 200 | VERIFICADA | [abrir](https://fiberup.app/data/) |
+|  | **Espresso Map** | US and Canadian cafés searchable by house espresso, machine and location | livre | http 200 | NOVA | [abrir](https://espressomap.app/agents) |
+|  | **DoughMatrix** | Sourdough and pizza dough formula calculators: true hydration, DDT, fermentation windows | livre | http 200 | VERIFICADA | [abrir](https://doughmatrix.com) |
 |  | **DietlyAPI Integration** | The DietlyAPI provides access to a variety of food-related data, allowing you to search for food items, retrieve detaile… | desconhecida | 46 | INSTAVEL | [abrir](https://www.getdietly.com/api-guide) |
+|  | **WhatMoved** | Daily changes to UK food businesses and hygiene ratings: openings, takeovers, closures | chave | http 200 | NOVA | [abrir](https://api.whatmoved.co.uk/docs) |
+|  | **ClipParse** | Recipes with ingredients, quantities and steps from short-form videos (TikTok, Instagram) | chave | http 200 | VERIFICADA | [abrir](https://docs.clipparse.com/) |
 |  | **UnitPrice** | Compare pack prices per kilogram, litre or item, including multipacks and deals | livre | – | SEM_CHECK | [abrir](https://unitprice.nuttakul-sv.workers.dev/) |
-|  | **SoldSignal** | Weekly resale prices for sneakers, consoles and watches with sample size and fees | livre | – | SEM_CHECK | [abrir](https://www.aiplannermail.com/free-resale-price-api/) |
 |  | **Profitvana** | Seller fees for 31 marketplaces and payment processors, verified monthly | livre | – | SEM_CHECK | [abrir](https://www.profitvana.com/developers) |
 |  | **OpenShopGraph** | Source-dated return, shipping and payment facts for online shops | livre | – | SEM_CHECK | [abrir](https://openshopgraph.com/en/developers/) |
 |  | **Marketplace Fee Data** | Seller fee schedules for 21 e-commerce marketplaces and payment processors as JSON | livre | – | SEM_CHECK | [abrir](https://www.sellerscalc.com/data) |
@@ -91,10 +96,7 @@
 |  | **PunkAPI** | Brewdog Beer Recipes | livre | – | SEM_CHECK | [abrir](https://punkapi.com/) |
 |  | **PrijsProfeet** | Supermarket promotions and prices of 20+ Dutch, Belgian and German chains, refreshed nightly | livre | – | SEM_CHECK | [abrir](https://www.prijsprofeet.nl/api) |
 |  | **HealthyFastFood** | Restaurant menu, nutrition, size and allergen data for 290+ chains across 6 countries | livre | – | SEM_CHECK | [abrir](https://healthyfastfood.org/developers) |
-|  | **FiberUp Fiber Database** | Dietary fiber per serving and per 100 g, split into soluble and insoluble, for ~200 common foods | livre | – | SEM_CHECK | [abrir](https://fiberup.app/data/) |
 |  | **ExactCup** | Cooking ingredient densities: grams per US cup, tablespoon, teaspoon and mL | livre | – | SEM_CHECK | [abrir](https://exactcup.github.io/api/) |
-|  | **Espresso Map** | US and Canadian cafés searchable by house espresso, machine and location | livre | – | NOVA | [abrir](https://espressomap.app/agents) |
-|  | **DoughMatrix** | Sourdough and pizza dough formula calculators: true hydration, DDT, fermentation windows | livre | – | SEM_CHECK | [abrir](https://doughmatrix.com) |
 |  | **Daily Food Recalls** | U.S. FDA and USDA food recalls, merged and normalized, updated daily | livre | – | SEM_CHECK | [abrir](https://dailyfoodrecalls.com/api/) |
 |  | **BaconMockup** | Resizable bacon placeholder images | livre | – | SEM_CHECK | [abrir](https://baconmockup.com/) |
 |  | **WooCommerce** | WooCommerce REST APIS to create, read, update, and delete data on wordpress website in JSON format | chave | – | SEM_CHECK | [abrir](https://woocommerce.github.io/woocommerce-rest-api-docs/) |
@@ -107,7 +109,6 @@
 |  | **Dummy Products** | An api to fetch dummy e-commerce products JSON data with placeholder images | chave | – | SEM_CHECK | [abrir](https://dummyproducts-api.herokuapp.com/) |
 |  | **Best Buy** | Products, Buying Options, Categories, Recommendations, Stores and Commerce | chave | – | SEM_CHECK | [abrir](https://bestbuyapis.github.io/api-documentation/#overview) |
 |  | **Zestful** | Parse recipe ingredients | chave | – | SEM_CHECK | [abrir](https://zestfuldata.com/) |
-|  | **WhatMoved** | Daily changes to UK food businesses and hygiene ratings: openings, takeovers, closures | chave | – | NOVA | [abrir](https://api.whatmoved.co.uk/docs) |
 |  | **What's on the menu?** | NYPL human-transcribed historical menu collection | chave | – | SEM_CHECK | [abrir](http://nypl.github.io/menus-api/) |
 |  | **Tiny Plates** | Structured recipes, semantic search, serving adjustments and shopping lists | chave | – | SEM_CHECK | [abrir](https://www.tinyplates.dev/docs) |
 |  | **Systembolaget** | Government owned liquor store in Sweden | chave | – | SEM_CHECK | [abrir](https://api-portal.systembolaget.se) |
@@ -119,7 +120,6 @@
 |  | **Kroger** | Supermarket Data | chave | – | SEM_CHECK | [abrir](https://developer.kroger.com/reference) |
 |  | **Food Info** | Nutrition data for millions of foods from six national food composition datasets | chave | – | SEM_CHECK | [abrir](https://food-info.org/developer) |
 |  | **CookbookSocial Nutrition** | Nutrition data for 4,631 ingredients with food names in 19 languages | chave | – | SEM_CHECK | [abrir](https://cookbooksocial.app/api) |
-|  | **ClipParse** | Recipes with ingredients, quantities and steps from short-form videos (TikTok, Instagram) | chave | – | SEM_CHECK | [abrir](https://docs.clipparse.com/) |
 |  | **Chomp** | Data about various grocery products and foods | chave | – | SEM_CHECK | [abrir](https://chompthis.com/api/) |
 |  | **CalorieNinjas** | Nutrition and calorie data for foods and recipes | chave | – | SEM_CHECK | [abrir](https://calorieninjas.com/api) |
 |  | **Tokopedia** | Tokopedia's Official API for integration of various services from Tokopedia | oauth | – | SEM_CHECK | [abrir](https://developer.tokopedia.com/openapi/guide/#/) |

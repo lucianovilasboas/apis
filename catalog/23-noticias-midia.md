@@ -13,12 +13,13 @@
 |  | **The Run Data API** | Free JSON endpoints exposing every number published on The Run about the Alaska salmon season (harvest, area and species… | desconhecida | 95 | VERIFICADA | [abrir](https://therun.news/api) |
 |  | **Claude Resets API** | Public read-only API that tracks Claude and Codex usage-limit reset announcements and exposes them as machine-readable f… | desconhecida | 90 | VERIFICADA | [abrir](https://claude-resets.com/llms.txt) |
 |  | **MarketAux** | Live stock market news with tagged tickers + sentiment and stats JSON API | chave | – | SEM_CHECK | [abrir](https://www.marketaux.com/) |
+|  | **Monitor the Situation** | Live world events geolocated from news, agencies and X posts, with severity and sources | chave | http 200 | NOVA | [abrir](https://monitor-the-situation.com/developers) |
 |  | **Chronicling America** | Provides access to millions of pages of historic US newspapers from the Library of Congress | livre | – | SEM_CHECK | [abrir](http://chroniclingamerica.loc.gov/about/api/) |
 |  | **Trove** | Search through the National Library of Australia collection of 1000s of digitised newspapers | chave | – | SEM_CHECK | [abrir](https://trove.nla.gov.au/about/create-something/using-api) |
-|  | **Monitor the Situation** | Live world events geolocated from news, agencies and X posts, with severity and sources | chave | – | NOVA | [abrir](https://monitor-the-situation.com/developers) |
 |  | **Noozra** | Free news headlines from 200+ curated RSS sources | livre | http 200 | VERIFICADA | [abrir](https://noozra.com/api) |
 |  | **News Public API** | This API provides access to the latest news articles, allowing users to fetch and retrieve news data programmatically. I… | desconhecida | 25 | SEM_CHECK | [abrir](https://news-public-api.onrender.com/) |
 |  | **ElonMuskAPI** | MaaS: Musk as a Service: Get Random News Articles Featuring Our Lord and Savior Elon Musk Using This Free Public API! | desconhecida | 25 | SEM_CHECK | [abrir](https://elonmu.sh/) |
+|  | **Daily Digest** | News stories grouped across outlets, with outlet counts, owners, coverage speed and timelines | chave | http 200 | NOVA | [abrir](https://dailydigest.com/developers/) |
 |  | **Spaceflight News** | Spaceflight related news 🚀 | livre | – | SEM_CHECK | [abrir](https://spaceflightnewsapi.net) |
 |  | **Graphs for Coronavirus** | Each Country separately and Worldwide Graphs for Coronavirus. Daily updates | livre | – | SEM_CHECK | [abrir](https://corona.dnsforfamily.com/api.txt) |
 |  | **DataCube AI** | Daily curated AI industry news, funding rounds and trends in 8 languages | livre | – | SEM_CHECK | [abrir](https://www.datacubeai.space/en/tools/ai-news-api) |
@@ -34,7 +35,6 @@
 |  | **New York Times** | The New York Times Developer Network | chave | – | SEM_CHECK | [abrir](https://developer.nytimes.com/) |
 |  | **GNews** | Search for news from various sources | chave | – | SEM_CHECK | [abrir](https://gnews.io/) |
 |  | **daily.dev** | Developer news feeds, posts, bookmarks, tags and search from daily.dev | chave | – | SEM_CHECK | [abrir](https://docs.daily.dev/public-api/) |
-|  | **Daily Digest** | News stories grouped across outlets, with outlet counts, owners, coverage speed and timelines | chave | – | NOVA | [abrir](https://dailydigest.com/developers/) |
 |  | **Currents** | Real-time and historical global news with multilingual support | chave | – | SEM_CHECK | [abrir](https://currentsapi.services/) |
 |  | **Associated Press** | Search for news and metadata from Associated Press | chave | – | SEM_CHECK | [abrir](https://developer.ap.org/) |
 |  | **Mediastack** | Free, Simple REST API for Live News & Blog Articles | chave | – | SEM_CHECK | [abrir](https://mediastack.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers) |

@@ -10,25 +10,35 @@
 | ⭐ | **Telegram MTProto** | Read and write Telegram data | oauth | 25 | SEM_CHECK | [abrir](https://core.telegram.org/api#getting-started) |
 |  | **BotOrNot API** | Read-only JSON API and MCP server exposing BotOrNot's database of trading-bot records, regulator actions, incidents, lea… | desconhecida | 95 | VERIFICADA | [abrir](https://getbotornot.com/api/) |
 |  | **BrewLoop API** | Public REST and MCP APIs that return craft-brewery location and trip-planning data across the United States, with deep e… | desconhecida | 95 | VERIFICADA | [abrir](https://brewloop.io/for-agents) |
+|  | **MailSenpai DNS Check** | Check a domain's SPF, DKIM, DMARC and MX records and get what to fix, with the values to publish | livre | 85 | VERIFICADA | [abrir](https://en.mailsenpai.com/dns-check-api/) |
+|  | **Fax for Agents** | Fax API, hosted MCP server and SDKs so AI agents send and receive faxes, free sandbox | chave | http 200 | VERIFICADA | [abrir](https://faxforagents.com/docs/) |
 |  | **Custom Temp Mail** | The FreeCustom.Email API allows users to instantly generate disposable email addresses without registration or ads. This… | desconhecida | 95 | VERIFICADA | [abrir](https://www.freecustom.email/api/docs) |
 |  | **temp mail api by boomlify** | Boomlify is a powerful temporary email service that goes beyond ordinary temp mail tools. It offers unlimited free tempo… | desconhecida | 82 | VERIFICADA | [abrir](https://boomlify.com/jaq/temp-mail-api-docs) |
-|  | **MailSenpai DNS Check** | Check a domain's SPF, DKIM, DMARC and MX records and get what to fix, with the values to publish | livre | 85 | VERIFICADA | [abrir](https://en.mailsenpai.com/dns-check-api/) |
-|  | **Fax for Agents** | Fax API, hosted MCP server and SDKs so AI agents send and receive faxes, free sandbox | chave | – | SEM_CHECK | [abrir](https://faxforagents.com/docs/) |
 |  | **Disposable Email API** | GrabMail's Disposable Email API allows users to create temporary email addresses to receive messages without requiring s… | desconhecida | 95 | VERIFICADA | [abrir](https://grabmail.io/docs/api) |
 |  | **EVA** | Validate email addresses | livre | 25 | SEM_CHECK | [abrir](https://eva.pingutil.com/) |
+|  | **ProWebLook** | Phone, WhatsApp, email, caller ID & IP verification APIs with free starter tier | chave | http 200 | VERIFICADA | [abrir](https://docs.proweblook.com/api-reference/phone-validation) |
+|  | **PlaceCall** | AI agent places phone calls to US businesses and returns the outcome, transcript and recording | chave | http 200 | VERIFICADA | [abrir](https://api.voygr.tech/docs) |
+|  | **uchecker** | Bulk email verification with full SMTP server responses | chave | http 200 | VERIFICADA | [abrir](https://api.uchecker.net/docs) |
+|  | **Sirenic API** | Company data API for France and 19 European registries, offering identity, filings, accounts, KYB files and sanctions sc… | desconhecida | 95 | VERIFICADA | [abrir](https://api.sirenic.eu/en/api) |
 |  | **Sendfinery** | Check a domain's SPF, DKIM, DMARC and MX records, look up DNS and analyze email headers | livre | – | SEM_CHECK | [abrir](https://sendfinery.com/docs) |
-|  | **ProWebLook** | Phone, WhatsApp, email, caller ID & IP verification APIs with free starter tier | chave | – | SEM_CHECK | [abrir](https://docs.proweblook.com/api-reference/phone-validation) |
-|  | **PlaceCall** | AI agent places phone calls to US businesses and returns the outcome, transcript and recording | chave | – | SEM_CHECK | [abrir](https://api.voygr.tech/docs) |
-|  | **uchecker** | Bulk email verification with full SMTP server responses | chave | – | SEM_CHECK | [abrir](https://api.uchecker.net/docs) |
+|  | **AniPub** | REST API for anime metadata, episode counts, streaming iframe links, character and voice-actor info with MAL integration… | desconhecida | 90 | VERIFICADA | [abrir](https://api.anipub.org/) |
 |  | **Sendgrid** | A cloud-based SMTP provider that allows you to send emails without having to maintain email servers | chave | – | SEM_CHECK | [abrir](https://docs.sendgrid.com/api-reference/) |
 |  | **MailTester Ninja** | Verify email addresses live with the mail server, catch-all and disposable detection, free tier | chave | – | SEM_CHECK | [abrir](https://mailtester.ninja/api/) |
-|  | **Sirenic API** | Company data API for France and 19 European registries, offering identity, filings, accounts, KYB files and sanctions sc… | desconhecida | 95 | VERIFICADA | [abrir](https://api.sirenic.eu/en/api) |
 |  | **Vigil Public API** | Vigil is a JSON API that returns parsed SEC filings: congressional trades, insider trades (Form 4), insider intent (Form… | desconhecida | 95 | VERIFICADA | [abrir](https://renolabshq.com/vigil/api?utm_source=freepublicapis&utm_medium=directory&utm_campaign=vigil_data) |
 |  | **Fedora Messaging API** | Retrieve historical messages sent via Fedora Messaging using HTTP GET requests. Query by username, package, message sour… | desconhecida | 85 | VERIFICADA | [abrir](https://apps.fedoraproject.org/datagrepper/) |
 |  | **Temp Mail API** | Free REST API for disposable email addresses. Create temporary inboxes and fetch messages, attachments, and extracted OT… | desconhecida | 60 | INSTAVEL | [abrir](https://temp-mail.agency/temp-mail-api) |
 |  | **Tempboxy Temp Mail** | A free REST API for creating disposable .com and .edu.pl inboxes and reading messages programmatically. Return messages… | desconhecida | 90 | VERIFICADA | [abrir](https://tempboxy.com/temp-mail-api) |
-|  | **AniPub** | REST API for anime metadata, episode counts, streaming iframe links, character and voice-actor info with MAL integration… | desconhecida | 90 | VERIFICADA | [abrir](https://api.anipub.org/) |
 |  | **Telegram Mailing Service** | This API allows users to create, manage, and track mailing lists within the Telegram platform. It provides endpoints to… | desconhecida | 29 | MORTA | [abrir](https://app.telegasend.ru/swagger-ui) |
+|  | **Sequenzy** | Email campaigns, subscribers and transactional email with 2,500 free emails/month | chave | http 200 | VERIFICADA | [abrir](https://docs.sequenzy.com) |
+|  | **Nitrosend** | Send marketing and transactional email; manage contacts, segments and flows | chave | http 200 | VERIFICADA | [abrir](https://docs.nitrosend.com/api) |
+|  | **MailChannels** | Send transactional email over HTTPS with official JavaScript, Python and PHP SDKs | chave | http 200 | VERIFICADA | [abrir](https://www.mailchannels.com/email-api/) |
+|  | **Fake Email** | Disposable inboxes for email tests: long-poll for a message, get its OTP code and confirm link | chave | http 200 | NOVA | [abrir](https://fake-email.pro/api/docs) |
+|  | **Email Verifier** | Verify emails for deliverability, disposable domains, role addresses and typos | chave | http 200 | VERIFICADA | [abrir](https://emailverifier.dev/docs/api) |
+|  | **ContactLint** | Validate email syntax, MX, disposable and role addresses with typo suggestions, plus phone numbers | chave | http 200 | VERIFICADA | [abrir](https://contactlint.com/) |
+|  | **anon.li** | Create and manage anonymous email aliases, forwarding recipients and custom domains | chave | http 200 | VERIFICADA | [abrir](https://anon.li/docs/api) |
+|  | **AgentiSend** | Transactional email API for apps, with per-key send budgets and a kill switch for AI agents | chave | http 200 | VERIFICADA | [abrir](https://agentisend.com/docs) |
+|  | **TextKit** | Send and receive SMS, verify phones and buy US and Canada numbers; free sandbox | chave | http 200 | VERIFICADA | [abrir](https://jointextkit.com/docs) |
+|  | **Disban** | Classify email domains as disposable, free, alias, testing or parked to block fake signups | chave | http 200 | VERIFICADA | [abrir](https://disban.io/docs) |
 |  | **Temporary Email Service** | This API allows users to generate temporary email addresses for receiving emails anonymously. It helps in protecting use… | desconhecida | 25 | SEM_CHECK | [abrir](https://hub.juheapi.com/temp-mail/v1/create?apikey=434306d581f376e3aa290e7c7df966fc) |
 |  | **Vetto** | Check email domains in bulk for disposable providers and dead domains, no key needed | livre | – | SEM_CHECK | [abrir](https://usevetto.com/docs#domain-lookup) |
 |  | **StopMailing** | Disposable email addresses with a free, no-signup REST API | livre | – | SEM_CHECK | [abrir](https://stopmailing.net/developer-guide) |
@@ -49,29 +59,21 @@
 |  | **Transmitly** | Transactional email API and SMTP relay with inbound inboxes and delivery states | chave | – | SEM_CHECK | [abrir](https://transmitly.io/docs/api-reference) |
 |  | **TempMailGrab** | Disposable inboxes for email testing with OTP extraction and webhooks | chave | – | SEM_CHECK | [abrir](https://tempmailgrab.com/api-docs) |
 |  | **SMTPfast** | Send transactional email, manage contacts and broadcasts, free 3,000 emails/month | chave | – | SEM_CHECK | [abrir](https://smtpfa.st/docs) |
-|  | **Sequenzy** | Email campaigns, subscribers and transactional email with 2,500 free emails/month | chave | – | SEM_CHECK | [abrir](https://docs.sequenzy.com) |
 |  | **SendRaven** | Email for AI agents: send email, receive replies as threads, with per-key send limits and approvals | chave | – | SEM_CHECK | [abrir](https://sendraven.ai/docs/api) |
 |  | **Sendinblue** | A service that provides solutions relating to marketing and/or transactional email and/or SMS | chave | – | SEM_CHECK | [abrir](https://developers.brevo.com/) |
 |  | **PostStack** | EU-hosted email API for transactional and marketing email, with contacts, broadcasts, and analytics | chave | – | SEM_CHECK | [abrir](https://poststack.dev/docs) |
-|  | **Nitrosend** | Send marketing and transactional email; manage contacts, segments and flows | chave | – | SEM_CHECK | [abrir](https://docs.nitrosend.com/api) |
 |  | **Mailtrap** | Email API and SMTP for sending transactional and bulk emails, with email testing sandbox for safe development | chave | – | SEM_CHECK | [abrir](https://mailtrap.io) |
 |  | **MailRambo** | Verify email deliverability with a strict yes/no, disposable and catch-all detection | chave | – | SEM_CHECK | [abrir](https://www.mailrambo.com/developers) |
-|  | **MailChannels** | Send transactional email over HTTPS with official JavaScript, Python and PHP SDKs | chave | – | SEM_CHECK | [abrir](https://www.mailchannels.com/email-api/) |
 |  | **MailboxValidator** | Validate email address to improve deliverability | chave | – | SEM_CHECK | [abrir](https://www.mailboxvalidator.com/api-email-free) |
 |  | **inboxsink** | Disposable inboxes for end-to-end tests that wait for the email and extract OTP codes | chave | – | SEM_CHECK | [abrir](https://inboxsink.com/docs) |
 |  | **ImprovMX** | API for free email forwarding service | chave | – | SEM_CHECK | [abrir](https://improvmx.com/api) |
-|  | **Fake Email** | Disposable inboxes for email tests: long-poll for a message, get its OTP code and confirm link | chave | – | NOVA | [abrir](https://fake-email.pro/api/docs) |
-|  | **Email Verifier** | Verify emails for deliverability, disposable domains, role addresses and typos | chave | – | SEM_CHECK | [abrir](https://emailverifier.dev/docs/api) |
 |  | **EmailJS** | Send emails directly from client-side JavaScript without a backend server | chave | – | SEM_CHECK | [abrir](https://www.emailjs.com/docs/) |
-|  | **ContactLint** | Validate email syntax, MX, disposable and role addresses with typo suggestions, plus phone numbers | chave | – | SEM_CHECK | [abrir](https://contactlint.com/) |
 |  | **Atomic Mail** | Email for AI agents: programmatic inbox creation and send/receive over JMAP | chave | – | SEM_CHECK | [abrir](https://atomic-mail.github.io/atomic-mail-agentic/) |
-|  | **anon.li** | Create and manage anonymous email aliases, forwarding recipients and custom domains | chave | – | SEM_CHECK | [abrir](https://anon.li/docs/api) |
-|  | **AgentiSend** | Transactional email API for apps, with per-key send budgets and a kill switch for AI agents | chave | – | SEM_CHECK | [abrir](https://agentisend.com/docs) |
 |  | **mailboxlayer** | Email address validation | chave | – | SEM_CHECK | [abrir](https://mailboxlayer.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers) |
-|  | **TextKit** | Send and receive SMS, verify phones and buy US and Canada numbers; free sandbox | chave | http 206 | VERIFICADA | [abrir](https://jointextkit.com/docs) |
-|  | **Disban** | Classify email domains as disposable, free, alias, testing or parked to block fake signups | chave | http 200 | VERIFICADA | [abrir](https://disban.io/docs) |
+|  | **AreaCodeCheck** | Country and dialling code for any phone number, plus area code and timezone for +1 numbers | livre | http 200 | VERIFICADA | [abrir](https://areacodecheck.com/phone-api) |
+|  | **mailfloss** | Stop spam signups: block disposable and invalid emails and suggest typo fixes. 500 free a month | chave | http 200 | VERIFICADA | [abrir](https://developers.mailfloss.com) |
+|  | **BounceLayer** | Verify emails with a plain-English reason: invalid, disposable, role-based, catch-all | chave | http 200 | NOVA | [abrir](https://bouncelayer.com/docs) |
 |  | **prefixkit Phone Lookup** | Country, number type, operator and region for any phone number from world numbering plans | livre | – | SEM_CHECK | [abrir](https://prefixkit.com/api-docs/) |
-|  | **AreaCodeCheck** | Country and dialling code for any phone number, plus area code and timezone for +1 numbers | livre | – | SEM_CHECK | [abrir](https://areacodecheck.com/phone-api) |
 |  | **MyTempMail** | Disposable receive-only inboxes for testing signup and verification emails | livre | – | SEM_CHECK | [abrir](https://mytempmail.cc/developers/) |
 |  | **mail.gw** | 10 Minute Mail | livre | – | SEM_CHECK | [abrir](https://docs.mail.gw) |
 |  | **DropMail** | GraphQL API for creating and managing ephemeral e-mail inboxes | livre | – | SEM_CHECK | [abrir](https://dropmail.me/api/#live-demo) |
@@ -82,6 +84,4 @@
 |  | **Numlookup** | Phone number validation and carrier lookup API with global coverage | chave | – | SEM_CHECK | [abrir](https://numlookupapi.com) |
 |  | **MailMint** | Parse inbound emails into JSON fields you define, each with a confidence score and evidence | chave | – | SEM_CHECK | [abrir](https://mailmint.app.mintapis.com/docs) |
 |  | **Mailfornet** | Disposable inboxes for end-to-end signup tests, with long-polling and HMAC-signed webhooks | chave | – | SEM_CHECK | [abrir](https://mailfornet.com/api) |
-|  | **mailfloss** | Stop spam signups: block disposable and invalid emails and suggest typo fixes. 500 free a month | chave | – | SEM_CHECK | [abrir](https://developers.mailfloss.com) |
-|  | **BounceLayer** | Verify emails with a plain-English reason: invalid, disposable, role-based, catch-all | chave | – | NOVA | [abrir](https://bouncelayer.com/docs) |
-|  | **Phone Validation** | Validate phone numbers globally | chave | http 200 | VERIFICADA | [abrir](https://www.abstractapi.com/phone-validation-api) |
+|  | **Phone Validation** | Validate phone numbers globally | chave | http 200 | SEM_CHECK | [abrir](https://www.abstractapi.com/phone-validation-api) |
