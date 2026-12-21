@@ -1,6 +1,6 @@
 # 🏆 Destaques — top 150 APIs curadas
 
-> Curadoria automática por relevância ao perfil (Brasil, IA local, Home Assistant, finanças, hardware, IFMG, automação) + qualidade da telemetria. Atualizado em 21/12/2026 09:31.
+> Curadoria automática por relevância ao perfil (Brasil, IA local, Home Assistant, finanças, hardware, IFMG, automação) + qualidade da telemetria. Atualizado em 21/12/2026 09:32.
 
 | # | API | O que faz | Categoria | Auth | Saúde | Uso sugerido | Link |
 |---|-----|-----------|-----------|------|-------|--------------|------|
@@ -134,10 +134,10 @@
 | 128 | **STAPI** | Information on all things Star Trek | Imagens, Vídeo & Design | livre | 95 | qualidade da telemetria | [abrir](http://stapi.co) |
 | 129 | **Scryfall** | Magic: The Gathering database | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://scryfall.com/docs/api) |
 | 130 | **Open Topo Data** | Elevation and ocean depth for a latitude and longitude | Mapas & Geolocalização | livre | 95 | qualidade da telemetria | [abrir](https://www.opentopodata.org) |
-| 131 | **Quotes on Design** | Inspirational Quotes | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://quotesondesign.com/api/) |
-| 132 | **Ziptastic** | Get the country, state, and city of any US zip-code | Mapas & Geolocalização | livre | 95 | qualidade da telemetria | [abrir](https://ziptasticapi.com/) |
-| 133 | **VATComply.com** | Exchange rates, geolocation and VAT number validation | Finanças & Cripto | livre | 94 | qualidade da telemetria | [abrir](https://www.vatcomply.com/documentation) |
-| 134 | **Tempmail API** | The Tempmail API provides users with disposable email addresses that can be used for temporary registrations o… | Comunicação & Mensageria | desconhecida | 90 | Automação & alerta | [abrir](https://api.tempmail.lol/v2/) |
+| 131 | **Tempmail API** | The Tempmail API provides users with disposable email addresses that can be used for temporary registrations o… | Comunicação & Mensageria | desconhecida | 91 | Automação & alerta | [abrir](https://api.tempmail.lol/v2/) |
+| 132 | **Quotes on Design** | Inspirational Quotes | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://quotesondesign.com/api/) |
+| 133 | **Ziptastic** | Get the country, state, and city of any US zip-code | Mapas & Geolocalização | livre | 95 | qualidade da telemetria | [abrir](https://ziptasticapi.com/) |
+| 134 | **VATComply.com** | Exchange rates, geolocation and VAT number validation | Finanças & Cripto | livre | 94 | qualidade da telemetria | [abrir](https://www.vatcomply.com/documentation) |
 | 135 | **adresse.data.gouv.fr** | Address database of France, geocoding and reverse | Mapas & Geolocalização | livre | 95 | qualidade da telemetria | [abrir](https://adresse.data.gouv.fr) |
 | 136 | **An API of Ice And Fire** | Game Of Thrones API | Imagens, Vídeo & Design | livre | 95 | qualidade da telemetria | [abrir](https://anapioficeandfire.com/) |
 | 137 | **xkcd** | Retrieve xkcd comics as JSON | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://xkcd.com/json.html) |

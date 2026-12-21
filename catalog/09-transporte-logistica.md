@@ -1,6 +1,6 @@
 # Transporte & Logística
 
-138 APIs · atualizado em 21/12/2026 09:31
+138 APIs · atualizado em 21/12/2026 09:32
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -11,7 +11,7 @@
 |  | **Transport for Belgium** | The iRail API is a third-party API for Belgian public transport by train | livre | 87 | VERIFICADA | [abrir](https://docs.irail.be/) |
 |  | **OpenSky Network** | Free real-time ADS-B aviation data | livre | 75 | VERIFICADA | [abrir](https://openskynetwork.github.io/opensky-api/) |
 |  | **Census EV** | Electric and plug-in hybrid cars for sale in the US, with price, mileage, range and price history | livre | – | SEM_CHECK | [abrir](https://censusev.com/api/v1) |
-|  | **PirateFly Flight API** | Flight price trends and popular-destination data for any origin airport, plus a buy-or-wait verdict and price-drop alert… | desconhecida | 72 | VERIFICADA | [abrir](https://piratefly.com/api/?src=freepublicapis) |
+|  | **PirateFly Flight API** | Flight price trends and popular-destination data for any origin airport, plus a buy-or-wait verdict and price-drop alert… | desconhecida | 72 | MUDOU | [abrir](https://piratefly.com/api/?src=freepublicapis) |
 |  | **The Dwell** | US port congestion: vessels waiting, container and rail dwell, port volumes and imports | livre | 95 | VERIFICADA | [abrir](https://the-dwell.com/api) |
 |  | **HaulierScope** | Great Britain goods vehicle and PSV operator licences, change history and public inquiries | livre | 95 | VERIFICADA | [abrir](https://haulierscope.co.uk/developers) |
 |  | **CDL Waypoint** | US DOT physical clinics, CDL schools, state medical card rules and CDL fees as JSON | livre | 95 | VERIFICADA | [abrir](https://cdldotguide.com/developers/) |

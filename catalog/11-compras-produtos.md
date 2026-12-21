@@ -1,6 +1,6 @@
 # Compras & Produtos
 
-124 APIs · atualizado em 21/12/2026 09:31
+124 APIs · atualizado em 21/12/2026 09:32
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -60,7 +60,7 @@
 |  | **Nuvinty** | UK luxury list prices, price history, increases and partner pre-owned asking prices | livre | – | SEM_CHECK | [abrir](https://nuvinty.com/api-docs) |
 |  | **Glowjakt** | Beauty product prices from stores in Sweden, Norway, Denmark, Finland and Germany, matched by EAN | livre | – | NOVA | [abrir](https://glowjakt.se/openapi.json) |
 |  | **NEAR Price Tracker API** | Real-time NEAR Protocol cryptocurrency price tracking with threshold alerts and price history endpoints. Free and open a… | desconhecida | 37 | MORTA | [abrir](https://near-price-tracker.chitacloud.dev) |
-|  | **Skinory API** | Read-only API for Counter-Strike 2 item data: aggregated buy-now prices, market offers and Steam inventory appraisal. Al… | desconhecida | 26 | MORTA | [abrir](https://skinory.io/api/openapi.json) |
+|  | **Skinory API** | Read-only API for Counter-Strike 2 item data: aggregated buy-now prices, market offers and Steam inventory appraisal. Al… | desconhecida | 25 | MUDOU | [abrir](https://skinory.io/api/openapi.json) |
 |  | **Swanum Comps** | Sold resale prices from Vinted (7 European countries) and eBay US, with median and price range | chave | – | SEM_CHECK | [abrir](https://swanum.com/comps/docs) |
 |  | **Sparepilot** | Spare parts catalog, OEM cross-references & price comparison for garden power equipment | chave | – | SEM_CHECK | [abrir](https://sparepilot.com/developers) |
 |  | **SoldStack** | Sold resale listings from Poshmark with median price, days to sell and net payout after fees | chave | – | SEM_CHECK | [abrir](https://soldstack.fly.dev/docs) |

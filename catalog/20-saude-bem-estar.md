@@ -1,6 +1,6 @@
 # Saúde & Bem-estar
 
-60 APIs · atualizado em 21/12/2026 09:31
+60 APIs · atualizado em 21/12/2026 09:32
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -23,7 +23,7 @@
 |  | **The Nursing Directory** | US nurse pay by metro and state, travel nurse per diem by ZIP, nursing school costs | livre | – | SEM_CHECK | [abrir](https://thenursingdirectory.com/api) |
 |  | **Open Data NHS Scotland** | Medical reference data and statistics by Public Health Scotland | livre | – | SEM_CHECK | [abrir](https://www.opendata.nhs.scot) |
 |  | **CEORater API** | The CEORater API provides programmatic access to CEO performance metrics, compensation efficiency, and detailed company… | desconhecida | 25 | SEM_CHECK | [abrir](https://ceorater-api.onrender.com/docs) |
-|  | **BMI Calculator API** | This API calculates the Body Mass Index (BMI) based on a user's weight and height. It provides details such as the BMI v… | desconhecida | 14 | MORTA | [abrir](https://bmicalculatorapi.vercel.app/api/) |
+|  | **BMI Calculator API** | This API calculates the Body Mass Index (BMI) based on a user's weight and height. It provides details such as the BMI v… | desconhecida | 13 | MORTA | [abrir](https://bmicalculatorapi.vercel.app/api/) |
 |  | **Urgences Québec** | Hourly emergency room occupancy, stretcher counts and wait times for every hospital in Quebec, Canada | livre | – | SEM_CHECK | [abrir](https://sante.handled.tools/api) |
 |  | **RxNorm** | Normalized drug names, RxCUIs and NDC codes | livre | – | SEM_CHECK | [abrir](https://lhncbc.nlm.nih.gov/RxNav/APIs/RxNormAPIs.html) |
 |  | **Reachout** | Recovery meetings of every fellowship (AA, NA, Al-Anon and more), worldwide, with a secular score | livre | – | SEM_CHECK | [abrir](https://reachout.kurtrasmussen.com/api/v1/docs) |

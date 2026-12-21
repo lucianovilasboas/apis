@@ -1,6 +1,6 @@
 # Finanças & Cripto
 
-359 APIs · atualizado em 21/12/2026 09:31
+359 APIs · atualizado em 21/12/2026 09:32
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|

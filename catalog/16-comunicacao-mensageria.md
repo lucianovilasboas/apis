@@ -1,10 +1,10 @@
 # Comunicação & Mensageria
 
-81 APIs · atualizado em 21/12/2026 09:31
+81 APIs · atualizado em 21/12/2026 09:32
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
-| ⭐ | **Tempmail API** | The Tempmail API provides users with disposable email addresses that can be used for temporary registrations or verifica… | desconhecida | 90 | VERIFICADA | [abrir](https://api.tempmail.lol/v2/) |
+| ⭐ | **Tempmail API** | The Tempmail API provides users with disposable email addresses that can be used for temporary registrations or verifica… | desconhecida | 91 | MUDOU | [abrir](https://api.tempmail.lol/v2/) |
 | ⭐ | **BIZ FACTORY** | BIZ FACTORY is a Telegram group dedicated to sharing paid methods, APIs, tricks, scripts, and coding resources. Members… | desconhecida | 100 | VERIFICADA | [abrir](https://t.me/+NaATB64x9z4zNTZl) |
 | ⭐ | **ntfy — push notification** | Notificação push por HTTP POST em tópico; app Android/iOS, self-host possível. | livre | http 200 | VERIFICADA | [abrir](https://ntfy.sh) |
 | ⭐ | **Telegram MTProto** | Read and write Telegram data | oauth | 25 | VERIFICADA | [abrir](https://core.telegram.org/api#getting-started) |
@@ -25,7 +25,7 @@
 |  | **Sirenic API** | Company data API for France and 19 European registries, offering identity, filings, accounts, KYB files and sanctions sc… | desconhecida | 95 | VERIFICADA | [abrir](https://api.sirenic.eu/en/api) |
 |  | **Vigil Public API** | Vigil is a JSON API that returns parsed SEC filings: congressional trades, insider trades (Form 4), insider intent (Form… | desconhecida | 95 | VERIFICADA | [abrir](https://renolabshq.com/vigil/api?utm_source=freepublicapis&utm_medium=directory&utm_campaign=vigil_data) |
 |  | **Fedora Messaging API** | Retrieve historical messages sent via Fedora Messaging using HTTP GET requests. Query by username, package, message sour… | desconhecida | 85 | VERIFICADA | [abrir](https://apps.fedoraproject.org/datagrepper/) |
-|  | **Temp Mail API** | Free REST API for disposable email addresses. Create temporary inboxes and fetch messages, attachments, and extracted OT… | desconhecida | 61 | INSTAVEL | [abrir](https://temp-mail.agency/temp-mail-api) |
+|  | **Temp Mail API** | Free REST API for disposable email addresses. Create temporary inboxes and fetch messages, attachments, and extracted OT… | desconhecida | 60 | INSTAVEL | [abrir](https://temp-mail.agency/temp-mail-api) |
 |  | **Tempboxy Temp Mail** | A free REST API for creating disposable .com and .edu.pl inboxes and reading messages programmatically. Return messages… | desconhecida | 90 | VERIFICADA | [abrir](https://tempboxy.com/temp-mail-api) |
 |  | **AniPub** | REST API for anime metadata, episode counts, streaming iframe links, character and voice-actor info with MAL integration… | desconhecida | 90 | VERIFICADA | [abrir](https://api.anipub.org/) |
 |  | **Telegram Mailing Service** | This API allows users to create, manage, and track mailing lists within the Telegram platform. It provides endpoints to… | desconhecida | 29 | MORTA | [abrir](https://app.telegasend.ru/swagger-ui) |

@@ -2,7 +2,7 @@
 
 Repositório privado com a coleta contínua de APIs públicas gratuitas, organizada por categoria, com telemetria de saúde e histórico de mudanças.
 
-**3163 APIs** catalogadas · **150** destaques curados · atualizado em 21/12/2026 09:31.
+**3163 APIs** catalogadas · **150** destaques curados · atualizado em 21/12/2026 09:32.
 
 
 ## Como está montado
@@ -53,14 +53,14 @@ O banco `db/apis.db` é gerado localmente (fora do Git, para não engordar o his
 
 | Flag | Significado | APIs |
 |---|---|---|
-| `VERIFICADA` | respondeu 2xx/3xx no último health-check ao vivo | 705 |
+| `VERIFICADA` | respondeu 2xx/3xx no último health-check ao vivo | 701 |
 | `BLOQUEADA` | existe e responde, mas exige token ou bloqueia acesso automatizado (401/403) | 4 |
 | `LIMITADA` | respondeu 429 — limite de requisições atingido | 0 |
 | `URL_BASE` | a URL listada é a base/docs, não o endpoint de dados (404/405) | 1 |
 | `NOVA` | apareceu nas listas há menos de 14 dias | 80 |
-| `MUDOU` | descrição/URL/telemetria mudou nos últimos 14 dias (ver tabela historico) | 0 |
+| `MUDOU` | descrição/URL/telemetria mudou nos últimos 14 dias (ver tabela historico) | 5 |
 | `INSTAVEL` | health entre 40 e 69 ou confiabilidade abaixo de 60 | 30 |
-| `MORTA` | health abaixo de 40, confiabilidade abaixo de 30 ou 5+ quedas registradas | 17 |
+| `MORTA` | health abaixo de 40, confiabilidade abaixo de 30 ou 5+ quedas registradas | 16 |
 | `SEM_CHECK` | sem health-check ao vivo e sem telemetria confiável | 2326 |
 | `SUMIDA` | desapareceu das listas de origem na última varredura | 0 |
 
@@ -98,6 +98,7 @@ sqlite3 db/apis.db "SELECT categoria, COUNT(*) FROM apis GROUP BY 1 ORDER BY 2 D
 
 | Quando | Total na fonte | No banco | Novas | Alterações |
 |---|---|---|---|---|
+| 2026-12-21 09:32 | 3146 | 3163 | 40 | 13 |
 | 2026-12-21 09:31 | 3146 | 3163 | 40 | 0 |
 
 ## Fontes

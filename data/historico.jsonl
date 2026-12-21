@@ -1,0 +1,13 @@
+{"id": 13, "slug": "api.tempmail.lol", "campo": "reliability", "valor_antigo": "94", "valor_novo": "95", "detectado_em": "2026-12-21T09:32:03-03:00", "tipo": "mudanca"}
+{"id": 12, "slug": "api.tempmail.lol", "campo": "health", "valor_antigo": "90", "valor_novo": "91", "detectado_em": "2026-12-21T09:32:03-03:00", "tipo": "mudanca"}
+{"id": 11, "slug": "forecast.veriql.app", "campo": "reliability", "valor_antigo": "85", "valor_novo": "84", "detectado_em": "2026-12-21T09:32:03-03:00", "tipo": "mudanca"}
+{"id": 10, "slug": "temp-mail.agency", "campo": "health", "valor_antigo": "61", "valor_novo": "60", "detectado_em": "2026-12-21T09:32:03-03:00", "tipo": "mudanca"}
+{"id": 9, "slug": "piratefly.com", "campo": "reliability", "valor_antigo": "69", "valor_novo": "70", "detectado_em": "2026-12-21T09:32:03-03:00", "tipo": "mudanca"}
+{"id": 8, "slug": "autoscrape-api-seven.vercel.app", "campo": "reliability", "valor_antigo": "40", "valor_novo": "43", "detectado_em": "2026-12-21T09:32:03-03:00", "tipo": "mudanca"}
+{"id": 7, "slug": "autoscrape-api-seven.vercel.app", "campo": "health", "valor_antigo": "50", "valor_novo": "52", "detectado_em": "2026-12-21T09:32:03-03:00", "tipo": "mudanca"}
+{"id": 6, "slug": "bmicalculatorapi.vercel.app", "campo": "reliability", "valor_antigo": "6", "valor_novo": "5", "detectado_em": "2026-12-21T09:32:03-03:00", "tipo": "mudanca"}
+{"id": 5, "slug": "bmicalculatorapi.vercel.app", "campo": "health", "valor_antigo": "14", "valor_novo": "13", "detectado_em": "2026-12-21T09:32:03-03:00", "tipo": "mudanca"}
+{"id": 4, "slug": "skinory.io", "campo": "reliability", "valor_antigo": "1", "valor_novo": "0", "detectado_em": "2026-12-21T09:32:03-03:00", "tipo": "mudanca"}
+{"id": 3, "slug": "skinory.io", "campo": "health", "valor_antigo": "26", "valor_novo": "25", "detectado_em": "2026-12-21T09:32:03-03:00", "tipo": "mudanca"}
+{"id": 2, "slug": "agentnexus.app", "campo": "reliability", "valor_antigo": "97", "valor_novo": "100", "detectado_em": "2026-12-21T09:32:03-03:00", "tipo": "mudanca"}
+{"id": 1, "slug": "agentnexus.app", "campo": "health", "valor_antigo": "82", "valor_novo": "85", "detectado_em": "2026-12-21T09:32:03-03:00", "tipo": "mudanca"}

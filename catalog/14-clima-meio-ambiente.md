@@ -1,6 +1,6 @@
 # Clima & Meio Ambiente
 
-101 APIs · atualizado em 21/12/2026 09:31
+101 APIs · atualizado em 21/12/2026 09:32
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -16,7 +16,7 @@
 |  | **PM2.5 Open Data Portal** | Open low-cost PM2.5 sensor data | livre | – | SEM_CHECK | [abrir](https://pm25.lass-net.org/#apis) |
 |  | **AviationWeather** | NOAA aviation weather forecasts and observations | livre | 82 | VERIFICADA | [abrir](https://www.aviationweather.gov/dataserver) |
 |  | **EIA Open Data** | US energy statistics: electricity, petroleum, gas | chave | – | SEM_CHECK | [abrir](https://www.eia.gov/opendata/) |
-|  | **veriql Forecast** | A free JSON API that serves calibrated price forecasts for cryptocurrencies and metals. Provides range forecasts, hourly… | desconhecida | 83 | VERIFICADA | [abrir](https://forecast.veriql.app/api) |
+|  | **veriql Forecast** | A free JSON API that serves calibrated price forecasts for cryptocurrencies and metals. Provides range forecasts, hourly… | desconhecida | 83 | MUDOU | [abrir](https://forecast.veriql.app/api) |
 |  | **Aare.guru API** | Public API for Aare river data including temperature, flow rate, weather forecasts, and more. Non-commercial use allowed… | desconhecida | 100 | VERIFICADA | [abrir](https://aareguru.existenz.ch/) |
 |  | **Weather Data API** | This API provides weather data, including current conditions, forecasts, and historical weather information. It allows u… | desconhecida | 95 | VERIFICADA | [abrir](https://api.openweathermap.org/data/2.5/weather) |
 |  | **Glax Weather API** | This API provides current weather data for a specified location, presenting information visually through Glax. Users can… | desconhecida | 95 | VERIFICADA | [abrir](https://dragon.best/api/glax_weather/) |

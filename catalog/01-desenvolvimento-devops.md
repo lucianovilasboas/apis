@@ -1,6 +1,6 @@
 # Desenvolvimento & DevOps
 
-478 APIs · atualizado em 21/12/2026 09:31
+478 APIs · atualizado em 21/12/2026 09:32
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -27,7 +27,7 @@
 |  | **EDmedPrices API** | A free, read-only API that returns dated US cash prices for erectile dysfunction medications from online clinics and pha… | desconhecida | 95 | VERIFICADA | [abrir](https://edmedprices.com/assistants) |
 |  | **openSenseMap API** | The openSenseMap API allows for managing users, senseBoxes (stations), and measurements, providing functionalities such… | desconhecida | 82 | VERIFICADA | [abrir](https://docs.opensensemap.org/) |
 |  | **Compute Comparison** | GPU rental prices, providers, models and price history across cloud providers | livre | – | SEM_CHECK | [abrir](https://computecomparison.com/api-docs) |
-|  | **Agent Nexus** | Continuously probed registry of APIs, MCP servers and CLIs callable by agents | livre | 82 | VERIFICADA | [abrir](https://agentnexus.app/llms.txt) |
+|  | **Agent Nexus** | Continuously probed registry of APIs, MCP servers and CLIs callable by agents | livre | 85 | MUDOU | [abrir](https://agentnexus.app/llms.txt) |
 |  | **Codex Reset API** | Publishes read-only JSON and an MCP stream of announced Codex usage-limit resets detected from @thsottiaux's X posts. Th… | desconhecida | 95 | VERIFICADA | [abrir](https://tokenusage.dev/developers) |
 |  | **ForexNewsRadar API** | Real-time macroeconomic surprise telemetry and directional BUY/SELL/VETO signals for FX and precious-metals pairs. Provi… | desconhecida | 95 | VERIFICADA | [abrir](https://forexnewsradar.com/openapi.json) |
 |  | **OpenVFX** | OpenVFX lets you search for ready-made visual effects using plain-language queries and get code to use them in games and… | desconhecida | 90 | VERIFICADA | [abrir](https://openvfx.ai/llms.txt) |
@@ -225,8 +225,8 @@
 |  | **RevAddress** | US address standardization, congressional and state legislative districts, Census data; free tier | chave | – | SEM_CHECK | [abrir](https://revaddress.com/docs/) |
 |  | **Codeship** | Codeship is a Continuous Integration Platform in the cloud | chave | – | SEM_CHECK | [abrir](https://docs.cloudbees.com/docs/cloudbees-codeship/latest/api-overview/) |
 |  | **NameOcean WHOIS** | WHOIS/RDAP data of any domain as JSON: registrar, dates, status, nameservers, DNSSEC | chave | – | SEM_CHECK | [abrir](https://nameocean.net/developers/api/#op-whoisLookup) |
+|  | **Autoscrape API** | The Autoscrape API allows users to extract data from webpages by specifying the URL and desired data structure. It autom… | desconhecida | 52 | INSTAVEL | [abrir](https://autoscrape-api-seven.vercel.app) |
 |  | **NID Correction Portal** | This API provides a platform for users to manage and review National ID (NID) correction requests. Users can log in, sea… | desconhecida | 25 | SEM_CHECK | [abrir](https://cms-card-management-system-nid-cms-steel.vercel.app/) |
-|  | **Autoscrape API** | The Autoscrape API allows users to extract data from webpages by specifying the URL and desired data structure. It autom… | desconhecida | 50 | INSTAVEL | [abrir](https://autoscrape-api-seven.vercel.app) |
 |  | **Jelly Belly Wiki** | API for Jelly Belly beans, facts, recipes, combinations, and history sourced from the official Jelly Belly website. Util… | desconhecida | 29 | MORTA | [abrir](https://jelly-belly-wiki.netlify.app/api) |
 |  | **GanaTube Trending API** | Returns a JSON list of trending songs/videos for the requested language and limit. The endpoint responds with items cont… | desconhecida | 64 | INSTAVEL | [abrir](https://ganatube.in/api/trending?lang=Hindi&limit=10) |
 |  | **Netlify** | Netlify is a hosting service for the programmable web | oauth | – | SEM_CHECK | [abrir](https://docs.netlify.com/api/get-started/) |

@@ -3,6 +3,9 @@ db/apis.db
 db/apis.db-wal
 db/apis.db-shm
 
+# log da sincronização semanal (cron)
+.sync.log
+
 __pycache__/
 *.pyc
 .venv/
