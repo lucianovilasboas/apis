@@ -1,12 +1,12 @@
 # Música & Áudio
 
-52 APIs · atualizado em 21/12/2026 09:40
+52 APIs · atualizado em 21/12/2026 10:11
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
 | ⭐ | **Energy Radio Stations** | Provides various radio stations with different music genres and themes. | desconhecida | 95 | VERIFICADA | [abrir](https://energy.ch/stations/energy-bern/playlist) |
-| ⭐ | **MusicBrainz** | Music | livre | 95 | VERIFICADA | [abrir](https://musicbrainz.org/doc/Development/XML_Web_Service/Version_2) |
 | ⭐ | **Openwhyd** | Download curated playlists of streaming tracks (YouTube, SoundCloud, etc...) | livre | 95 | VERIFICADA | [abrir](https://openwhyd.github.io/openwhyd/API) |
+| ⭐ | **MusicBrainz** | Music | livre | 95 | VERIFICADA | [abrir](https://musicbrainz.org/doc/Development/XML_Web_Service/Version_2) |
 | ⭐ | **Bandsintown** | Music Events | livre | 95 | VERIFICADA | [abrir](https://app.swaggerhub.com/apis/Bandsintown/PublicAPI/3.0.0) |
 | ⭐ | **Genrenator** | Music genre generator | livre | 90 | VERIFICADA | [abrir](https://binaryjazz.us/genrenator-api/) |
 | ⭐ | **Phishin** | A web-based archive of legal live audio recordings of the improvisational rock band Phish | chave | 95 | VERIFICADA | [abrir](https://phish.in/api-docs) |
@@ -30,7 +30,7 @@
 |  | **Lyrics.ovh** | Simple API to retrieve the lyrics of a song | livre | – | SEM_CHECK | [abrir](https://lyricsovh.docs.apiary.io) |
 |  | **ListenBrainz** | Open music listening data: scrobble history, statistics and recommendations | livre | – | SEM_CHECK | [abrir](https://listenbrainz.readthedocs.io/en/latest/users/api/index.html) |
 |  | **iTunes Search** | Software products | livre | – | SEM_CHECK | [abrir](https://affiliate.itunes.apple.com/resources/documentation/itunes-store-web-service-search-api/) |
-|  | **Hearthis** | Music and DJ mixes: tracks, profiles, sets, groups, genres and search | livre | http 200 | SEM_CHECK | [abrir](https://hearthis.at/api/) |
+|  | **Hearthis** | Music and DJ mixes: tracks, profiles, sets, groups, genres and search | livre | http 200 | VERIFICADA | [abrir](https://hearthis.at/api/) |
 |  | **Crowd Sourced Lyrics API** | Crowd Sourced Lyrics API | desconhecida | 25 | SEM_CHECK | [abrir](https://lrclib.net/docs) |
 |  | **Vagalume** | Crowdsourced lyrics and music knowledge | chave | – | SEM_CHECK | [abrir](https://api.vagalume.com.br/docs/) |
 |  | **Sunor** | AI music generation API via Suno, with pay-as-you-go credits | chave | – | SEM_CHECK | [abrir](https://docs.sunor.cc) |

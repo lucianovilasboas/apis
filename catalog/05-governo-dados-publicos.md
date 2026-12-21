@@ -1,6 +1,6 @@
 # Governo & Dados Públicos
 
-168 APIs · atualizado em 21/12/2026 09:40
+168 APIs · atualizado em 21/12/2026 10:11
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -10,8 +10,8 @@
 | ⭐ | **Open Government, Spain** | Spain Government Open Data | livre | 90 | VERIFICADA | [abrir](https://datos.gob.es/en) |
 | ⭐ | **City, New York Open Data** | New York (US) City Open Data | livre | 74 | VERIFICADA | [abrir](https://opendata.cityofnewyork.us/) |
 | ⭐ | **Federal Register** | The Daily Journal of the United States Government | livre | 95 | VERIFICADA | [abrir](https://www.federalregister.gov/reader-aids/developer-resources/rest-api) |
-| ⭐ | **CNPJ.ws** | Consulta de CNPJ com sócios, CNAE e situação cadastral, plano gratuito. | livre | http 200 | VERIFICADA | [abrir](https://publica.cnpj.ws/cnpj/19131243000197) |
 | ⭐ | **Colorado Information Marketplace** | Colorado State Government Open Data | livre | 82 | VERIFICADA | [abrir](https://data.colorado.gov/) |
+| ⭐ | **CNPJ.ws** | Consulta de CNPJ com sócios, CNAE e situação cadastral, plano gratuito. | livre | http 200 | VERIFICADA | [abrir](https://publica.cnpj.ws/cnpj/19131243000197) |
 | ⭐ | **Senado Federal — Dados Abertos** | Proposições, votações, parlamentares, matérias e comissões em XML/JSON. | livre | http 200 | VERIFICADA | [abrir](https://legis.senado.leg.br/dadosabertos) |
 | ⭐ | **PNCP — Portal Nacional de Contratações P…** | Consulta pública de contratações, atas e contratos de todos os entes federativos (Lei 14.133/2021). Endpoint /api/consul… | livre | http 200 | VERIFICADA | [abrir](https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20261201&dataFinal=20261207&codigoModalidadeContratacao=6&pagina=1) |
 | ⭐ | **Portal da Transparência (CGU)** | Despesas, cartões corporativos, servidores, sanções (CEIS/CNEP) e convênios da União. | chave | http 200 | VERIFICADA | [abrir](https://api.portaldatransparencia.gov.br) |
@@ -151,7 +151,7 @@
 |  | **Bidledger** | Every open public tender in the European Union, rebuilt daily from the official TED data | livre | http 206 | VERIFICADA | [abrir](https://jaydemks.github.io/bidledger/api.html) |
 |  | **BCLaws** | Access to the laws of British Columbia | livre | http 200 | VERIFICADA | [abrir](https://www.bclaws.gov.bc.ca/civix/template/complete/api/index.html) |
 |  | **Ayes and Noes** | UK House of Commons MPs, parties and recorded votes | livre | http 200 | VERIFICADA | [abrir](https://ayesandnoes.co.uk/developers) |
-|  | **Loupe** | US case citations: does one exist, which case does it name, is the pin cite inside the opinion | livre | http 200 | SEM_CHECK | [abrir](https://loupe.legal/data#agents) |
+|  | **Loupe** | US case citations: does one exist, which case does it name, is the pin cite inside the opinion | livre | http 200 | VERIFICADA | [abrir](https://loupe.legal/data#agents) |
 |  | **TIPO** | Taiwan patent search system api | chave | – | SEM_CHECK | [abrir](https://tiponet.tipo.gov.tw/Gazette/OpenData/OD/OD05.aspx?QryDS=API00) |
 |  | **Travel Risk** | Government travel advisories, disaster and conflict alerts and country risk scores | chave | – | SEM_CHECK | [abrir](https://travelriskapi.com/docs) |
 |  | **SukuuData** | Ghana's schools, 2026 SHS placement register and CSSPS choice validation | chave | – | SEM_CHECK | [abrir](https://sukuudata.com/quickstart) |

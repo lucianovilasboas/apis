@@ -1,18 +1,18 @@
 # Jogos & Cultura Pop
 
-209 APIs · atualizado em 21/12/2026 09:40
+209 APIs · atualizado em 21/12/2026 10:11
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
-| ⭐ | **PokéAPI** | Pokémon Information | livre | 95 | VERIFICADA | [abrir](https://pokeapi.co) |
-| ⭐ | **JokeAPI** | Programmable jokes in multiple languages with filtering options | livre | 95 | VERIFICADA | [abrir](https://v2.jokeapi.dev/) |
 | ⭐ | **kanye.rest** | REST API for random Kanye West quotes | livre | 95 | VERIFICADA | [abrir](https://kanye.rest) |
 | ⭐ | **Advice Slip** | Generate random advice slips | livre | 95 | VERIFICADA | [abrir](http://api.adviceslip.com/) |
 | ⭐ | **Rick and Morty** | All the Rick and Morty information, including images | livre | 95 | VERIFICADA | [abrir](https://rickandmortyapi.com) |
+| ⭐ | **PokéAPI** | Pokémon Information | livre | 95 | VERIFICADA | [abrir](https://pokeapi.co) |
 | ⭐ | **GamerPower** | Game Giveaways Tracker | livre | 95 | VERIFICADA | [abrir](https://www.gamerpower.com/api-read) |
 | ⭐ | **FreeToGame** | Free-To-Play Games Database | livre | 95 | VERIFICADA | [abrir](https://www.freetogame.com/api-doc) |
 | ⭐ | **Disney** | Information of Disney characters | livre | 95 | VERIFICADA | [abrir](https://disneyapi.dev) |
 | ⭐ | **Random Useless Facts** | Get useless, but true facts | livre | 95 | VERIFICADA | [abrir](https://uselessfacts.jsph.pl/) |
+| ⭐ | **JokeAPI** | Programmable jokes in multiple languages with filtering options | livre | 95 | VERIFICADA | [abrir](https://v2.jokeapi.dev/) |
 | ⭐ | **Imgflip** | Gets an array of popular memes | livre | 95 | VERIFICADA | [abrir](https://imgflip.com/api) |
 | ⭐ | **chucknorris.io** | JSON API for hand curated Chuck Norris jokes | livre | 95 | VERIFICADA | [abrir](https://api.chucknorris.io) |
 | ⭐ | **Scryfall** | Magic: The Gathering database | livre | 95 | VERIFICADA | [abrir](https://scryfall.com/docs/api) |
@@ -159,14 +159,14 @@
 |  | **justmeme.wtf** | Free meme API with 2400+ templates, search, trending, and AI generation | livre | http 200 | VERIFICADA | [abrir](https://justmeme.wtf/api-docs) |
 |  | **Fun Fact** | A simple HTTPS api that can randomly select and return a fact from the FFA database | livre | http 200 | VERIFICADA | [abrir](https://api.aakhilv.me) |
 |  | **Excuser** | Get random excuses for various situations | livre | http 404 | URL_BASE | [abrir](https://excuser.herokuapp.com/) |
-|  | **Waifu.pics** | Image sharing platform for anime images | livre | http 206 | SEM_CHECK | [abrir](https://waifu.pics/docs) |
-|  | **Waifu.im** | Get waifu pictures from an archive of over 4000 images and multiple tags | livre | http 404 | SEM_CHECK | [abrir](https://waifu.im/docs) |
-|  | **Trace Moe** | A useful tool to get the exact scene of an anime from a screenshot | livre | http 206 | SEM_CHECK | [abrir](https://soruly.github.io/trace.moe-api/#/) |
-|  | **Studio Ghibli** | Resources from Studio Ghibli films | livre | http 206 | SEM_CHECK | [abrir](https://ghibliapi.vercel.app) |
-|  | **One Piece** | One Piece characters, devil fruits, bounties, ships, islands and crews, with an OpenAPI spec | livre | http 206 | SEM_CHECK | [abrir](https://www.onepieceapi.com/documentation) |
-|  | **Catboy** | Neko images, funny GIFs & more | livre | http 200 | SEM_CHECK | [abrir](https://catboys.com/api) |
-|  | **AnimeNewsNetwork** | Anime industry news | livre | http 200 | SEM_CHECK | [abrir](https://www.animenewsnetwork.com/encyclopedia/api.php) |
-|  | **AnimeFacts** | Anime Facts (over 100+) | livre | http 206 | SEM_CHECK | [abrir](https://chandan-02.github.io/anime-facts-rest-api/) |
+|  | **Waifu.pics** | Image sharing platform for anime images | livre | http 206 | VERIFICADA | [abrir](https://waifu.pics/docs) |
+|  | **Waifu.im** | Get waifu pictures from an archive of over 4000 images and multiple tags | livre | http 404 | URL_BASE | [abrir](https://waifu.im/docs) |
+|  | **Trace Moe** | A useful tool to get the exact scene of an anime from a screenshot | livre | http 206 | VERIFICADA | [abrir](https://soruly.github.io/trace.moe-api/#/) |
+|  | **Studio Ghibli** | Resources from Studio Ghibli films | livre | http 206 | VERIFICADA | [abrir](https://ghibliapi.vercel.app) |
+|  | **One Piece** | One Piece characters, devil fruits, bounties, ships, islands and crews, with an OpenAPI spec | livre | http 206 | VERIFICADA | [abrir](https://www.onepieceapi.com/documentation) |
+|  | **Catboy** | Neko images, funny GIFs & more | livre | http 200 | VERIFICADA | [abrir](https://catboys.com/api) |
+|  | **AnimeNewsNetwork** | Anime industry news | livre | http 200 | VERIFICADA | [abrir](https://www.animenewsnetwork.com/encyclopedia/api.php) |
+|  | **AnimeFacts** | Anime Facts (over 100+) | livre | http 206 | VERIFICADA | [abrir](https://chandan-02.github.io/anime-facts-rest-api/) |
 |  | **Udemy(instructor)** | API for instructors on Udemy | chave | – | SEM_CHECK | [abrir](https://www.udemy.com/developers/instructor/) |
 |  | **FavQs.com** | FavQs allows you to collect, discover and share your favorite quotes | chave | – | SEM_CHECK | [abrir](https://favqs.com/api) |
 |  | **Dev.to** | Access Forem articles, users and other resources via API | chave | – | SEM_CHECK | [abrir](https://developers.forem.com/api) |
@@ -200,8 +200,8 @@
 |  | **Clash Royale** | Clash Royale Game Information | chave | http 206 | VERIFICADA | [abrir](https://developer.clashroyale.com) |
 |  | **Clash of Clans** | Clash of Clans Game Information | chave | http 206 | VERIFICADA | [abrir](https://developer.clashofclans.com) |
 |  | **Brawl Stars** | Brawl Stars Game Information | chave | http 206 | VERIFICADA | [abrir](https://developer.brawlstars.com) |
-|  | **Danbooru Anime** | Thousands of anime artist database to find good anime art | chave | http 403 | SEM_CHECK | [abrir](https://danbooru.donmai.us/wiki_pages/help:api) |
-|  | **AniDB** | Anime Database | chave | http 403 | SEM_CHECK | [abrir](https://wiki.anidb.net/HTTP_API_Definition) |
+|  | **Danbooru Anime** | Thousands of anime artist database to find good anime art | chave | http 403 | BLOQUEADA | [abrir](https://danbooru.donmai.us/wiki_pages/help:api) |
+|  | **AniDB** | Anime Database | chave | http 403 | BLOQUEADA | [abrir](https://wiki.anidb.net/HTTP_API_Definition) |
 |  | **Game Data API** | This API serves as a robust backend for aggregating game data by merging metadata from Steam with download links from th… | desconhecida | 25 | SEM_CHECK | [abrir](https://fitgirlapi.onrender.com) |
 |  | **SpaceTradersAPI** | A playable inter-galactic space trading MMOAPI | oauth | http 200 | VERIFICADA | [abrir](https://spacetraders.io?rel=pub-apis) |
 |  | **Path of Exile** | Path of Exile Game Information | oauth | http 200 | VERIFICADA | [abrir](https://www.pathofexile.com/developer/docs) |
@@ -209,7 +209,7 @@
 |  | **Lichess** | Access to all data of users, games, puzzles and etc on Lichess | oauth | http 200 | VERIFICADA | [abrir](https://lichess.org/api) |
 |  | **Eve Online** | Third-Party Developer Documentation | oauth | http 200 | VERIFICADA | [abrir](https://esi.evetech.net/ui) |
 |  | **Battle.net** | Diablo III, Hearthstone, StarCraft II and World of Warcraft game data APIs | oauth | http 200 | VERIFICADA | [abrir](https://develop.battle.net/documentation/guides/getting-started) |
-|  | **MyAnimeList** | Anime and Manga Database and Community | oauth | http 206 | SEM_CHECK | [abrir](https://myanimelist.net/clubs.php?cid=13727) |
-|  | **Kitsu** | Anime discovery platform | oauth | http 403 | SEM_CHECK | [abrir](https://kitsu.docs.apiary.io/) |
-|  | **AniAPI** | Anime discovery, streaming & syncing with trackers | oauth | http 200 | SEM_CHECK | [abrir](https://aniapi.com/docs/) |
+|  | **MyAnimeList** | Anime and Manga Database and Community | oauth | http 206 | VERIFICADA | [abrir](https://myanimelist.net/clubs.php?cid=13727) |
+|  | **Kitsu** | Anime discovery platform | oauth | http 403 | BLOQUEADA | [abrir](https://kitsu.docs.apiary.io/) |
+|  | **AniAPI** | Anime discovery, streaming & syncing with trackers | oauth | http 200 | VERIFICADA | [abrir](https://aniapi.com/docs/) |
 |  | **AniPub API** | AniPub API provides comprehensive metadata on anime, including streaming links, character details, and MAL integration… | desconhecida | 25 | SEM_CHECK | [abrir](https://api.anipub.xyz/) |

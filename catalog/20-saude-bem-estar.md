@@ -1,14 +1,14 @@
 # Saúde & Bem-estar
 
-60 APIs · atualizado em 21/12/2026 09:40
+60 APIs · atualizado em 21/12/2026 10:11
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
 | ⭐ | **Healthcare.gov** | Educational content about the US Health Insurance Marketplace | livre | 90 | VERIFICADA | [abrir](https://www.healthcare.gov/developers/) |
-| ⭐ | **Makeup** | Makeup Information | livre | 90 | VERIFICADA | [abrir](http://makeup-api.herokuapp.com/) |
 |  | **WIMSTA Formula Registry** | Source-verified body-composition and energy formulas (BMI, body fat, BMR) as JSON | livre | 95 | VERIFICADA | [abrir](https://wimsta.com/registry/) |
 |  | **Peptide Library** | Peptide research profiles, cited studies and regulatory status; vendor prices with a free key | livre | 90 | VERIFICADA | [abrir](https://peptidelibrary.app/developers/docs) |
 |  | **Naturkompass24 API** | A read-only register API of health-insurance reimbursements for naturopathic and complementary treatments in Germany. Re… | desconhecida | 95 | VERIFICADA | [abrir](https://naturkompass24.de/de/schnittstelle) |
+|  | **Makeup** | Makeup Information | livre | 90 | VERIFICADA | [abrir](http://makeup-api.herokuapp.com/) |
 |  | **openFDA** | Public FDA data about drugs, devices and foods | chave | 90 | VERIFICADA | [abrir](https://open.fda.gov) |
 |  | **Open Disease** | API for Current cases and more stuff about COVID-19 and Influenza | livre | 87 | VERIFICADA | [abrir](https://disease.sh/) |
 |  | **THC Open Mindfulness Resources** | Free mindfulness resources and research metadata | livre | 95 | VERIFICADA | [abrir](https://api.theholisticcare.com/docs) |

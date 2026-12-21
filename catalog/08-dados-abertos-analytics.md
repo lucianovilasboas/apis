@@ -1,6 +1,6 @@
 # Dados Abertos & Analytics
 
-143 APIs · atualizado em 21/12/2026 09:40
+143 APIs · atualizado em 21/12/2026 10:11
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -143,7 +143,7 @@
 |  | **CARTO** | Location Information Prediction | chave | – | SEM_CHECK | [abrir](https://carto.com/) |
 |  | **Black History Facts** | Contribute or search one of the largest black history fact databases on the web | chave | – | SEM_CHECK | [abrir](https://www.blackhistoryapi.io/docs) |
 |  | **AcreLens** | Land suitability scoring API for any US property: off-grid, rural, recreational, investment | chave | – | SEM_CHECK | [abrir](https://www.acrelens.com) |
-|  | **Cloudflare Radar** | Internet traffic, attack, outage and domain ranking trends from Cloudflare's network | chave | http 200 | SEM_CHECK | [abrir](https://developers.cloudflare.com/radar/) |
+|  | **Cloudflare Radar** | Internet traffic, attack, outage and domain ranking trends from Cloudflare's network | chave | http 200 | VERIFICADA | [abrir](https://developers.cloudflare.com/radar/) |
 |  | **Yelp** | Find Local Business | oauth | – | SEM_CHECK | [abrir](https://www.yelp.com/developers/documentation/v3) |
 |  | **Wikidata** | Collaboratively edited knowledge base operated by the Wikimedia Foundation | oauth | – | SEM_CHECK | [abrir](https://www.wikidata.org/w/api.php?action=help) |
 |  | **GENESIS** | Federal Statistical Office Germany | oauth | – | SEM_CHECK | [abrir](https://www.destatis.de/EN/Service/OpenData/api-webservice.html) |

@@ -317,6 +317,17 @@ MANUAL_SEED = [
          url='http://localhost:8080/api/http/routers',
          descricao='Routers, services, middlewares e health dos backends do proxy, em JSON.',
          notas='Alimentar painel de uptime dos serviços do homelab sem Prometheus.'),
+    dict(slug='api.qrserver.com', nome='QR Server (goqr.me)',
+         categoria='Imagens, Vídeo & Design', auth_tipo='livre',
+         url='https://api.qrserver.com/v1/create-qr-code/?data=teste&size=120x120',
+         descricao='Gera QR code PNG/SVG por GET, sem chave e sem limite declarado. Tamanho, cor e '
+                   'nível de correção por parâmetro.',
+         notas='Crachá e credenciamento: gera o QR direto na impressão, sem dependência externa paga.'),
+    dict(slug='quickchart.io', nome='QuickChart',
+         categoria='Imagens, Vídeo & Design', auth_tipo='livre',
+         url='https://quickchart.io/qr?text=teste',
+         descricao='Gera QR code e gráficos (Chart.js) como imagem via URL, sem chave.',
+         notas='Gráfico pronto dentro de relatório PDF/e-mail, sem montar matplotlib no servidor.'),
     dict(slug='docs.docker.com', nome='Docker Engine API',
          categoria='Desenvolvimento & DevOps', auth_tipo='livre',
          url='http://localhost:2375/_ping',
@@ -820,6 +831,8 @@ def upsert(con, rows, ult_nov_date, known):
         row['score'] = score
         row['motivos'] = motivos
         antigo = existentes.get(row['slug'])
+        if antigo and not row.get('http_status'):
+            row['http_status'] = antigo.get('http_status') or 0   # não perder verificação anterior
 
         mudou_em = antigo.get('mudou_em') if antigo else None
         if antigo:
@@ -841,8 +854,6 @@ def upsert(con, rows, ult_nov_date, known):
         row['last_checked'] = (agora if (row['http_status'] or row['health'])
                                else (antigo.get('last_checked') or '') if antigo else '')
         row['ultima_vez'] = agora
-        if antigo and not row.get('http_status'):
-            row['http_status'] = antigo.get('http_status') or 0   # não perder verificação anterior
         nota_antiga = (antigo.get('notas') or '') if antigo else ''
         row['notas'] = row.get('notas') or nota_antiga
         row['tags'] = ', '.join(motivos)
@@ -1077,6 +1088,20 @@ def write_readme(con, rows, cats, n_dest, novas_hist):
     L.append('python3 -c "import sqlite3;c=sqlite3.connect(\'db/apis.db\');'
              'print(c.execute(\'SELECT categoria,COUNT(*) FROM apis GROUP BY 1 ORDER BY 2 DESC\').fetchall())"')
     L.append('```')
+
+    L.append('\n## Consultar antes de construir\n')
+    L.append('Não construa o que já existe pronto: `scripts/apisearch.py` busca no catálogo por '
+             'descrição em português, e o MCP `mcp-apis` expõe o mesmo motor como ferramenta '
+             '(`sugerir_para_app`, `buscar_apis`, `detalhe_api`, `estatisticas_catalogo`). '
+             'A skill `sugerir-apis-app` dispara essa consulta quando um app novo é planejado.\n')
+    L.append('```bash')
+    L.append('python3 scripts/apisearch.py sugerir "painel de chuva com alerta no telegram" --verificar')
+    L.append('python3 scripts/apisearch.py buscar "gerar qr code" --sem-chave')
+    L.append('python3 scripts/apisearch.py detalhe brasilapi.com.br')
+    L.append('python3 scripts/apisearch.py stats')
+    L.append('```')
+    L.append('\nRegra: só entra como primeira recomendação o que está `VERIFICADA`/`NOVA`/`MUDOU`; '
+             '`--verificar` testa as top-5 na hora.\n')
 
     if ult:
         L.append('\n## Últimas varreduras\n')

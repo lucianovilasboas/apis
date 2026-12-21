@@ -1,6 +1,6 @@
 # Comunicação & Mensageria
 
-81 APIs · atualizado em 21/12/2026 09:40
+81 APIs · atualizado em 21/12/2026 10:11
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -84,4 +84,4 @@
 |  | **Numlookup** | Phone number validation and carrier lookup API with global coverage | chave | – | SEM_CHECK | [abrir](https://numlookupapi.com) |
 |  | **MailMint** | Parse inbound emails into JSON fields you define, each with a confidence score and evidence | chave | http 206 | VERIFICADA | [abrir](https://mailmint.app.mintapis.com/docs) |
 |  | **Mailfornet** | Disposable inboxes for end-to-end signup tests, with long-polling and HMAC-signed webhooks | chave | http 200 | VERIFICADA | [abrir](https://mailfornet.com/api) |
-|  | **Phone Validation** | Validate phone numbers globally | chave | http 200 | SEM_CHECK | [abrir](https://www.abstractapi.com/phone-validation-api) |
+|  | **Phone Validation** | Validate phone numbers globally | chave | http 200 | VERIFICADA | [abrir](https://www.abstractapi.com/phone-validation-api) |

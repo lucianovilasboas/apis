@@ -2,7 +2,7 @@
 
 Repositório privado com a coleta contínua de APIs públicas gratuitas, organizada por categoria, com telemetria de saúde e histórico de mudanças.
 
-**3163 APIs** catalogadas · **150** destaques curados · atualizado em 21/12/2026 09:40.
+**3164 APIs** catalogadas · **150** destaques curados · atualizado em 21/12/2026 10:11.
 
 
 ## Como está montado
@@ -24,16 +24,16 @@ O banco `db/apis.db` é gerado localmente (fora do Git, para não engordar o his
 
 | Categoria | APIs | Destaques |
 |---|---|---|
-| [Desenvolvimento & DevOps](catalog/01-desenvolvimento-devops.md) | 478 | 18 |
+| [Desenvolvimento & DevOps](catalog/01-desenvolvimento-devops.md) | 477 | 18 |
 | [Finanças & Cripto](catalog/02-financas-cripto.md) | 359 | 10 |
 | [Jogos & Cultura Pop](catalog/03-jogos-cultura-pop.md) | 209 | 18 |
 | [IA & LLM](catalog/04-ia-llm.md) | 201 | 12 |
 | [Governo & Dados Públicos](catalog/05-governo-dados-publicos.md) | 168 | 12 |
-| [Imagens, Vídeo & Design](catalog/06-imagens-video-design.md) | 149 | 7 |
+| [Imagens, Vídeo & Design](catalog/06-imagens-video-design.md) | 151 | 9 |
 | [Mapas & Geolocalização](catalog/07-mapas-geolocalizacao.md) | 148 | 16 |
 | [Dados Abertos & Analytics](catalog/08-dados-abertos-analytics.md) | 143 | 5 |
 | [Transporte & Logística](catalog/09-transporte-logistica.md) | 138 | 1 |
-| [Documentos & Produtividade](catalog/10-documentos-produtividade.md) | 128 | 3 |
+| [Documentos & Produtividade](catalog/10-documentos-produtividade.md) | 128 | 2 |
 | [Compras & Produtos](catalog/11-compras-produtos.md) | 124 | 7 |
 | [Ciência & Educação](catalog/12-ciencia-educacao.md) | 123 | 10 |
 | [Segurança & Rede](catalog/13-seguranca-rede.md) | 119 | 7 |
@@ -43,7 +43,7 @@ O banco `db/apis.db` é gerado localmente (fora do Git, para não engordar o his
 | [Social & Comunidades](catalog/17-social-comunidades.md) | 66 | 0 |
 | [Negócios & Comércio](catalog/18-negocios-comercio.md) | 61 | 0 |
 | [Utilidades & Ferramentas](catalog/19-utilidades-ferramentas.md) | 61 | 1 |
-| [Saúde & Bem-estar](catalog/20-saude-bem-estar.md) | 60 | 2 |
+| [Saúde & Bem-estar](catalog/20-saude-bem-estar.md) | 60 | 1 |
 | [Música & Áudio](catalog/21-musica-audio.md) | 52 | 6 |
 | [Trabalho & Carreira](catalog/22-trabalho-carreira.md) | 44 | 1 |
 | [Notícias & Mídia](catalog/23-noticias-midia.md) | 35 | 0 |
@@ -53,27 +53,27 @@ O banco `db/apis.db` é gerado localmente (fora do Git, para não engordar o his
 
 | Flag | Significado | APIs |
 |---|---|---|
-| `VERIFICADA` | respondeu 2xx/3xx no último health-check ao vivo | 1481 |
-| `BLOQUEADA` | existe e responde, mas exige token ou bloqueia acesso automatizado (401/403) | 34 |
+| `VERIFICADA` | respondeu 2xx/3xx no último health-check ao vivo | 1913 |
+| `BLOQUEADA` | existe e responde, mas exige token ou bloqueia acesso automatizado (401/403) | 50 |
 | `LIMITADA` | respondeu 429 — limite de requisições atingido | 5 |
-| `URL_BASE` | a URL listada é a base/docs, não o endpoint de dados (404/405) | 15 |
+| `URL_BASE` | a URL listada é a base/docs, não o endpoint de dados (404/405) | 25 |
 | `NOVA` | apareceu nas listas há menos de 14 dias | 79 |
-| `MUDOU` | descrição/URL/telemetria mudou nos últimos 14 dias (ver tabela historico) | 5 |
-| `INSTAVEL` | health entre 40 e 69 ou confiabilidade abaixo de 60 | 43 |
+| `MUDOU` | descrição/URL/telemetria mudou nos últimos 14 dias (ver tabela historico) | 6 |
+| `INSTAVEL` | health entre 40 e 69 ou confiabilidade abaixo de 60 | 48 |
 | `MORTA` | health abaixo de 40, confiabilidade abaixo de 30 ou 5+ quedas registradas | 16 |
-| `SEM_CHECK` | sem health-check ao vivo e sem telemetria confiável | 1485 |
+| `SEM_CHECK` | sem health-check ao vivo e sem telemetria confiável | 1022 |
 | `SUMIDA` | desapareceu das listas de origem na última varredura | 0 |
 
 ## Verificação ao vivo
 
-1548 de 3163 APIs (49%) responderam ao último health-check · 2318 já testadas · 1800 checagens registradas na tabela `checagens`.
+1549 de 3164 APIs (49%) responderam ao último health-check · 2319 já testadas · 1800 checagens registradas na tabela `checagens`.
 
 O verificador é rotativo: a cada rodada testa ~1/3 do backlog que está sem verificação (máx. 600 URLs, 20 em paralelo, timeout 5 s), sempre as mais antigas primeiro. Hosts locais (`localhost`, faixas privadas, `.local`) ficam fora — não faz sentido testar de fora. 3 falhas seguidas sem resposta → flag `MORTA`.
 
 
 ## Curadoria
 
-- **54 APIs com curadoria manual** (`prioridade` > 0): notas escritas à mão e uso sugerido no contexto do Luciano. Estão sempre no topo de `catalog/00-destaques.md`.
+- **56 APIs com curadoria manual** (`prioridade` > 0): notas escritas à mão e uso sugerido no contexto do Luciano. Estão sempre no topo de `catalog/00-destaques.md`.
 - **Destaques automáticos** exigem `confianca >= 4` (uso real medido por popularidade, curadoria da fonte ou health-check ao vivo) e popularidade >= 10 — é o filtro que barra as APIs de spam geradas em massa que entraram nas listas abertas.
 - **Teto de 18 destaques por categoria**, para a curadoria não virar só IA ou só finanças.
 - Variação de telemetria abaixo de 5 pontos (health/reliability) não conta como mudança.
@@ -83,7 +83,7 @@ O verificador é rotativo: a cada rodada testa ~1/3 do backlog que está sem ver
 
 | Tipo | APIs |
 |---|---|
-| livre | 1281 |
+| livre | 1282 |
 | chave | 1160 |
 | desconhecida | 576 |
 | oauth | 144 |
@@ -112,16 +112,30 @@ python3 scripts/build_db.py                # reconstrói db/apis.db a partir de 
 python3 -c "import sqlite3;c=sqlite3.connect('db/apis.db');print(c.execute('SELECT categoria,COUNT(*) FROM apis GROUP BY 1 ORDER BY 2 DESC').fetchall())"
 ```
 
+## Consultar antes de construir
+
+Não construa o que já existe pronto: `scripts/apisearch.py` busca no catálogo por descrição em português, e o MCP `mcp-apis` expõe o mesmo motor como ferramenta (`sugerir_para_app`, `buscar_apis`, `detalhe_api`, `estatisticas_catalogo`). A skill `sugerir-apis-app` dispara essa consulta quando um app novo é planejado.
+
+```bash
+python3 scripts/apisearch.py sugerir "painel de chuva com alerta no telegram" --verificar
+python3 scripts/apisearch.py buscar "gerar qr code" --sem-chave
+python3 scripts/apisearch.py detalhe brasilapi.com.br
+python3 scripts/apisearch.py stats
+```
+
+Regra: só entra como primeira recomendação o que está `VERIFICADA`/`NOVA`/`MUDOU`; `--verificar` testa as top-5 na hora.
+
+
 ## Últimas varreduras
 
 | Quando | Total na fonte | No banco | Novas | Alterações |
 |---|---|---|---|---|
+| 2026-12-21 10:11 | 3146 | 3164 | 40 | 0 |
+| 2026-12-21 09:50 | 3146 | 3164 | 40 | 0 |
+| 2026-12-21 09:49 | 3146 | 3164 | 40 | 3 |
 | 2026-12-21 09:39 | 3146 | 3163 | 40 | 0 |
 | 2026-12-21 09:39 | 3146 | 3163 | 40 | 0 |
 | 2026-12-21 09:39 | 3146 | 3163 | 40 | 0 |
-| 2026-12-21 09:38 | 3146 | 3163 | 40 | 0 |
-| 2026-12-21 09:37 | 3146 | 3163 | 40 | 0 |
-| 2026-12-21 09:36 | 3146 | 3163 | 40 | 0 |
 
 ## Fontes
 

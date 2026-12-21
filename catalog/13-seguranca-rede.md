@@ -1,6 +1,6 @@
 # Segurança & Rede
 
-119 APIs · atualizado em 21/12/2026 09:40
+119 APIs · atualizado em 21/12/2026 10:11
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -38,7 +38,7 @@
 |  | **Catchdoms Security API** | This API provides security verification to protect websites from malicious bots. It displays a challenge page while vali… | desconhecida | 75 | VERIFICADA | [abrir](https://catchdoms.com/api) |
 |  | **SecurityTrails** | Domain and IP related information such as current and historical WHOIS and DNS records | chave | – | SEM_CHECK | [abrir](https://securitytrails.com/corp/apidocs) |
 |  | **IPScanner** | IP network class (residential, mobile, hosting, VPN, residential proxy, Tor) with a confidence score | chave | – | SEM_CHECK | [abrir](https://ipscanner.io/api-documentation) |
-|  | **SignOps** | Push notifications, login approval, passkeys, authenticator codes and email OTP on one API key | chave | http 200 | SEM_CHECK | [abrir](https://signops.dev/docs/) |
+|  | **SignOps** | Push notifications, login approval, passkeys, authenticator codes and email OTP on one API key | chave | http 200 | VERIFICADA | [abrir](https://signops.dev/docs/) |
 |  | **Fencer Intel** | Free merged CVE, GHSA and OSV feed, with RSS, JSON, and a lockfile or SBOM check | livre | http 200 | NOVA | [abrir](https://intel.fencer.dev/docs) |
 |  | **DefenceLevel Index** | Daily cyber threat level (DEFCON 5 to 1) with open method, history in JSON/CSV and a badge | livre | http 200 | VERIFICADA | [abrir](https://defencelevel.com/index/api) |
 |  | **CertifiedData** | Verify signed Ed25519 certificates and receipts for datasets and AI artifacts | livre | http 200 | NOVA | [abrir](https://certifieddata.io/docs/api) |
@@ -67,8 +67,8 @@
 |  | **dead-drop** | Ephemeral zero-knowledge encrypted data sharing | livre | – | SEM_CHECK | [abrir](https://api.dead-drop.xyz/api/v1/docs) |
 |  | **CSR.plus** | Generate certificate signing requests and private keys without OpenSSL | livre | http 502 | INSTAVEL | [abrir](https://csr.plus/docs/api) |
 |  | **Classify** | Encrypting & decrypting text messages | livre | – | SEM_CHECK | [abrir](https://classify-web.herokuapp.com/#/api) |
-|  | **URLhaus** | Bulk queries and Download Malware Samples | livre | http 200 | SEM_CHECK | [abrir](https://urlhaus-api.abuse.ch/) |
-|  | **ScanMalware** | Scan URLs in a sandboxed browser and search past scans by domain, IP, ASN, JARM or favicon hash | livre | http 200 | SEM_CHECK | [abrir](https://scanmalware.com) |
+|  | **URLhaus** | Bulk queries and Download Malware Samples | livre | http 200 | VERIFICADA | [abrir](https://urlhaus-api.abuse.ch/) |
+|  | **ScanMalware** | Scan URLs in a sandboxed browser and search past scans by domain, IP, ASN, JARM or favicon hash | livre | http 200 | VERIFICADA | [abrir](https://scanmalware.com) |
 |  | **WhereParcel** | Unified parcel tracking API across 60+ carriers worldwide (USPS, FedEx, UPS, DHL, etc.) | chave | – | SEM_CHECK | [abrir](https://whereparcel.com/docs) |
 |  | **WeCanTrack** | Automatically place subids in affiliate links to attribute affiliate conversions to click data | chave | – | SEM_CHECK | [abrir](https://docs.wecantrack.com) |
 |  | **UPS** | Shipment and Address information | chave | – | SEM_CHECK | [abrir](https://www.ups.com/upsdeveloperkit) |
@@ -104,22 +104,22 @@
 |  | **Bugcrowd** | Bugcrowd API for interacting and tracking the reported issues programmatically | chave | – | SEM_CHECK | [abrir](https://docs.bugcrowd.com/api/getting-started/) |
 |  | **BinaryEdge** | Provide access to BinaryEdge 40fy scanning platform | chave | – | SEM_CHECK | [abrir](https://docs.binaryedge.io/api-v2.html) |
 |  | **Mapbox** | Maps, directions, geocoding | chave | http 206 | VERIFICADA | [abrir](https://docs.mapbox.com/api/) |
-|  | **Warrant** | APIs for authorization and access control | chave | http 206 | SEM_CHECK | [abrir](https://warrant.dev/) |
-|  | **Stytch** | User infrastructure for modern applications | chave | http 200 | SEM_CHECK | [abrir](https://stytch.com/) |
-|  | **SAWO Labs** | Simplify login and improve user experience by integrating passwordless authentication in your app | chave | http 200 | SEM_CHECK | [abrir](https://sawolabs.com) |
-|  | **MojoAuth** | Secure and modern passwordless authentication platform | chave | http 200 | SEM_CHECK | [abrir](https://mojoauth.com) |
-|  | **GetOTP** | Implement OTP flow quickly | chave | http 206 | SEM_CHECK | [abrir](https://otp.dev/en/docs/) |
-|  | **Auth0** | Easy to implement, adaptable authentication and authorization platform | chave | http 206 | SEM_CHECK | [abrir](https://auth0.com) |
-|  | **Web of Trust** | IP/domain/URL reputation | chave | http 206 | SEM_CHECK | [abrir](https://support.mywot.com/hc/en-us/sections/360004477734-API-) |
-|  | **VirusTotal** | VirusTotal File/URL Analysis | chave | http 200 | SEM_CHECK | [abrir](https://docs.virustotal.com/reference/overview) |
-|  | **URLScan.io** | Scan and Analyse URLs | chave | http 206 | SEM_CHECK | [abrir](https://urlscan.io/about-api/) |
-|  | **Scanii** | Simple REST API that can scan submitted documents/files for the presence of threats | chave | http 206 | SEM_CHECK | [abrir](https://docs.scanii.com/) |
+|  | **Warrant** | APIs for authorization and access control | chave | http 206 | VERIFICADA | [abrir](https://warrant.dev/) |
+|  | **Stytch** | User infrastructure for modern applications | chave | http 200 | VERIFICADA | [abrir](https://stytch.com/) |
+|  | **SAWO Labs** | Simplify login and improve user experience by integrating passwordless authentication in your app | chave | http 200 | VERIFICADA | [abrir](https://sawolabs.com) |
+|  | **MojoAuth** | Secure and modern passwordless authentication platform | chave | http 200 | VERIFICADA | [abrir](https://mojoauth.com) |
+|  | **GetOTP** | Implement OTP flow quickly | chave | http 206 | VERIFICADA | [abrir](https://otp.dev/en/docs/) |
+|  | **Auth0** | Easy to implement, adaptable authentication and authorization platform | chave | http 206 | VERIFICADA | [abrir](https://auth0.com) |
+|  | **Web of Trust** | IP/domain/URL reputation | chave | http 206 | VERIFICADA | [abrir](https://support.mywot.com/hc/en-us/sections/360004477734-API-) |
+|  | **VirusTotal** | VirusTotal File/URL Analysis | chave | http 200 | VERIFICADA | [abrir](https://docs.virustotal.com/reference/overview) |
+|  | **URLScan.io** | Scan and Analyse URLs | chave | http 206 | VERIFICADA | [abrir](https://urlscan.io/about-api/) |
+|  | **Scanii** | Simple REST API that can scan submitted documents/files for the presence of threats | chave | http 206 | VERIFICADA | [abrir](https://docs.scanii.com/) |
 |  | **Phisherman** | IP/domain/URL reputation | chave | – | SEM_CHECK | [abrir](https://phisherman.gg/) |
-|  | **MalwareBazaar** | Collect and share malware samples | chave | http 200 | SEM_CHECK | [abrir](https://bazaar.abuse.ch/api/) |
+|  | **MalwareBazaar** | Collect and share malware samples | chave | http 200 | VERIFICADA | [abrir](https://bazaar.abuse.ch/api/) |
 |  | **Malwagon** | Detonates files and URLs in instrumented VMs and returns behaviour, IOCs and ATT&CK | chave | – | SEM_CHECK | [abrir](https://malwagon.com/docs/api) |
-|  | **MalShare** | Malware Archive / file sourcing | chave | http 200 | SEM_CHECK | [abrir](https://malshare.com/doc.php) |
-|  | **MalDatabase** | Provide malware datasets and threat intelligence feeds | chave | http 200 | SEM_CHECK | [abrir](https://maldatabase.com/api-doc.html) |
-|  | **CAPEsandbox** | Malware execution and analysis | chave | http 200 | SEM_CHECK | [abrir](https://capev2.readthedocs.io/en/latest/usage/api.html) |
-|  | **AlienVault Open Threat Exchange (OTX)** | IP/domain/URL reputation | chave | http 206 | SEM_CHECK | [abrir](https://otx.alienvault.com/api) |
-|  | **AbuseIPDB** | IP/domain/URL reputation | chave | http 200 | SEM_CHECK | [abrir](https://docs.abuseipdb.com/) |
+|  | **MalShare** | Malware Archive / file sourcing | chave | http 200 | VERIFICADA | [abrir](https://malshare.com/doc.php) |
+|  | **MalDatabase** | Provide malware datasets and threat intelligence feeds | chave | http 200 | VERIFICADA | [abrir](https://maldatabase.com/api-doc.html) |
+|  | **CAPEsandbox** | Malware execution and analysis | chave | http 200 | VERIFICADA | [abrir](https://capev2.readthedocs.io/en/latest/usage/api.html) |
+|  | **AlienVault Open Threat Exchange (OTX)** | IP/domain/URL reputation | chave | http 206 | VERIFICADA | [abrir](https://otx.alienvault.com/api) |
+|  | **AbuseIPDB** | IP/domain/URL reputation | chave | http 200 | VERIFICADA | [abrir](https://docs.abuseipdb.com/) |
 |  | **BitWarden** | Best open-source password manager | oauth | – | SEM_CHECK | [abrir](https://bitwarden.com/help/api/) |
