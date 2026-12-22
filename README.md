@@ -2,7 +2,7 @@
 
 Repositório privado com a coleta contínua de APIs públicas gratuitas, organizada por categoria, com telemetria de saúde e histórico de mudanças.
 
-**3172 APIs** catalogadas · **150** destaques curados · atualizado em 22/12/2026 16:44.
+**3172 APIs** catalogadas · **150** destaques curados · atualizado em 22/12/2026 16:45.
 
 
 ## Como está montado
@@ -79,6 +79,7 @@ O verificador é rotativo: a cada rodada testa ~1/3 do backlog que está sem ver
 - **Teto de 18 destaques por categoria**, para a curadoria não virar só IA ou só finanças.
 - Variação de telemetria abaixo de 5 pontos (health/reliability) não conta como mudança.
 - Para incluir uma API que as fontes não cobrem: edite `MANUAL_SEED` em `scripts/sync_catalog.py` e rode o sync.
+- A categoria **Projetos & Ferramentas** fica separada: são links de projeto/ferramenta achados em conversas e vídeos (`origem=whatsapp`), fora do ranking de APIs. Relatório da coleta: [docs/coleta-whatsapp-2026-12-22.md](docs/coleta-whatsapp-2026-12-22.md).
 
 ## Auth
 
@@ -133,12 +134,12 @@ Regra: só entra como primeira recomendação o que está `VERIFICADA`/`NOVA`/`M
 
 | Quando | Total na fonte | No banco | Novas | Alterações |
 |---|---|---|---|---|
+| 2026-12-22 16:45 | 3146 | 3172 | 40 | 0 |
 | 2026-12-22 16:44 | 3146 | 3172 | 40 | 0 |
 | 2026-12-22 16:38 | 3146 | 3164 | 40 | 0 |
 | 2026-12-21 10:20 | 3146 | 3164 | 40 | 0 |
 | 2026-12-21 10:11 | 3146 | 3164 | 40 | 0 |
 | 2026-12-21 09:50 | 3146 | 3164 | 40 | 0 |
-| 2026-12-21 09:49 | 3146 | 3164 | 40 | 3 |
 
 ## Descobertas externas (WhatsApp, vídeos, artigos)
 

@@ -1,6 +1,6 @@
 # Desenvolvimento & DevOps
 
-477 APIs · atualizado em 22/12/2026 16:44
+477 APIs · atualizado em 22/12/2026 16:45
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -8,13 +8,13 @@
 | ⭐ | **Energy-Charts API** | Provides access to energy data. Allows users to retrieve and analyze energy consumption information. | desconhecida | 91 | VERIFICADA | [abrir](https://api.energy-charts.info/) |
 | ⭐ | **SLA Uptime Calculator** | The SLA Uptime Calculator API provides calculations for expected downtime based on specified uptime percentages. It supp… | desconhecida | 95 | VERIFICADA | [abrir](https://uptime.is/about#api) |
 | ⭐ | **Serialif Color** | Color conversion, complementary, grayscale and contrasted text | livre | 95 | VERIFICADA | [abrir](https://color.serialif.com/) |
-| ⭐ | **RandomUser** | Generates and list user data | livre | 95 | VERIFICADA | [abrir](https://randomuser.me) |
-| ⭐ | **JSONPlaceholder** | Fake data for testing and prototyping | livre | 95 | VERIFICADA | [abrir](http://jsonplaceholder.typicode.com/) |
 | ⭐ | **IP Data API** | ipapi.is provides a comprehensive API for obtaining detailed information on IP addresses, including geolocation, hosting… | desconhecida | 95 | VERIFICADA | [abrir](https://ipapi.is/) |
 | ⭐ | **Unshorten.me API** | Provides an easy method to unshorten a wide range of shortened URLs with rate limit and authorization header. Returns un… | desconhecida | 95 | VERIFICADA | [abrir](https://unshorten.me/api) |
 | ⭐ | **Yes No** | Generate yes or no randomly | livre | 95 | VERIFICADA | [abrir](https://yesno.wtf/api) |
+| ⭐ | **RandomUser** | Generates and list user data | livre | 95 | VERIFICADA | [abrir](https://randomuser.me) |
 | ⭐ | **Evil Insult Generator** | Evil Insults | livre | 95 | VERIFICADA | [abrir](https://evilinsult.com/api) |
 | ⭐ | **Datamuse** | Word-finding query engine | livre | 95 | VERIFICADA | [abrir](https://www.datamuse.com/api/) |
+| ⭐ | **JSONPlaceholder** | Fake data for testing and prototyping | livre | 95 | VERIFICADA | [abrir](http://jsonplaceholder.typicode.com/) |
 | ⭐ | **Agify.io** | Estimates the age from a first name | livre | 95 | VERIFICADA | [abrir](https://agify.io) |
 | ⭐ | **FakeStoreAPI** | Fake store rest API for your e-commerce or shopping website prototype | livre | 94 | VERIFICADA | [abrir](https://fakestoreapi.com/) |
 | ⭐ | **Docker Engine API** | Inspecionar containers, imagens, logs e métricas direto do socket do daemon. | livre | – | SEM_CHECK | [abrir](http://localhost:2375/_ping) |

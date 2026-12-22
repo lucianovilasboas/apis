@@ -1,18 +1,18 @@
 # Jogos & Cultura Pop
 
-209 APIs · atualizado em 22/12/2026 16:44
+209 APIs · atualizado em 22/12/2026 16:45
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
-| ⭐ | **PokéAPI** | Pokémon Information | livre | 95 | VERIFICADA | [abrir](https://pokeapi.co) |
-| ⭐ | **JokeAPI** | Programmable jokes in multiple languages with filtering options | livre | 95 | VERIFICADA | [abrir](https://v2.jokeapi.dev/) |
 | ⭐ | **kanye.rest** | REST API for random Kanye West quotes | livre | 95 | VERIFICADA | [abrir](https://kanye.rest) |
 | ⭐ | **Advice Slip** | Generate random advice slips | livre | 95 | VERIFICADA | [abrir](http://api.adviceslip.com/) |
 | ⭐ | **Rick and Morty** | All the Rick and Morty information, including images | livre | 95 | VERIFICADA | [abrir](https://rickandmortyapi.com) |
+| ⭐ | **PokéAPI** | Pokémon Information | livre | 95 | VERIFICADA | [abrir](https://pokeapi.co) |
 | ⭐ | **GamerPower** | Game Giveaways Tracker | livre | 95 | VERIFICADA | [abrir](https://www.gamerpower.com/api-read) |
 | ⭐ | **FreeToGame** | Free-To-Play Games Database | livre | 95 | VERIFICADA | [abrir](https://www.freetogame.com/api-doc) |
 | ⭐ | **Disney** | Information of Disney characters | livre | 95 | VERIFICADA | [abrir](https://disneyapi.dev) |
 | ⭐ | **Random Useless Facts** | Get useless, but true facts | livre | 95 | VERIFICADA | [abrir](https://uselessfacts.jsph.pl/) |
+| ⭐ | **JokeAPI** | Programmable jokes in multiple languages with filtering options | livre | 95 | VERIFICADA | [abrir](https://v2.jokeapi.dev/) |
 | ⭐ | **Imgflip** | Gets an array of popular memes | livre | 95 | VERIFICADA | [abrir](https://imgflip.com/api) |
 | ⭐ | **chucknorris.io** | JSON API for hand curated Chuck Norris jokes | livre | 95 | VERIFICADA | [abrir](https://api.chucknorris.io) |
 | ⭐ | **Scryfall** | Magic: The Gathering database | livre | 95 | VERIFICADA | [abrir](https://scryfall.com/docs/api) |

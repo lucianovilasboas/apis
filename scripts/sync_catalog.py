@@ -1057,7 +1057,9 @@ def write_catalog(con, rows):
         nome_arq = f'{i:02d}-{slug(cat)}.md'
         with open(os.path.join(CATALOG, nome_arq), 'w', encoding='utf-8') as f:
             f.write(f'# {cat}\n\n')
-            f.write(f'{len(itens)} APIs · atualizado em {stamp}\n\n')
+            rotulo = 'registros (projetos/ferramentas, fora do ranking de APIs)' \
+                if cat == 'Projetos & Ferramentas' else 'APIs'
+            f.write(f'{len(itens)} {rotulo} · atualizado em {stamp}\n\n')
             f.write('| ⭐ | API | O que faz | Auth | Saúde | Flag | Link |\n')
             f.write('|---|-----|-----------|------|-------|------|------|\n')
             for r in itens:
@@ -1137,6 +1139,9 @@ def write_readme(con, rows, cats, n_dest, novas_hist):
     L.append('- Variação de telemetria abaixo de 5 pontos (health/reliability) não conta como mudança.')
     L.append('- Para incluir uma API que as fontes não cobrem: edite `MANUAL_SEED` em '
              '`scripts/sync_catalog.py` e rode o sync.')
+    L.append('- A categoria **Projetos & Ferramentas** fica separada: são links de projeto/ferramenta '
+             'achados em conversas e vídeos (`origem=whatsapp`), fora do ranking de APIs. '
+             'Relatório da coleta: [docs/coleta-whatsapp-2026-12-22.md](docs/coleta-whatsapp-2026-12-22.md).')
 
     L.append('\n## Auth\n')
     L.append('| Tipo | APIs |')

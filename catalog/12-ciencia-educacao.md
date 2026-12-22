@@ -1,12 +1,12 @@
 # Ciência & Educação
 
-123 APIs · atualizado em 22/12/2026 16:44
+123 APIs · atualizado em 22/12/2026 16:45
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
-| ⭐ | **Open Library** | Books, book covers and related data | livre | 82 | VERIFICADA | [abrir](https://openlibrary.org/developers/api) |
 | ⭐ | **Launch Library 2** | Spaceflight launches and events database | livre | 89 | VERIFICADA | [abrir](https://thespacedevs.com/llapi) |
 | ⭐ | **Chinese Text Project** | Online open-access digital library for pre-modern Chinese texts | livre | 90 | VERIFICADA | [abrir](https://ctext.org/tools/api) |
+| ⭐ | **Open Library** | Books, book covers and related data | livre | 82 | VERIFICADA | [abrir](https://openlibrary.org/developers/api) |
 | ⭐ | **World Bank** | World Data | livre | 95 | VERIFICADA | [abrir](https://datahelpdesk.worldbank.org/knowledgebase/topics/125589) |
 | ⭐ | **USGS Earthquake Hazards Program** | Earthquakes data real-time | livre | 95 | VERIFICADA | [abrir](https://earthquake.usgs.gov/fdsnws/event/1/) |
 | ⭐ | **Sunrise and Sunset** | Sunset and sunrise times for a given latitude and longitude | livre | 95 | VERIFICADA | [abrir](https://sunrise-sunset.org/api) |
