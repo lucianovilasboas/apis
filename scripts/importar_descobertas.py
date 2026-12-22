@@ -40,6 +40,16 @@ def dominio(url):
         return ''
 
 
+def slug_de(url):
+    """Identidade do lead: domínio, ou dono/repo quando é forja de código."""
+    dom = dominio(url)
+    if dom in ('github.com', 'gitlab.com', 'codeberg.org'):
+        partes = [p for p in url.split('//', 1)[1].split('/', 1)[1].split('/') if p]
+        if len(partes) >= 2:
+            return f'{dom}/{partes[0]}/{partes[1]}'.lower()
+    return dom
+
+
 def existentes():
     doms = set()
     if os.path.isdir(DEST):
@@ -61,6 +71,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('entrada')
     ap.add_argument('--fonte', default='whatsapp')
+    ap.add_argument('--categoria', default='Projetos & Ferramentas',
+                    help='categoria aplicada a links que não são endpoint de API')
     ap.add_argument('--dry-run', action='store_true')
     args = ap.parse_args()
 
@@ -77,7 +89,7 @@ def main():
             recusados.append((i + 1, 'json inválido', linha[:60]))
             continue
         url = (r.get('url') or '').strip()
-        dom = dominio(url)
+        dom = slug_de(url)
         if not url.startswith('http') or not dom:
             recusados.append((i + 1, 'url inválida', url[:60]))
             continue
@@ -91,16 +103,21 @@ def main():
         r.setdefault('nome', dom)
         r.setdefault('fonte', args.fonte)
         r.setdefault('coletado_em', date.today().isoformat())
+        # endpoint de API ou projeto/ferramenta? Projeto vai para categoria separada.
         r['sinal_api'] = bool(SINAL_API.search(url))
+        r['tipo'] = 'api' if r['sinal_api'] else 'projeto'
+        if r['tipo'] == 'projeto':
+            r.setdefault('categoria', args.categoria)
         aceitos.append(r)
         vistos.add(dom)
 
     print(f'aceitos: {len(aceitos)} · recusados: {len(recusados)}')
     for idx, motivo, ref in recusados[:15]:
         print(f'  - linha {idx}: {motivo} ({ref})')
-    sem_sinal = [r for r in aceitos if not r['sinal_api']]
-    if sem_sinal:
-        print(f'  aviso: {len(sem_sinal)} aceitos sem sinal de API na URL — revisar antes de confiar')
+    apis = [r for r in aceitos if r['tipo'] == 'api']
+    projs = [r for r in aceitos if r['tipo'] == 'projeto']
+    print(f'  {len(apis)} como API · {len(projs)} como projeto/ferramenta '
+          f'(categoria "{args.categoria}")')
 
     if args.dry_run or not aceitos:
         return 0

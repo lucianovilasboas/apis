@@ -410,6 +410,16 @@ def dominio(url):
         return ''
 
 
+def slug_de(url):
+    """Identidade do lead: domínio, ou dono/repo em forja de código (github/gitlab/codeberg)."""
+    dom = dominio(url)
+    if dom in ('github.com', 'gitlab.com', 'codeberg.org'):
+        partes = [p for p in url.split('//', 1)[1].split('/', 1)[1].split('/') if p]
+        if len(partes) >= 2:
+            return f'{dom}/{partes[0]}/{partes[1]}'.lower()
+    return dom
+
+
 def clean(txt, n=None):
     t = re.sub(r'\s+', ' ', (txt or '').replace('|', '/')).strip()
     return t[:n].rstrip(' ,.;') + '…' if n and len(t) > n else t
@@ -708,7 +718,7 @@ def merge_descobertas(rows, descobertas):
     por_dominio = {r['slug']: r for r in rows}
     novos = 0
     for rec in descobertas:
-        dom = dominio(rec['url'])
+        dom = slug_de(rec['url'])
         if not dom:
             continue
         evid = rec.get('evidencia') or {}
@@ -724,7 +734,8 @@ def merge_descobertas(rows, descobertas):
             continue
 
         nome = rec.get('nome') or dom
-        cat = rec.get('categoria') or norm_cat('', nome, rec.get('descricao') or '')
+        cat = rec.get('categoria') or ('Projetos & Ferramentas' if rec.get('tipo') == 'projeto'
+                                       else norm_cat('', nome, rec.get('descricao') or ''))
         rows.append(dict(
             slug=dom, nome=nome, categoria=cat,
             categoria_origem=f'descoberta:{fonte}',

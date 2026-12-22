@@ -1,18 +1,18 @@
 # Finanças & Cripto
 
-359 APIs · atualizado em 22/12/2026 16:38
+359 APIs · atualizado em 22/12/2026 16:44
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
 | ⭐ | **ExchangeRate-API** | Free currency conversion | chave | 100 | VERIFICADA | [abrir](https://www.exchangerate-api.com) |
 | ⭐ | **FIPE (parallelum)** | Tabela FIPE por marca/modelo/ano, com histórico de preços de veículos. | livre | http 200 | VERIFICADA | [abrir](https://fipe.parallelum.com.br/api/v2/cars/brands) |
 | ⭐ | **UniRate API** | API for currency conversion and exchange rates. It provides endpoints to convert currencies, list available currencies… | desconhecida | 95 | VERIFICADA | [abrir](https://unirateapi.com/apidocs/) |
+| ⭐ | **CoinGecko** | Cryptocurrency Price, Market, and Developer/Social Data | livre | 57 | INSTAVEL | [abrir](http://www.coingecko.com/api) |
 | ⭐ | **Exchange Rates API** | The Exchange Rates API is a developer-friendly data service providing official Reserve Bank of Australia (RBA) exchange… | desconhecida | 95 | VERIFICADA | [abrir](https://docs.exchangeratesapi.com.au/) |
 | ⭐ | **Forex Trading API** | The Forex Trading API allows users to access the foreign exchange market for trading currencies and precious metals. It… | desconhecida | 95 | VERIFICADA | [abrir](https://www.swissquote.com/en-ch/private/trade/products/forex) |
-| ⭐ | **CoinGecko** | Cryptocurrency Price, Market, and Developer/Social Data | livre | 57 | INSTAVEL | [abrir](http://www.coingecko.com/api) |
+| ⭐ | **Banco Central — Olinda/PTAX** | Séries do BC em OData: câmbio PTAX, Selic, IPCA, expectativas Focus, inadimplência. | livre | http 200 | VERIFICADA | [abrir](https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata) |
 | ⭐ | **Coinpaprika** | Cryptocurrencies prices, volume and more | livre | 94 | VERIFICADA | [abrir](https://api.coinpaprika.com) |
 | ⭐ | **VATComply.com** | Exchange rates, geolocation and VAT number validation | livre | 94 | VERIFICADA | [abrir](https://www.vatcomply.com/documentation) |
-| ⭐ | **Banco Central — Olinda/PTAX** | Séries do BC em OData: câmbio PTAX, Selic, IPCA, expectativas Focus, inadimplência. | livre | http 200 | VERIFICADA | [abrir](https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata) |
 | ⭐ | **AwesomeAPI — câmbio** | Portuguese free currency prices and conversion with no rate limits | livre | http 200 | VERIFICADA | [abrir](https://docs.awesomeapi.com.br/api-de-moedas) |
 |  | **PNL Trading Data API** | PNL provides social and on-chain crypto trading data, including trader profiles, positions, performance, token activity… | desconhecida | 95 | VERIFICADA | [abrir](https://pnl.social/docs) |
 |  | **Copy.top API** | Read-only REST API that returns crypto copy-trading data (leaderboards, trader profiles, trades, and coin flows) from fo… | desconhecida | 86 | VERIFICADA | [abrir](https://copy.top/developers) |

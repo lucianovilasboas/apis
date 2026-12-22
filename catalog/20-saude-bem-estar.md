@@ -1,6 +1,6 @@
 # Saúde & Bem-estar
 
-60 APIs · atualizado em 22/12/2026 16:38
+60 APIs · atualizado em 22/12/2026 16:44
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
