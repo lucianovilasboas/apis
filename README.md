@@ -2,7 +2,7 @@
 
 Repositório privado com a coleta contínua de APIs públicas gratuitas, organizada por categoria, com telemetria de saúde e histórico de mudanças.
 
-**3172 APIs** catalogadas · **150** destaques curados · atualizado em 22/12/2026 16:45.
+**3192 APIs** catalogadas · **150** destaques curados · atualizado em 22/12/2026 16:52.
 
 
 ## Como está montado
@@ -47,8 +47,8 @@ O banco `db/apis.db` é gerado localmente (fora do Git, para não engordar o his
 | [Música & Áudio](catalog/21-musica-audio.md) | 52 | 6 |
 | [Trabalho & Carreira](catalog/22-trabalho-carreira.md) | 44 | 1 |
 | [Notícias & Mídia](catalog/23-noticias-midia.md) | 35 | 0 |
-| [Outros](catalog/24-outros.md) | 23 | 0 |
-| [Projetos & Ferramentas](catalog/25-projetos-ferramentas.md) | 8 | 0 |
+| [Projetos & Ferramentas](catalog/24-projetos-ferramentas.md) | 28 | 0 |
+| [Outros](catalog/25-outros.md) | 23 | 0 |
 
 ## Flags (estado de cada API)
 
@@ -58,7 +58,7 @@ O banco `db/apis.db` é gerado localmente (fora do Git, para não engordar o his
 | `BLOQUEADA` | existe e responde, mas exige token ou bloqueia acesso automatizado (401/403) | 50 |
 | `LIMITADA` | respondeu 429 — limite de requisições atingido | 5 |
 | `URL_BASE` | a URL listada é a base/docs, não o endpoint de dados (404/405) | 25 |
-| `NOVA` | apareceu nas listas há menos de 14 dias | 87 |
+| `NOVA` | apareceu nas listas há menos de 14 dias | 107 |
 | `MUDOU` | descrição/URL/telemetria mudou nos últimos 14 dias (ver tabela historico) | 6 |
 | `INSTAVEL` | health entre 40 e 69 ou confiabilidade abaixo de 60 | 48 |
 | `MORTA` | health abaixo de 40, confiabilidade abaixo de 30 ou 5+ quedas registradas | 16 |
@@ -67,7 +67,7 @@ O banco `db/apis.db` é gerado localmente (fora do Git, para não engordar o his
 
 ## Verificação ao vivo
 
-1549 de 3172 APIs (49%) responderam ao último health-check · 2319 já testadas · 1800 checagens registradas na tabela `checagens`.
+1549 de 3192 APIs (49%) responderam ao último health-check · 2319 já testadas · 1800 checagens registradas na tabela `checagens`.
 
 O verificador é rotativo: a cada rodada testa ~1/3 do backlog que está sem verificação (máx. 600 URLs, 20 em paralelo, timeout 5 s), sempre as mais antigas primeiro. Hosts locais (`localhost`, faixas privadas, `.local`) ficam fora — não faz sentido testar de fora. 3 falhas seguidas sem resposta → flag `MORTA`.
 
@@ -87,7 +87,7 @@ O verificador é rotativo: a cada rodada testa ~1/3 do backlog que está sem ver
 |---|---|
 | livre | 1282 |
 | chave | 1160 |
-| desconhecida | 584 |
+| desconhecida | 604 |
 | oauth | 144 |
 | user-agent | 2 |
 
@@ -134,12 +134,12 @@ Regra: só entra como primeira recomendação o que está `VERIFICADA`/`NOVA`/`M
 
 | Quando | Total na fonte | No banco | Novas | Alterações |
 |---|---|---|---|---|
+| 2026-12-22 16:52 | 3146 | 3192 | 40 | 0 |
 | 2026-12-22 16:45 | 3146 | 3172 | 40 | 0 |
 | 2026-12-22 16:45 | 3146 | 3172 | 40 | 0 |
 | 2026-12-22 16:44 | 3146 | 3172 | 40 | 0 |
 | 2026-12-22 16:38 | 3146 | 3164 | 40 | 0 |
 | 2026-12-21 10:20 | 3146 | 3164 | 40 | 0 |
-| 2026-12-21 10:11 | 3146 | 3164 | 40 | 0 |
 
 ## Descobertas externas (WhatsApp, vídeos, artigos)
 
