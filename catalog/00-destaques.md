@@ -1,6 +1,6 @@
 # 🏆 Destaques — top 150 APIs curadas
 
-> Curadoria automática por relevância ao perfil (Brasil, IA local, Home Assistant, finanças, hardware, IFMG, automação) + qualidade da telemetria. Atualizado em 22/12/2026 16:52.
+> Curadoria automática por relevância ao perfil (Brasil, IA local, Home Assistant, finanças, hardware, IFMG, automação) + qualidade da telemetria. Atualizado em 22/12/2026 16:54.
 
 | # | API | O que faz | Categoria | Auth | Saúde | Uso sugerido | Link |
 |---|-----|-----------|-----------|------|-------|--------------|------|
