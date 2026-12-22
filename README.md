@@ -2,7 +2,7 @@
 
 Repositório privado com a coleta contínua de APIs públicas gratuitas, organizada por categoria, com telemetria de saúde e histórico de mudanças.
 
-**3220 APIs** catalogadas · **150** destaques curados · atualizado em 22/12/2026 16:54.
+**3220 APIs** catalogadas · **150** destaques curados · atualizado em 22/12/2026 16:55.
 
 
 ## Como está montado
@@ -134,12 +134,12 @@ Regra: só entra como primeira recomendação o que está `VERIFICADA`/`NOVA`/`M
 
 | Quando | Total na fonte | No banco | Novas | Alterações |
 |---|---|---|---|---|
+| 2026-12-22 16:55 | 3146 | 3220 | 40 | 0 |
 | 2026-12-22 16:54 | 3146 | 3220 | 40 | 0 |
 | 2026-12-22 16:52 | 3146 | 3192 | 40 | 0 |
 | 2026-12-22 16:45 | 3146 | 3172 | 40 | 0 |
 | 2026-12-22 16:45 | 3146 | 3172 | 40 | 0 |
 | 2026-12-22 16:44 | 3146 | 3172 | 40 | 0 |
-| 2026-12-22 16:38 | 3146 | 3164 | 40 | 0 |
 
 ## Descobertas externas (WhatsApp, vídeos, artigos)
 

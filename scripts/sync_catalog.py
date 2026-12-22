@@ -1060,7 +1060,8 @@ def write_catalog(con, rows):
             rotulo = 'registros (projetos/ferramentas, fora do ranking de APIs)' \
                 if cat == 'Projetos & Ferramentas' else 'APIs'
             f.write(f'{len(itens)} {rotulo} · atualizado em {stamp}\n\n')
-            f.write('| ⭐ | API | O que faz | Auth | Saúde | Flag | Link |\n')
+            col = 'Projeto' if cat == 'Projetos & Ferramentas' else 'API'
+            f.write(f'| ⭐ | {col} | O que faz | Auth | Saúde | Flag | Link |\n')
             f.write('|---|-----|-----------|------|-------|------|------|\n')
             for r in itens:
                 star = '⭐' if r['destaque'] else ''

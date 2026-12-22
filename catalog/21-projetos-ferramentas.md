@@ -1,8 +1,8 @@
 # Projetos & Ferramentas
 
-56 registros (projetos/ferramentas, fora do ranking de APIs) · atualizado em 22/12/2026 16:54
+56 registros (projetos/ferramentas, fora do ranking de APIs) · atualizado em 22/12/2026 16:55
 
-| ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
+| ⭐ | Projeto | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
 |  | **crawl4ai** | Scraping que devolve Markdown limpo para RAG — substitui parser manual. | desconhecida | – | NOVA | [abrir](https://github.com/unclecode/crawl4ai) |
 |  | **mineru** | PDF/Office → Markdown/JSON pronto para LLM; forte em tabela e layout. | desconhecida | – | NOVA | [abrir](https://github.com/opendatalab/mineru) |

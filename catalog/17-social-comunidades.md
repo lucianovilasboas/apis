@@ -1,6 +1,6 @@
 # Social & Comunidades
 
-66 APIs · atualizado em 22/12/2026 16:54
+66 APIs · atualizado em 22/12/2026 16:55
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
