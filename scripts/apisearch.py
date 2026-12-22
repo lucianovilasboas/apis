@@ -366,7 +366,8 @@ def _fmt(r, nota=None):
 
 
 def buscar(descricao, categoria=None, sem_chave=False, limite=12,
-           incluir_nao_verificadas=True, so_vivas=False, preferir=None):
+           incluir_nao_verificadas=True, so_vivas=False, preferir=None,
+           incluir_projetos=False):
     """Busca textual no catálogo. Retorna lista de dicts ordenada por utilidade."""
     linhas, fonte = carregar()
     con, por_slug = montar_indice(linhas)
@@ -389,6 +390,8 @@ def buscar(descricao, categoria=None, sem_chave=False, limite=12,
             continue
         if categoria and _norm(categoria) not in _norm(r.get('categoria')):
             continue
+        if not incluir_projetos and r.get('categoria') == 'Projetos & Ferramentas':
+            continue        # projetos/ferramentas ficam fora da sugestão de API
         if sem_chave and r.get('auth_tipo') not in ('livre', 'user-agent'):
             continue
         if so_vivas and r.get('flag') not in FLAGS_OK:
@@ -718,6 +721,7 @@ def main():
     b.add_argument('--limite', type=int, default=12)
     b.add_argument('--so-vivas', action='store_true')
     b.add_argument('--verificar', action='store_true')
+    b.add_argument('--incluir-projetos', action='store_true')
     b.add_argument('--json', action='store_true')
 
     s = sub.add_parser('sugerir')
@@ -743,7 +747,8 @@ def main():
     args = ap.parse_args()
     if args.cmd == 'buscar':
         itens = buscar(args.descricao, categoria=args.categoria, sem_chave=args.sem_chave,
-                       limite=args.limite, so_vivas=args.so_vivas)
+                       limite=args.limite, so_vivas=args.so_vivas,
+                       incluir_projetos=args.incluir_projetos)
         if args.verificar:
             itens = verificar_ao_vivo(itens)
         print(json.dumps(itens, ensure_ascii=False, indent=1) if args.json else '', end='')

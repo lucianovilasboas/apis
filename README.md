@@ -135,11 +135,11 @@ Regra: só entra como primeira recomendação o que está `VERIFICADA`/`NOVA`/`M
 | Quando | Total na fonte | No banco | Novas | Alterações |
 |---|---|---|---|---|
 | 2026-12-22 16:45 | 3146 | 3172 | 40 | 0 |
+| 2026-12-22 16:45 | 3146 | 3172 | 40 | 0 |
 | 2026-12-22 16:44 | 3146 | 3172 | 40 | 0 |
 | 2026-12-22 16:38 | 3146 | 3164 | 40 | 0 |
 | 2026-12-21 10:20 | 3146 | 3164 | 40 | 0 |
 | 2026-12-21 10:11 | 3146 | 3164 | 40 | 0 |
-| 2026-12-21 09:50 | 3146 | 3164 | 40 | 0 |
 
 ## Descobertas externas (WhatsApp, vídeos, artigos)
 
