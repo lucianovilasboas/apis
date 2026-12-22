@@ -1,6 +1,6 @@
 # Música & Áudio
 
-52 APIs · atualizado em 22/12/2026 16:55
+52 APIs · atualizado em 22/12/2026 16:57
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|

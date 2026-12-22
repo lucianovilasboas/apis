@@ -2,7 +2,7 @@
 
 Repositório privado com a coleta contínua de APIs públicas gratuitas, organizada por categoria, com telemetria de saúde e histórico de mudanças.
 
-**3220 APIs** catalogadas · **150** destaques curados · atualizado em 22/12/2026 16:55.
+**3301 APIs** catalogadas · **150** destaques curados · atualizado em 22/12/2026 16:57.
 
 
 ## Como está montado
@@ -33,18 +33,18 @@ O banco `db/apis.db` é gerado localmente (fora do Git, para não engordar o his
 | [Mapas & Geolocalização](catalog/07-mapas-geolocalizacao.md) | 148 | 16 |
 | [Dados Abertos & Analytics](catalog/08-dados-abertos-analytics.md) | 143 | 5 |
 | [Transporte & Logística](catalog/09-transporte-logistica.md) | 138 | 1 |
-| [Documentos & Produtividade](catalog/10-documentos-produtividade.md) | 128 | 2 |
-| [Compras & Produtos](catalog/11-compras-produtos.md) | 124 | 7 |
-| [Ciência & Educação](catalog/12-ciencia-educacao.md) | 123 | 10 |
-| [Segurança & Rede](catalog/13-seguranca-rede.md) | 119 | 7 |
-| [Clima & Meio Ambiente](catalog/14-clima-meio-ambiente.md) | 101 | 6 |
-| [Esportes & Fitness](catalog/15-esportes-fitness.md) | 92 | 4 |
-| [Comunicação & Mensageria](catalog/16-comunicacao-mensageria.md) | 81 | 4 |
-| [Social & Comunidades](catalog/17-social-comunidades.md) | 66 | 0 |
-| [Negócios & Comércio](catalog/18-negocios-comercio.md) | 61 | 0 |
-| [Utilidades & Ferramentas](catalog/19-utilidades-ferramentas.md) | 61 | 1 |
-| [Saúde & Bem-estar](catalog/20-saude-bem-estar.md) | 60 | 1 |
-| [Projetos & Ferramentas](catalog/21-projetos-ferramentas.md) | 56 | 0 |
+| [Projetos & Ferramentas](catalog/10-projetos-ferramentas.md) | 137 | 0 |
+| [Documentos & Produtividade](catalog/11-documentos-produtividade.md) | 128 | 2 |
+| [Compras & Produtos](catalog/12-compras-produtos.md) | 124 | 7 |
+| [Ciência & Educação](catalog/13-ciencia-educacao.md) | 123 | 10 |
+| [Segurança & Rede](catalog/14-seguranca-rede.md) | 119 | 7 |
+| [Clima & Meio Ambiente](catalog/15-clima-meio-ambiente.md) | 101 | 6 |
+| [Esportes & Fitness](catalog/16-esportes-fitness.md) | 92 | 4 |
+| [Comunicação & Mensageria](catalog/17-comunicacao-mensageria.md) | 81 | 4 |
+| [Social & Comunidades](catalog/18-social-comunidades.md) | 66 | 0 |
+| [Negócios & Comércio](catalog/19-negocios-comercio.md) | 61 | 0 |
+| [Utilidades & Ferramentas](catalog/20-utilidades-ferramentas.md) | 61 | 1 |
+| [Saúde & Bem-estar](catalog/21-saude-bem-estar.md) | 60 | 1 |
 | [Música & Áudio](catalog/22-musica-audio.md) | 52 | 6 |
 | [Trabalho & Carreira](catalog/23-trabalho-carreira.md) | 44 | 1 |
 | [Notícias & Mídia](catalog/24-noticias-midia.md) | 35 | 0 |
@@ -58,7 +58,7 @@ O banco `db/apis.db` é gerado localmente (fora do Git, para não engordar o his
 | `BLOQUEADA` | existe e responde, mas exige token ou bloqueia acesso automatizado (401/403) | 50 |
 | `LIMITADA` | respondeu 429 — limite de requisições atingido | 5 |
 | `URL_BASE` | a URL listada é a base/docs, não o endpoint de dados (404/405) | 25 |
-| `NOVA` | apareceu nas listas há menos de 14 dias | 135 |
+| `NOVA` | apareceu nas listas há menos de 14 dias | 216 |
 | `MUDOU` | descrição/URL/telemetria mudou nos últimos 14 dias (ver tabela historico) | 6 |
 | `INSTAVEL` | health entre 40 e 69 ou confiabilidade abaixo de 60 | 48 |
 | `MORTA` | health abaixo de 40, confiabilidade abaixo de 30 ou 5+ quedas registradas | 16 |
@@ -67,7 +67,7 @@ O banco `db/apis.db` é gerado localmente (fora do Git, para não engordar o his
 
 ## Verificação ao vivo
 
-1549 de 3220 APIs (48%) responderam ao último health-check · 2319 já testadas · 1800 checagens registradas na tabela `checagens`.
+1549 de 3301 APIs (47%) responderam ao último health-check · 2319 já testadas · 1800 checagens registradas na tabela `checagens`.
 
 O verificador é rotativo: a cada rodada testa ~1/3 do backlog que está sem verificação (máx. 600 URLs, 20 em paralelo, timeout 5 s), sempre as mais antigas primeiro. Hosts locais (`localhost`, faixas privadas, `.local`) ficam fora — não faz sentido testar de fora. 3 falhas seguidas sem resposta → flag `MORTA`.
 
@@ -87,7 +87,7 @@ O verificador é rotativo: a cada rodada testa ~1/3 do backlog que está sem ver
 |---|---|
 | livre | 1282 |
 | chave | 1160 |
-| desconhecida | 632 |
+| desconhecida | 713 |
 | oauth | 144 |
 | user-agent | 2 |
 
@@ -134,12 +134,12 @@ Regra: só entra como primeira recomendação o que está `VERIFICADA`/`NOVA`/`M
 
 | Quando | Total na fonte | No banco | Novas | Alterações |
 |---|---|---|---|---|
+| 2026-12-22 16:57 | 3146 | 3301 | 40 | 0 |
 | 2026-12-22 16:55 | 3146 | 3220 | 40 | 0 |
 | 2026-12-22 16:54 | 3146 | 3220 | 40 | 0 |
 | 2026-12-22 16:52 | 3146 | 3192 | 40 | 0 |
 | 2026-12-22 16:45 | 3146 | 3172 | 40 | 0 |
 | 2026-12-22 16:45 | 3146 | 3172 | 40 | 0 |
-| 2026-12-22 16:44 | 3146 | 3172 | 40 | 0 |
 
 ## Descobertas externas (WhatsApp, vídeos, artigos)
 
