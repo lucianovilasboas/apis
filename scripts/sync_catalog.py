@@ -38,6 +38,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB_PATH = os.path.join(ROOT, 'db', 'apis.db')
 SCHEMA = os.path.join(ROOT, 'db', 'schema.sql')
 DATA = os.path.join(ROOT, 'data')
+DESCOBERTAS = os.path.join(DATA, 'descobertas')
 CATALOG = os.path.join(ROOT, 'catalog')
 DEFAULT_SRC = '/mnt/DATA/Dev/api_catalog'
 BASELINE_DATE = '2026-08-11'   # data da coleta original (CATALOGO_APIS.md)
@@ -670,8 +671,74 @@ def build_rows(uni, fp, pub_by_url, verify, novidades, apipheny):
         vistos[dom] = row
 
     rows = list(vistos.values())
+    rows = merge_descobertas(rows, carregar_descobertas())
     rows = merge_curadoria(rows)
     return rows, ult_nov_date or ''
+
+
+def carregar_descobertas():
+    """Leads coletados fora das listas (WhatsApp, vídeos, artigos) — data/descobertas/*.jsonl."""
+    recs = []
+    if not os.path.isdir(DESCOBERTAS):
+        return recs
+    for nome in sorted(os.listdir(DESCOBERTAS)):
+        if not nome.endswith('.jsonl'):
+            continue
+        caminho = os.path.join(DESCOBERTAS, nome)
+        for i, linha in enumerate(open(caminho, encoding='utf-8')):
+            linha = linha.strip()
+            if not linha or linha.startswith('#'):
+                continue
+            try:
+                r = json.loads(linha)
+            except json.JSONDecodeError:
+                print(f'  ! {nome}:{i+1} JSON inválido, ignorado')
+                continue
+            if not (r.get('url') or '').startswith('http'):
+                continue
+            r['_arquivo'] = nome
+            recs.append(r)
+    if recs:
+        print(f'  descobertas: {len(recs)} leads em {DESCOBERTAS}')
+    return recs
+
+
+def merge_descobertas(rows, descobertas):
+    """Incorpora leads ao catálogo preservando a origem e a evidência."""
+    por_dominio = {r['slug']: r for r in rows}
+    novos = 0
+    for rec in descobertas:
+        dom = dominio(rec['url'])
+        if not dom:
+            continue
+        evid = rec.get('evidencia') or {}
+        nota = (rec.get('descricao') or '').strip()
+        if evid.get('post'):
+            nota = f"{nota} · visto em {evid['post']}" if nota else f"visto em {evid['post']}"
+        fonte = rec.get('fonte') or 'descoberta'
+
+        if dom in por_dominio:
+            alvo = por_dominio[dom]
+            if nota and nota not in (alvo.get('notas') or ''):
+                alvo['notas'] = alvo.get('notas') or nota
+            continue
+
+        nome = rec.get('nome') or dom
+        cat = rec.get('categoria') or norm_cat('', nome, rec.get('descricao') or '')
+        rows.append(dict(
+            slug=dom, nome=nome, categoria=cat,
+            categoria_origem=f'descoberta:{fonte}',
+            descricao=(rec.get('descricao') or '')[:400], url=rec['url'], dominio=dom,
+            auth_raw=rec.get('auth_tipo') or 'desconhecida',
+            auth_tipo=rec.get('auth_tipo') or 'desconhecida',
+            https='', cors='', health=0, reliability=0, latency_ms=0, popularidade=0,
+            dead_count=0, origem=fonte, http_status=0, curada_origem='',
+            primeira_vez=(rec.get('coletado_em') or BASELINE_DATE)[:10], notas=nota))
+        por_dominio[dom] = rows[-1]
+        novos += 1
+    if novos:
+        print(f'  descobertas: {novos} APIs novas incorporadas ao catálogo')
+    return rows
 
 
 def merge_curadoria(rows):
@@ -1112,6 +1179,19 @@ def write_readme(con, rows, cats, n_dest, novas_hist):
         for v in varreduras:
             L.append(f"| {v['data'][:16].replace('T', ' ')} | {v['total_fonte']} | {v['total_banco']} | "
                      f"{v['novas']} | {v['alteracoes']} |")
+
+    L.append('\n## Descobertas externas (WhatsApp, vídeos, artigos)\n')
+    L.append('API que aparece em conversa/vídeo mas não está nas listas entra por aqui, com a '
+             'origem e a evidência preservadas:\n')
+    L.append('```bash')
+    L.append('python3 scripts/extrair_links_whatsapp.py chat.txt -o links.jsonl   # passo 1')
+    L.append('# passo 2: ler legenda/vídeo e montar leads.jsonl (nome, url, evidencia)')
+    L.append('python3 scripts/importar_descobertas.py leads.jsonl --fonte whatsapp')
+    L.append('python3 scripts/sync_catalog.py --check --push')
+    L.append('```')
+    L.append('Cada lead fica em `data/descobertas/<fonte>-<data>.jsonl` (rastreável) e entra no '
+             'catálogo com `origem=whatsapp` e `primeira_vez` na data da coleta; o verificador '
+             'rotativo testa depois como qualquer outra.\n')
 
     L.append('\n## Fontes\n')
     L.append('- [public-apis](https://github.com/public-apis/public-apis) — ~1.647 APIs com categoria e auth')

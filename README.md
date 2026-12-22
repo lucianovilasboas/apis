@@ -2,7 +2,7 @@
 
 Repositório privado com a coleta contínua de APIs públicas gratuitas, organizada por categoria, com telemetria de saúde e histórico de mudanças.
 
-**3164 APIs** catalogadas · **150** destaques curados · atualizado em 21/12/2026 10:20.
+**3164 APIs** catalogadas · **150** destaques curados · atualizado em 22/12/2026 16:38.
 
 
 ## Como está montado
@@ -132,12 +132,25 @@ Regra: só entra como primeira recomendação o que está `VERIFICADA`/`NOVA`/`M
 
 | Quando | Total na fonte | No banco | Novas | Alterações |
 |---|---|---|---|---|
+| 2026-12-22 16:38 | 3146 | 3164 | 40 | 0 |
 | 2026-12-21 10:20 | 3146 | 3164 | 40 | 0 |
 | 2026-12-21 10:11 | 3146 | 3164 | 40 | 0 |
 | 2026-12-21 09:50 | 3146 | 3164 | 40 | 0 |
 | 2026-12-21 09:49 | 3146 | 3164 | 40 | 3 |
 | 2026-12-21 09:39 | 3146 | 3163 | 40 | 0 |
-| 2026-12-21 09:39 | 3146 | 3163 | 40 | 0 |
+
+## Descobertas externas (WhatsApp, vídeos, artigos)
+
+API que aparece em conversa/vídeo mas não está nas listas entra por aqui, com a origem e a evidência preservadas:
+
+```bash
+python3 scripts/extrair_links_whatsapp.py chat.txt -o links.jsonl   # passo 1
+# passo 2: ler legenda/vídeo e montar leads.jsonl (nome, url, evidencia)
+python3 scripts/importar_descobertas.py leads.jsonl --fonte whatsapp
+python3 scripts/sync_catalog.py --check --push
+```
+Cada lead fica em `data/descobertas/<fonte>-<data>.jsonl` (rastreável) e entra no catálogo com `origem=whatsapp` e `primeira_vez` na data da coleta; o verificador rotativo testa depois como qualquer outra.
+
 
 ## Fontes
 

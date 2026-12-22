@@ -1,6 +1,6 @@
 # Ciência & Educação
 
-123 APIs · atualizado em 21/12/2026 10:20
+123 APIs · atualizado em 22/12/2026 16:38
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
