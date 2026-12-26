@@ -1,40 +1,42 @@
 # Esportes & Fitness
 
-92 APIs · atualizado em 22/12/2026 16:57
+94 APIs · atualizado em 25/12/2026 21:22
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
 | ⭐ | **IP Proxy Detection** | GetIPIntel.net provides a free API that detects proxy, VPN, and malicious IP addresses to prevent fraud and abuse on onl… | desconhecida | 95 | VERIFICADA | [abrir](https://getipintel.net/free-proxy-vpn-tor-detection-api/) |
+| ⭐ | **OpenF1** | Real-time and historical Formula 1 data including laps, car telemetry and positions | livre | 95 | VERIFICADA | [abrir](https://openf1.org/) |
 | ⭐ | **NHL Records and Stats** | NHL historical data and statistics | livre | 95 | VERIFICADA | [abrir](https://gitlab.com/dword4/nhlapi) |
 | ⭐ | **City Bikes** | City Bikes around the world | livre | 95 | VERIFICADA | [abrir](https://api.citybik.es/v2/) |
-| ⭐ | **OpenF1** | Real-time and historical Formula 1 data including laps, car telemetry and positions | livre | 94 | VERIFICADA | [abrir](https://openf1.org/) |
 |  | **CMBS Data API** | Loan-level CMBS data delivered as JSON and via an MCP server. You can search loans, trusts, tenants and the distress ind… | desconhecida | 90 | VERIFICADA | [abrir](https://cmbs.news/developers/) |
 |  | **World Cup Qualification** | This API provides detailed information about the qualification process for the FIFA World Cup for different confederatio… | desconhecida | 95 | VERIFICADA | [abrir](https://api.football-data.org/v4/competitions/) |
 |  | **Football-Data** | Football data with matches info, players, teams, and competitions | chave | 90 | VERIFICADA | [abrir](https://www.football-data.org) |
-|  | **Data Dragon API** | Data Dragon is a static data API providing information and images related to champions, runes, and items in League of Le… | desconhecida | 95 | VERIFICADA | [abrir](https://riot-api-libraries.readthedocs.io/en/latest/ddragon.html) |
 |  | **Kimi Quotes API** | The Kimi Quotes API provides access to a collection of quotes from Finnish Formula 1 driver Kimi Räikkönen, including te… | desconhecida | 95 | VERIFICADA | [abrir](https://kimiquotes.pages.dev/) |
 |  | **5DollarFootball** | Football fixtures, results, standings and historical odds with corner and card lines | chave | 95 | VERIFICADA | [abrir](https://5dollarfootballapi.com/) |
 |  | **Church Tech Guides** | Read-only static API exposing free church tech checklists and volunteer-team guides. Returns machine-readable catalog pl… | desconhecida | 95 | VERIFICADA | [abrir](https://churchtechguides.pages.dev/openapi.json) |
 |  | **DeepChamp for Agents** | Free sports slate and matchup research context for AI agents, over REST and MCP; research only | livre | http 200 | VERIFICADA | [abrir](https://deepchampai.com/docs/agents) |
-|  | **NoPunt** | Weekly NFL game picks with model win probability, confidence tier and spread | livre | 95 | VERIFICADA | [abrir](https://www.nopunt.com/api/picks.json) |
 |  | **LiftRadar** | Ski resorts across Europe: open lifts and slopes, snow depth and avalanche level | livre | 95 | VERIFICADA | [abrir](https://liftradar.eu/api) |
+|  | **Data Dragon API** | Data Dragon is a static data API providing information and images related to champions, runes, and items in League of Le… | desconhecida | 90 | MUDOU | [abrir](https://riot-api-libraries.readthedocs.io/en/latest/ddragon.html) |
 |  | **Sumo API** | Free API for accessing sumo database including rikishi, basho, banzuke, torikumi, hoshitori, matches, and more. Explore… | desconhecida | 90 | VERIFICADA | [abrir](https://www.sumo-api.com/api-guide) |
 |  | **Korean League Standings** | Standings for KBO baseball, K League football, KBL/WKBL basketball and V-League volleyball | livre | 90 | VERIFICADA | [abrir](https://thesportswave.net/developers) |
 |  | **Football Charts** | Tables, results, model probabilities and Monte Carlo season projections for 93 leagues | chave | 95 | VERIFICADA | [abrir](https://www.football-charts.com/developers) |
 |  | **Ball Ranks** | NFL and NBA fantasy rankings and player projections | livre | 85 | VERIFICADA | [abrir](https://ballranks.com/developers) |
-|  | **Boxerbook** | Professional boxing: boxers, bouts, schedule, results, world titles and rankings | chave | 85 | VERIFICADA | [abrir](https://boxerbook.com/developers) |
+|  | **Boxerbook** | Professional boxing: boxers, bouts, schedule, results, world titles and rankings | chave | 84 | VERIFICADA | [abrir](https://boxerbook.com/developers) |
 |  | **Data Galactica API** | A people-and-companies data API for verification, prospecting and entity matching. It returns permanent Galactica IDs, g… | desconhecida | 94 | VERIFICADA | [abrir](https://datagalactica.com/api/docs) |
+|  | **NoPunt** | Weekly NFL game picks with model win probability, confidence tier and spread | livre | 89 | MUDOU | [abrir](https://www.nopunt.com/api/picks.json) |
 |  | **iSports API** | The iSports API provides developers with access to various sports data, including live scores, statistics, and historica… | desconhecida | 90 | VERIFICADA | [abrir](https://www.isportsapi.com/en/docs.html) |
+|  | **Datacircle API** | Lists and ranks go-to-market (GTM) APIs and their plans. Returns each API's plans, best plans by score, and sheet/page l… | desconhecida | 90 | MUDOU | [abrir](https://api.datacircle.dev/v1/openapi.json) |
 |  | **Sport Vision** | Identify sport, brands and gear in an image. Also does image sports captioning | chave | – | SEM_CHECK | [abrir](https://developers.decathlon.com/products/sport-vision) |
 |  | **Sports Odds API (BetRivers, Unibet & 22…** | Live odds from 24 Kambi-powered sportsbooks incl. BetRivers & Unibet, best price per outcome | chave | http 200 | VERIFICADA | [abrir](https://apify.com/publicrecords/sports-odds-api) |
+|  | **Skip The Rest** | Skip The Rest helps you find and compare online software based on needs such as team size and budget. Its API returns ma… | desconhecida | 95 | VERIFICADA | [abrir](https://skiptherest.com/api) |
 |  | **SportAPI** | SportAPI is a football (soccer) REST API that provides live scores, fixtures, standings, match events, lineups and playe… | desconhecida | 95 | VERIFICADA | [abrir](https://sportapi.ai/docs) |
 |  | **Football Fair-Odds API** | Provides margin-removed (devigged) football "fair" odds and a live bookmaker margin index as clean JSON. Endpoints retur… | desconhecida | 95 | VERIFICADA | [abrir](https://tipsaudit.com/api) |
 |  | **Sentiscale Fear & Greed** | Returns the latest "fear & greed" sentiment score (0–100) for US, Europe and Asia as JSON. No API key or signup is requi… | desconhecida | 95 | VERIFICADA | [abrir](https://sentiscale.app/api.html) |
-|  | **Datacircle API** | Lists and ranks go-to-market (GTM) APIs and their plans. Returns each API's plans, best plans by score, and sheet/page l… | desconhecida | 85 | VERIFICADA | [abrir](https://api.datacircle.dev/v1/openapi.json) |
 |  | **GolfCourse** | Data for 30,000+ golf courses: location, tee boxes, par, yardages, course rating and slope rating | chave | http 200 | VERIFICADA | [abrir](https://api.golfcourseapi.com/docs/api/) |
 |  | **TheSportsDB** | Crowd-Sourced Sports Data and Artwork | chave | 25 | SEM_CHECK | [abrir](https://www.thesportsdb.com/api.php) |
 |  | **OddsBench** | Independent monthly latency benchmark of sports odds APIs, with free JSON and CSV data | livre | – | SEM_CHECK | [abrir](https://oddsbench.xyz/api/) |
 |  | **DiscGolf** | Structured disc golf course data | livre | – | SEM_CHECK | [abrir](https://discgolfapi.com/docs/) |
+|  | **Fine Print NBA** | NBA injury impact: who plays more when a player is out, stats without a teammate, projected minutes | livre | http 200 | NOVA | [abrir](https://fineprintanalytics.com/api) |
 |  | **Clutch** | Pregame NBA win probabilities for every game, graded after the final, as JSON and CSV | livre | http 200 | VERIFICADA | [abrir](https://clutchledger.com/data/) |
 |  | **Basketlog** | Pre-game NBA win probabilities and projected scores for every game, plus season CSV history | livre | http 200 | NOVA | [abrir](https://basketlog-app.com/en/app/donnees) |
 |  | **MoviOdds** | Real-time bet365 soccer odds, every market, pre-match and in-play, over REST and WebSocket | livre | 25 | SEM_CHECK | [abrir](https://moviodds.com/doc) |

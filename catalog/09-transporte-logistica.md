@@ -1,6 +1,6 @@
 # Transporte & Logística
 
-138 APIs · atualizado em 22/12/2026 16:57
+138 APIs · atualizado em 25/12/2026 21:22
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -11,13 +11,13 @@
 |  | **Transport for Belgium** | The iRail API is a third-party API for Belgian public transport by train | livre | 87 | VERIFICADA | [abrir](https://docs.irail.be/) |
 |  | **Census EV** | Electric and plug-in hybrid cars for sale in the US, with price, mileage, range and price history | livre | http 200 | VERIFICADA | [abrir](https://censusev.com/api/v1) |
 |  | **HaulierScope** | Great Britain goods vehicle and PSV operator licences, change history and public inquiries | livre | 95 | VERIFICADA | [abrir](https://haulierscope.co.uk/developers) |
-|  | **CDL Waypoint** | US DOT physical clinics, CDL schools, state medical card rules and CDL fees as JSON | livre | 95 | VERIFICADA | [abrir](https://cdldotguide.com/developers/) |
+|  | **CDL Waypoint** | US DOT physical clinics, CDL schools, state medical card rules and CDL fees as JSON | livre | 94 | VERIFICADA | [abrir](https://cdldotguide.com/developers/) |
 |  | **OpenSky Network** | Free real-time ADS-B aviation data | livre | 75 | VERIFICADA | [abrir](https://openskynetwork.github.io/opensky-api/) |
 |  | **FlyItalyADSB** | Live and historical ADS-B and MLAT aircraft positions worldwide, from a community receiver network | chave | 95 | VERIFICADA | [abrir](https://flyitalyadsb.com/en/data/api/docs/) |
-|  | **PirateFly Flight API** | Flight price trends and popular-destination data for any origin airport, plus a buy-or-wait verdict and price-drop alert… | desconhecida | 72 | MUDOU | [abrir](https://piratefly.com/api/?src=freepublicapis) |
-|  | **The Dwell** | US port congestion: vessels waiting, container and rail dwell, port volumes and imports | livre | 95 | VERIFICADA | [abrir](https://the-dwell.com/api) |
+|  | **PirateFly Flight API** | Flight price trends and popular-destination data for any origin airport, plus a buy-or-wait verdict and price-drop alert… | desconhecida | 75 | MUDOU | [abrir](https://piratefly.com/api/) |
 |  | **BestPrintOnDemand Data** | A public dataset and simple API that publishes US print-on-demand supplier prices (base cost, shipping, landed cost) wit… | desconhecida | 90 | VERIFICADA | [abrir](https://bestprintondemand.co/data) |
-|  | **REFUGE Restrooms** | Provides safe restroom access for transgender, intersex and gender nonconforming individuals | livre | 65 | INSTAVEL | [abrir](https://www.refugerestrooms.org/api/docs/#!/restrooms) |
+|  | **The Dwell** | US port congestion: vessels waiting, container and rail dwell, port volumes and imports | livre | 94 | VERIFICADA | [abrir](https://the-dwell.com/api) |
+|  | **REFUGE Restrooms** | Provides safe restroom access for transgender, intersex and gender nonconforming individuals | livre | 67 | INSTAVEL | [abrir](https://www.refugerestrooms.org/api/docs/#!/restrooms) |
 |  | **Transport for Sao Paulo, Brazil** | SPTrans | oauth | – | SEM_CHECK | [abrir](http://www.sptrans.com.br/desenvolvedores/api-do-olho-vivo-guia-de-referencia/documentacao-api/) |
 |  | **MTA Real-Time Feeds** | Official MTA GTFS‑Realtime feeds for NYC subway (vehicle positions, trip updates and alerts) served as Protocol Buffers… | desconhecida | 95 | VERIFICADA | [abrir](https://api.mta.info/#/subwayRealTimeFeeds) |
 |  | **SSCC Pro Vision** | GS1 SSCC-18 validation, check digit calculation, and multi-format EDIFACT/IDoc extraction | livre | – | SEM_CHECK | [abrir](https://pormenores.net/sscc/sscc-api-guide.html) |
@@ -25,7 +25,6 @@
 |  | **Wenmar VIN API** | A free JSON API for decoding VINs and looking up vehicles by year, make, model, trim and engine. It requires no account… | desconhecida | 95 | VERIFICADA | [abrir](https://open.wenmarpro.com/docs#for-ai-agents) |
 |  | **Ignav Flight API** | The Ignav API provides developers with access to flight prices and direct booking links. Users can search for one-way an… | desconhecida | 95 | VERIFICADA | [abrir](https://ignav.com/docs) |
 |  | **StickerByVIN API** | Returns original manufacturer Monroney (window) stickers and parsed build data by VIN. Also provides VIN decode and avai… | desconhecida | 85 | VERIFICADA | [abrir](https://stickerbyvin.com/developers) |
-|  | **Real Time Bus Data** | This API provides real-time arrival data for Kowloon Motor Bus and Long Win Bus services. It includes routes, stops, and… | desconhecida | 90 | VERIFICADA | [abrir](https://data.gov.hk/en-data/dataset/hk-td-tis_21-etakmb) |
 |  | **Wheelwise** | UK used-car listings with fair-price grade, 36-month resale forecast and monthly cost per advert | livre | – | SEM_CHECK | [abrir](https://cars.limoja.ai/api/search?q=BMW&limit=1) |
 |  | **TransparentCars** | Fair-price valuation and yearly road tax (IUC) for used cars in Portugal | livre | – | SEM_CHECK | [abrir](https://transparent.pt/en/api) |
 |  | **NHTSA** | NHTSA Product Information Catalog and Vehicle Listing | livre | – | SEM_CHECK | [abrir](https://vpic.nhtsa.dot.gov/api/) |
@@ -51,6 +50,7 @@
 |  | **India EV Charging Stations** | Directory of public EV charging stations across India with connector and power specs | livre | http 200 | VERIFICADA | [abrir](https://ev-charging-stations-api.vercel.app/docs) |
 |  | **Can I enter** | Visa and entry requirements for 199 passports, cited to official sources, verified daily | livre | http 200 | VERIFICADA | [abrir](https://canienter.com) |
 |  | **AirportMiles** | Airport codes, distances, routes and passenger numbers as static JSON files | livre | http 200 | VERIFICADA | [abrir](https://airportmiles.com/api) |
+|  | **Ktemia** | Flight, hotel and car rental prices from 100+ airlines and booking sites, with booking links | chave | http 200 | NOVA | [abrir](https://www.ktemia.com/docs/api/) |
 |  | **CarSpecs** | Car specs for 70,000+ trims since 1945 (make, model, generation, trim) and a VIN decoder | chave | http 200 | VERIFICADA | [abrir](https://carspecsapi.com/docs) |
 |  | **WayMatrix** | Driving time and distance matrices, directions and isochrones for North America; ORS-compatible | chave | http 200 | NOVA | [abrir](https://docs.waymatrix.io/api) |
 |  | **AIS Trail** | Live and historical AIS ship positions, vessel search, port calls and events worldwide | chave | http 200 | VERIFICADA | [abrir](https://aistrail.com/docs/) |

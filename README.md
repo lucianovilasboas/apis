@@ -2,7 +2,7 @@
 
 Repositório privado com a coleta contínua de APIs públicas gratuitas, organizada por categoria, com telemetria de saúde e histórico de mudanças.
 
-**3301 APIs** catalogadas · **150** destaques curados · atualizado em 22/12/2026 16:57.
+**3359 APIs** catalogadas · **150** destaques curados · atualizado em 25/12/2026 21:22.
 
 
 ## Como está montado
@@ -24,50 +24,50 @@ O banco `db/apis.db` é gerado localmente (fora do Git, para não engordar o his
 
 | Categoria | APIs | Destaques |
 |---|---|---|
-| [Desenvolvimento & DevOps](catalog/01-desenvolvimento-devops.md) | 477 | 18 |
-| [Finanças & Cripto](catalog/02-financas-cripto.md) | 359 | 10 |
-| [Jogos & Cultura Pop](catalog/03-jogos-cultura-pop.md) | 209 | 18 |
-| [IA & LLM](catalog/04-ia-llm.md) | 201 | 12 |
-| [Governo & Dados Públicos](catalog/05-governo-dados-publicos.md) | 168 | 12 |
-| [Imagens, Vídeo & Design](catalog/06-imagens-video-design.md) | 151 | 9 |
-| [Mapas & Geolocalização](catalog/07-mapas-geolocalizacao.md) | 148 | 16 |
-| [Dados Abertos & Analytics](catalog/08-dados-abertos-analytics.md) | 143 | 5 |
+| [Desenvolvimento & DevOps](catalog/01-desenvolvimento-devops.md) | 481 | 18 |
+| [Finanças & Cripto](catalog/02-financas-cripto.md) | 366 | 10 |
+| [IA & LLM](catalog/03-ia-llm.md) | 213 | 12 |
+| [Jogos & Cultura Pop](catalog/04-jogos-cultura-pop.md) | 211 | 18 |
+| [Governo & Dados Públicos](catalog/05-governo-dados-publicos.md) | 169 | 12 |
+| [Imagens, Vídeo & Design](catalog/06-imagens-video-design.md) | 153 | 9 |
+| [Mapas & Geolocalização](catalog/07-mapas-geolocalizacao.md) | 152 | 16 |
+| [Dados Abertos & Analytics](catalog/08-dados-abertos-analytics.md) | 146 | 5 |
 | [Transporte & Logística](catalog/09-transporte-logistica.md) | 138 | 1 |
 | [Projetos & Ferramentas](catalog/10-projetos-ferramentas.md) | 137 | 0 |
-| [Documentos & Produtividade](catalog/11-documentos-produtividade.md) | 128 | 2 |
-| [Compras & Produtos](catalog/12-compras-produtos.md) | 124 | 7 |
-| [Ciência & Educação](catalog/13-ciencia-educacao.md) | 123 | 10 |
-| [Segurança & Rede](catalog/14-seguranca-rede.md) | 119 | 7 |
-| [Clima & Meio Ambiente](catalog/15-clima-meio-ambiente.md) | 101 | 6 |
-| [Esportes & Fitness](catalog/16-esportes-fitness.md) | 92 | 4 |
-| [Comunicação & Mensageria](catalog/17-comunicacao-mensageria.md) | 81 | 4 |
-| [Social & Comunidades](catalog/18-social-comunidades.md) | 66 | 0 |
-| [Negócios & Comércio](catalog/19-negocios-comercio.md) | 61 | 0 |
-| [Utilidades & Ferramentas](catalog/20-utilidades-ferramentas.md) | 61 | 1 |
-| [Saúde & Bem-estar](catalog/21-saude-bem-estar.md) | 60 | 1 |
-| [Música & Áudio](catalog/22-musica-audio.md) | 52 | 6 |
+| [Documentos & Produtividade](catalog/11-documentos-produtividade.md) | 130 | 2 |
+| [Ciência & Educação](catalog/12-ciencia-educacao.md) | 127 | 10 |
+| [Compras & Produtos](catalog/13-compras-produtos.md) | 127 | 7 |
+| [Segurança & Rede](catalog/14-seguranca-rede.md) | 120 | 7 |
+| [Clima & Meio Ambiente](catalog/15-clima-meio-ambiente.md) | 103 | 6 |
+| [Esportes & Fitness](catalog/16-esportes-fitness.md) | 94 | 4 |
+| [Comunicação & Mensageria](catalog/17-comunicacao-mensageria.md) | 83 | 4 |
+| [Social & Comunidades](catalog/18-social-comunidades.md) | 67 | 0 |
+| [Saúde & Bem-estar](catalog/19-saude-bem-estar.md) | 63 | 2 |
+| [Negócios & Comércio](catalog/20-negocios-comercio.md) | 62 | 0 |
+| [Utilidades & Ferramentas](catalog/21-utilidades-ferramentas.md) | 62 | 1 |
+| [Música & Áudio](catalog/22-musica-audio.md) | 52 | 5 |
 | [Trabalho & Carreira](catalog/23-trabalho-carreira.md) | 44 | 1 |
 | [Notícias & Mídia](catalog/24-noticias-midia.md) | 35 | 0 |
-| [Outros](catalog/25-outros.md) | 23 | 0 |
+| [Outros](catalog/25-outros.md) | 24 | 0 |
 
 ## Flags (estado de cada API)
 
 | Flag | Significado | APIs |
 |---|---|---|
-| `VERIFICADA` | respondeu 2xx/3xx no último health-check ao vivo | 1913 |
-| `BLOQUEADA` | existe e responde, mas exige token ou bloqueia acesso automatizado (401/403) | 50 |
-| `LIMITADA` | respondeu 429 — limite de requisições atingido | 5 |
-| `URL_BASE` | a URL listada é a base/docs, não o endpoint de dados (404/405) | 25 |
-| `NOVA` | apareceu nas listas há menos de 14 dias | 216 |
-| `MUDOU` | descrição/URL/telemetria mudou nos últimos 14 dias (ver tabela historico) | 6 |
+| `VERIFICADA` | respondeu 2xx/3xx no último health-check ao vivo | 2122 |
+| `BLOQUEADA` | existe e responde, mas exige token ou bloqueia acesso automatizado (401/403) | 73 |
+| `LIMITADA` | respondeu 429 — limite de requisições atingido | 9 |
+| `URL_BASE` | a URL listada é a base/docs, não o endpoint de dados (404/405) | 36 |
+| `NOVA` | apareceu nas listas há menos de 14 dias | 253 |
+| `MUDOU` | descrição/URL/telemetria mudou nos últimos 14 dias (ver tabela historico) | 88 |
 | `INSTAVEL` | health entre 40 e 69 ou confiabilidade abaixo de 60 | 48 |
-| `MORTA` | health abaixo de 40, confiabilidade abaixo de 30 ou 5+ quedas registradas | 16 |
-| `SEM_CHECK` | sem health-check ao vivo e sem telemetria confiável | 1022 |
+| `MORTA` | health abaixo de 40, confiabilidade abaixo de 30 ou 5+ quedas registradas | 17 |
+| `SEM_CHECK` | sem health-check ao vivo e sem telemetria confiável | 713 |
 | `SUMIDA` | desapareceu das listas de origem na última varredura | 0 |
 
 ## Verificação ao vivo
 
-1549 de 3301 APIs (47%) responderam ao último health-check · 2319 já testadas · 1800 checagens registradas na tabela `checagens`.
+1908 de 3359 APIs (57%) responderam ao último health-check · 2710 já testadas · 2144 checagens registradas na tabela `checagens`.
 
 O verificador é rotativo: a cada rodada testa ~1/3 do backlog que está sem verificação (máx. 600 URLs, 20 em paralelo, timeout 5 s), sempre as mais antigas primeiro. Hosts locais (`localhost`, faixas privadas, `.local`) ficam fora — não faz sentido testar de fora. 3 falhas seguidas sem resposta → flag `MORTA`.
 
@@ -85,10 +85,10 @@ O verificador é rotativo: a cada rodada testa ~1/3 do backlog que está sem ver
 
 | Tipo | APIs |
 |---|---|
-| livre | 1282 |
-| chave | 1160 |
-| desconhecida | 713 |
-| oauth | 144 |
+| livre | 1308 |
+| chave | 1173 |
+| desconhecida | 730 |
+| oauth | 146 |
 | user-agent | 2 |
 
 ## Como funciona a atualização semanal
@@ -134,11 +134,11 @@ Regra: só entra como primeira recomendação o que está `VERIFICADA`/`NOVA`/`M
 
 | Quando | Total na fonte | No banco | Novas | Alterações |
 |---|---|---|---|---|
+| 2026-12-25 21:22 | 3204 | 3359 | 40 | 163 |
 | 2026-12-22 16:57 | 3146 | 3301 | 40 | 0 |
 | 2026-12-22 16:55 | 3146 | 3220 | 40 | 0 |
 | 2026-12-22 16:54 | 3146 | 3220 | 40 | 0 |
 | 2026-12-22 16:52 | 3146 | 3192 | 40 | 0 |
-| 2026-12-22 16:45 | 3146 | 3172 | 40 | 0 |
 | 2026-12-22 16:45 | 3146 | 3172 | 40 | 0 |
 
 ## Descobertas externas (WhatsApp, vídeos, artigos)

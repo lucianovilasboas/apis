@@ -1,20 +1,21 @@
 # Documentos & Produtividade
 
-128 APIs · atualizado em 22/12/2026 16:57
+130 APIs · atualizado em 25/12/2026 21:22
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
-| ⭐ | **Church Calendar** | Catholic liturgical calendar | livre | 100 | VERIFICADA | [abrir](http://calapi.inadiutorium.cz/) |
-| ⭐ | **Nager.Date** | Public holidays for more than 90 countries | livre | 95 | VERIFICADA | [abrir](https://date.nager.at) |
+| ⭐ | **Nager.Date** | Public holidays for more than 90 countries | livre | 100 | MUDOU | [abrir](https://date.nager.at) |
+| ⭐ | **Church Calendar** | Catholic liturgical calendar | livre | 95 | MUDOU | [abrir](http://calapi.inadiutorium.cz/) |
 |  | **HTML to PDF Converter** | This API allows users to convert any HTML source code into a downloadable PDF file. It is a free service that requires n… | desconhecida | 95 | VERIFICADA | [abrir](https://html2pdf.fly.dev/) |
 |  | **NID Application System** | The Bangladesh NID Application System API allows users to register for a national identity card, claim their accounts, a… | desconhecida | 100 | VERIFICADA | [abrir](https://services.nidw.gov.bd/nid-pub/) |
-|  | **US Holiday Reference** | US federal holidays, observances, and daylight saving dates as free JSON | livre | 94 | NOVA | [abrir](https://api.usefulgoodsco.com/) |
+|  | **US Holiday Reference** | US federal holidays, observances, and daylight saving dates as free JSON | livre | 95 | NOVA | [abrir](https://api.usefulgoodsco.com/) |
 |  | **Unix Converter API** | The Unix Converter API allows users to convert between various Unix time formats and human-readable date formats. It pro… | desconhecida | 95 | VERIFICADA | [abrir](https://unixonvert.api/v1/) |
 |  | **Chinese Holiday Calendar** | This API provides a comprehensive listing of public holidays in China for the year 2024. It includes the date, name of t… | desconhecida | 95 | VERIFICADA | [abrir](https://api.jiejiariapi.com/v1/holidays/2024) |
 |  | **CleverUtils** | Convert files between 200+ formats, free with no API key | livre | 90 | VERIFICADA | [abrir](https://cleverutils.com/api) |
 |  | **Mother's Day Calendar** | Mother's Day dates, country rules, sources and confidence as static JSON and CSV | livre | 95 | VERIFICADA | [abrir](https://mothersdaycalendar.com/en/api/) |
 |  | **flatmark** | Convert PDF, Word, PowerPoint, Excel and HTML documents to Markdown for RAG and agents | chave | – | SEM_CHECK | [abrir](https://flatmark.dev/docs) |
-|  | **MSP Software API** | A free, read-only JSON API exposing MSP Software’s listings, categories, vendors and search endpoints. Versioned at /api… | desconhecida | 95 | VERIFICADA | [abrir](https://mspsoftware.net/api) |
+|  | **Chronary** | Per-agent calendars with availability, optional double-booking checks, webhooks and iCal feeds | chave | http 200 | NOVA | [abrir](https://docs.chronary.ai) |
+|  | **MSP Software API** | A free, read-only JSON API exposing MSP Software’s listings, categories, vendors and search endpoints. Versioned at /api… | desconhecida | 94 | VERIFICADA | [abrir](https://mspsoftware.net/api) |
 |  | **Docsmith API** | Anonymous entry points for Docsmith: obtain a free API key, check an anonymous usage budget, and convert the first pages… | desconhecida | 85 | VERIFICADA | [abrir](https://103-82-194-130.nip.io/try/openapi.json) |
 |  | **PhantomJsCloud API** | PhantomJsCloud API offers a REST-like, JSON-based interface for web page rendering and automation. It allows you to subm… | desconhecida | 80 | VERIFICADA | [abrir](https://phantomjscloud.com/docs/) |
 |  | **SameDayDesk** | Read one public page as Markdown. Five free reads per IP per day | livre | http 200 | NOVA | [abrir](https://agents.samedaydesk.com/md/) |
@@ -22,8 +23,8 @@
 |  | **Unitly API** | A free, key-less unit conversion REST API plus an embeddable iframe widget. It returns CORS-enabled JSON for conversions… | desconhecida | 90 | VERIFICADA | [abrir](https://www.unitly.fyi/developers) |
 |  | **What's On Vegas API** | A public JSON feed of upcoming Las Vegas events and typical Strip hotel prices for event nights. The file is served as a… | desconhecida | 95 | VERIFICADA | [abrir](https://whatsonvegas.com/open-data/) |
 |  | **TodayTally** | Public holidays, prayer times, city time zones and gold, currency and fuel rates | chave | http 200 | VERIFICADA | [abrir](https://todaytally.com/api) |
+|  | **SFXMint API** | Free JSON API for thousands of CC0 sound effects. Search by keywords, event roles or sets and hotlink WAV/MP3 files dire… | desconhecida | 89 | MUDOU | [abrir](https://sfxmint.com/api/docs) |
 |  | **JIRA** | JIRA is a proprietary issue tracking product that allows bug tracking and agile project management | oauth | http 206 | VERIFICADA | [abrir](https://developer.atlassian.com/server/jira/platform/rest-apis/) |
-|  | **SFXMint API** | Free JSON API for thousands of CC0 sound effects. Search by keywords, event roles or sets and hotlink WAV/MP3 files dire… | desconhecida | 84 | VERIFICADA | [abrir](https://sfxmint.com/api/docs) |
 |  | **Kalenderblick** | Public holidays and school holidays for Germany, Austria and Switzerland as static JSON | livre | http 206 | VERIFICADA | [abrir](https://kalenderblick.de/api/) |
 |  | **EventCompletion** | Source-verified dates for sports events, festivals and French school holidays | livre | http 200 | VERIFICADA | [abrir](https://eventcompletion.com/agents) |
 |  | **AgentPay Doc Tools** | PDF to text, RSS/Atom/JSON feeds to JSON and sitemaps to URL lists, paid per call via x402 | livre | http 200 | VERIFICADA | [abrir](https://agentpay-tools.agentpay-apis.workers.dev) |
@@ -38,6 +39,7 @@
 |  | **KaijuConverter** | Convert 201+ file formats, OCR, PDF/A & exact KB compression | livre | http 200 | VERIFICADA | [abrir](https://kaijuconverter.com/api-docs) |
 |  | **DateClear** | Detect ambiguous numeric dates, list every reading and rewrite them unambiguously in any locale | livre | http 200 | NOVA | [abrir](https://dateclear.nuttakul-sv.workers.dev/) |
 |  | **CountdownsHQ** | Dates and timezone-correct countdowns for 150+ holidays and observances in 18 countries | livre | http 200 | VERIFICADA | [abrir](https://countdownshq.com/developers) |
+|  | **Rentley PDF** | PDF to Markdown, text or table rows from a link or file, with OCR for scanned pages | chave | – | SEM_CHECK | [abrir](https://rentleyai.com/pdf-to-text-api.html) |
 |  | **Zero Retention PDF** | Zero-retention HTML to PDF conversion | chave | – | SEM_CHECK | [abrir](https://xeropdf.com) |
 |  | **Webcite** | Parse documents to Markdown with OCR and verify claims against sources with citations | chave | http 200 | VERIFICADA | [abrir](https://webcite.co/api-docs) |
 |  | **TexToolsAI** | Convert Markdown to sanitized HTML | chave | http 206 | VERIFICADA | [abrir](https://texttoolsai.org) |

@@ -1,6 +1,6 @@
 # Social & Comunidades
 
-66 APIs · atualizado em 22/12/2026 16:57
+67 APIs · atualizado em 25/12/2026 21:22
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -9,6 +9,7 @@
 |  | **Product Hunt** | The best new products in tech | oauth | – | SEM_CHECK | [abrir](https://api.producthunt.com/v2/docs) |
 |  | **Lemmy** | Federated link aggregator and forum; read posts, comments and communities on any instance | livre | http 200 | VERIFICADA | [abrir](https://join-lemmy.org/api/main) |
 |  | **disdex** | Search public Discord servers by name, language, guild tag and size, with member history | livre | http 200 | VERIFICADA | [abrir](https://disdex.io/api) |
+|  | **Euler Stream** | TikTok LIVE chat, gifts and viewers in real time over WebSocket, plus user, video and comment data | chave | http 200 | NOVA | [abrir](https://www.eulerstream.com/docs) |
 |  | **Zernio** | Post to 11 social networks, answer DMs and comments, run ads on 12 networks and read analytics | chave | http 200 | NOVA | [abrir](https://docs.zernio.com) |
 |  | **Weir** | Public Reddit and X (Twitter) data: search, posts, comment threads, profiles and followers | chave | http 200 | VERIFICADA | [abrir](https://docs.weirapp.io) |
 |  | **TwitterAPIs** | Twitter / X data API: search, profiles, timelines, followers, DMs, write actions | chave | http 200 | VERIFICADA | [abrir](https://www.twitterapis.com/) |
@@ -22,7 +23,7 @@
 |  | **EGC Tracker** | Winning posts, hooks and team playbooks from tech company founders and employees on X | livre | – | SEM_CHECK | [abrir](https://egctracker.com/docs) |
 |  | **Doge-Meme** | Top meme posts from r/dogecoin which include 'Meme' flair | livre | – | SEM_CHECK | [abrir](https://api.doge-meme.lol/docs) |
 |  | **Bluesky** | Decentralized social networking via the AT protocol | livre | – | SEM_CHECK | [abrir](https://docs.bsky.app/) |
-|  | **Fuck Off as a Service** | Asks someone to fuck off | livre | – | SEM_CHECK | [abrir](https://www.foaas.com) |
+|  | **Fuck Off as a Service** | Asks someone to fuck off | livre | http 200 | VERIFICADA | [abrir](https://www.foaas.com) |
 |  | **XFlux** | Read X/Twitter profiles, search, timelines; account monitors with signed webhooks | chave | – | SEM_CHECK | [abrir](https://www.xfluxapi.com/docs/api) |
 |  | **xfetch** | Read API for X/Twitter search, profiles, tweets, and social graph | chave | – | SEM_CHECK | [abrir](https://xfetch.io) |
 |  | **UseNadia** | Schedule and publish posts to Instagram, Facebook, TikTok, YouTube, Pinterest, LinkedIn, X and more | chave | – | SEM_CHECK | [abrir](https://usenadia.com/docs/public-api/introduction) |

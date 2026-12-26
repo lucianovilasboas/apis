@@ -1,3 +1,166 @@
+{"id": 179, "slug": "geonet.shodan.io", "campo": "reliability", "valor_antigo": "10", "valor_novo": "23", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 178, "slug": "geonet.shodan.io", "campo": "health", "valor_antigo": "12", "valor_novo": "22", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 177, "slug": "beni.xo.je", "campo": "health", "valor_antigo": "92", "valor_novo": "87", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 176, "slug": "agent-gateway-kappa.vercel.app", "campo": "reliability", "valor_antigo": "67", "valor_novo": "53", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 175, "slug": "agent-gateway-kappa.vercel.app", "campo": "health", "valor_antigo": "65", "valor_novo": "54", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 174, "slug": "api.publibike.ch", "campo": "health", "valor_antigo": "90", "valor_novo": "95", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 173, "slug": "no.lavx.hu", "campo": "health", "valor_antigo": "95", "valor_novo": "90", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 172, "slug": "open-banking.io", "campo": "health", "valor_antigo": "90", "valor_novo": "95", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 171, "slug": "metrolisboa.pt", "campo": "health", "valor_antigo": "95", "valor_novo": "90", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 170, "slug": "cvedb.shodan.io", "campo": "reliability", "valor_antigo": "81", "valor_novo": "87", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 169, "slug": "cvedb.shodan.io", "campo": "health", "valor_antigo": "75", "valor_novo": "80", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 168, "slug": "acousticbrainz.org", "campo": "reliability", "valor_antigo": "37", "valor_novo": "30", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 167, "slug": "acousticbrainz.org", "campo": "health", "valor_antigo": "47", "valor_novo": "42", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 166, "slug": "sm.megafon.ru", "campo": "reliability", "valor_antigo": "77", "valor_novo": "93", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 165, "slug": "sm.megafon.ru", "campo": "health", "valor_antigo": "77", "valor_novo": "89", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 164, "slug": "riot-api-libraries.readthedocs.io", "campo": "health", "valor_antigo": "95", "valor_novo": "90", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 163, "slug": "nerfradar.com", "campo": "health", "valor_antigo": "90", "valor_novo": "95", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 162, "slug": "civicapi.org", "campo": "health", "valor_antigo": "95", "valor_novo": "90", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 161, "slug": "finedgeapi.com", "campo": "health", "valor_antigo": "95", "valor_novo": "90", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 160, "slug": "vogelwarte.ch", "campo": "health", "valor_antigo": "100", "valor_novo": "95", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 159, "slug": "opendatahub.readthedocs.io", "campo": "url", "valor_antigo": "https://opendatahub.readthedocs.io/en/latest/?ref=api-hub.pro", "valor_novo": "https://opendatahub.readthedocs.io/en/latest/", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 158, "slug": "itsupport.directory", "campo": "health", "valor_antigo": "90", "valor_novo": "95", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 157, "slug": "yomama-jokes.com", "campo": "url", "valor_antigo": "https://www.yomama-jokes.com/?ref=freepublicapis.com", "valor_novo": "https://www.yomama-jokes.com/", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 156, "slug": "runtimebuzz.com", "campo": "reliability", "valor_antigo": "87", "valor_novo": "100", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 155, "slug": "runtimebuzz.com", "campo": "health", "valor_antigo": "85", "valor_novo": "95", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 154, "slug": "api.datacircle.dev", "campo": "health", "valor_antigo": "85", "valor_novo": "90", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 153, "slug": "archive.org", "campo": "health", "valor_antigo": "85", "valor_novo": "80", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 152, "slug": "sfxmint.com", "campo": "health", "valor_antigo": "84", "valor_novo": "89", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 151, "slug": "api.mercadobitcoin.net", "campo": "reliability", "valor_antigo": "80", "valor_novo": "93", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 150, "slug": "api.mercadobitcoin.net", "campo": "health", "valor_antigo": "80", "valor_novo": "89", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 149, "slug": "trimwise.aatbit.com", "campo": "reliability", "valor_antigo": "13", "valor_novo": "0", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 148, "slug": "throwaway.cloud", "campo": "reliability", "valor_antigo": "100", "valor_novo": "91", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 147, "slug": "throwaway.cloud", "campo": "health", "valor_antigo": "85", "valor_novo": "78", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 146, "slug": "leakcheck.net", "campo": "health", "valor_antigo": "95", "valor_novo": "85", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 145, "slug": "receptapi.se", "campo": "reliability", "valor_antigo": "80", "valor_novo": "93", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 144, "slug": "receptapi.se", "campo": "health", "valor_antigo": "80", "valor_novo": "89", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 143, "slug": "argentinadatos.com", "campo": "health", "valor_antigo": "95", "valor_novo": "85", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 142, "slug": "agentaccess.lastminutedealshq.com", "campo": "url", "valor_antigo": "https://agentaccess.lastminutedealshq.com/docs?src=tangent-fpa", "valor_novo": "https://agentaccess.lastminutedealshq.com/docs", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 141, "slug": "api.bako.co", "campo": "health", "valor_antigo": "72", "valor_novo": "77", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 140, "slug": "settledate.dev", "campo": "reliability", "valor_antigo": "100", "valor_novo": "93", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 139, "slug": "settledate.dev", "campo": "health", "valor_antigo": "95", "valor_novo": "89", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 138, "slug": "sampleapis.com", "campo": "reliability", "valor_antigo": "50", "valor_novo": "63", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 137, "slug": "sampleapis.com", "campo": "health", "valor_antigo": "52", "valor_novo": "62", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 136, "slug": "hp-api.onrender.com", "campo": "reliability", "valor_antigo": "74", "valor_novo": "84", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 135, "slug": "hp-api.onrender.com", "campo": "health", "valor_antigo": "76", "valor_novo": "83", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 134, "slug": "esimtao.com", "campo": "health", "valor_antigo": "95", "valor_novo": "83", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 133, "slug": "autoscrape-api-seven.vercel.app", "campo": "reliability", "valor_antigo": "43", "valor_novo": "57", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 132, "slug": "autoscrape-api-seven.vercel.app", "campo": "health", "valor_antigo": "52", "valor_novo": "62", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 131, "slug": "inkspan.dev", "campo": "reliability", "valor_antigo": "93", "valor_novo": "80", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 130, "slug": "inkspan.dev", "campo": "health", "valor_antigo": "89", "valor_novo": "80", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 129, "slug": "renolabshq.com", "campo": "url", "valor_antigo": "https://renolabshq.com/vigil/api?utm_source=freepublicapis&utm_medium=directory&utm_campaign=vigil_data", "valor_novo": "https://renolabshq.com/vigil/api", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 128, "slug": "comparedge.com", "campo": "reliability", "valor_antigo": "60", "valor_novo": "47", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 127, "slug": "comparedge.com", "campo": "health", "valor_antigo": "65", "valor_novo": "55", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 126, "slug": "getdietly.com", "campo": "reliability", "valor_antigo": "35", "valor_novo": "20", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 125, "slug": "getdietly.com", "campo": "health", "valor_antigo": "46", "valor_novo": "35", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 124, "slug": "satgas.ai.id", "campo": "reliability", "valor_antigo": "13", "valor_novo": "3", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 123, "slug": "satgas.ai.id", "campo": "health", "valor_antigo": "24", "valor_novo": "17", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 122, "slug": "temp-mail.agency", "campo": "reliability", "valor_antigo": "61", "valor_novo": "52", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 121, "slug": "temp-mail.agency", "campo": "health", "valor_antigo": "60", "valor_novo": "54", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 120, "slug": "swissquote.com", "campo": "health", "valor_antigo": "95", "valor_novo": "100", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 119, "slug": "attackontitanapi.com", "campo": "reliability", "valor_antigo": "13", "valor_novo": "5", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 118, "slug": "attackontitanapi.com", "campo": "health", "valor_antigo": "30", "valor_novo": "23", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 117, "slug": "usgrowzones.com", "campo": "url", "valor_antigo": "https://usgrowzones.com/developers/?utm_source=freepublicapis&utm_medium=directory&utm_campaign=backlinks", "valor_novo": "https://usgrowzones.com/developers/", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 116, "slug": "aptologia.com", "campo": "health", "valor_antigo": "82", "valor_novo": "87", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 115, "slug": "horsetruth.com.au", "campo": "reliability", "valor_antigo": "36", "valor_novo": "19", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 114, "slug": "horsetruth.com.au", "campo": "health", "valor_antigo": "42", "valor_novo": "29", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 113, "slug": "piratefly.com", "campo": "url", "valor_antigo": "https://piratefly.com/api/?src=freepublicapis", "valor_novo": "https://piratefly.com/api/", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 112, "slug": "motivational-spark-api.vercel.app", "campo": "reliability", "valor_antigo": "33", "valor_novo": "49", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 111, "slug": "motivational-spark-api.vercel.app", "campo": "health", "valor_antigo": "44", "valor_novo": "57", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 110, "slug": "api.energy-charts.info", "campo": "reliability", "valor_antigo": "95", "valor_novo": "86", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 109, "slug": "api.energy-charts.info", "campo": "health", "valor_antigo": "91", "valor_novo": "85", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 108, "slug": "tempboxy.com", "campo": "reliability", "valor_antigo": "100", "valor_novo": "83", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 107, "slug": "tempboxy.com", "campo": "health", "valor_antigo": "90", "valor_novo": "77", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 106, "slug": "compoundmint.com", "campo": "reliability", "valor_antigo": "44", "valor_novo": "27", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 105, "slug": "compoundmint.com", "campo": "health", "valor_antigo": "53", "valor_novo": "40", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 104, "slug": "otherwise.wtf", "campo": "url", "valor_antigo": "https://otherwise.wtf/integrate?ref=thegrid", "valor_novo": "https://otherwise.wtf/integrate", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 103, "slug": "limitreset.net", "campo": "reliability", "valor_antigo": "100", "valor_novo": "90", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 102, "slug": "limitreset.net", "campo": "health", "valor_antigo": "95", "valor_novo": "87", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 101, "slug": "olegshulyakov.github.io", "campo": "health", "valor_antigo": "85", "valor_novo": "90", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 100, "slug": "olegshulyakov.github.io", "campo": "url", "valor_antigo": "https://olegshulyakov.github.io/psn-swagger/?utm_source=chatgpt.com#/Games/GetGame", "valor_novo": "https://olegshulyakov.github.io/psn-swagger/#/Games/GetGame", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 99, "slug": "copy.top", "campo": "health", "valor_antigo": "86", "valor_novo": "91", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 98, "slug": "tradesjobs.now", "campo": "health", "valor_antigo": "95", "valor_novo": "90", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 97, "slug": "company-signals.lastminutedeals.workers.dev", "campo": "url", "valor_antigo": "https://company-signals.lastminutedeals.workers.dev/?src=tangent-fpa", "valor_novo": "https://company-signals.lastminutedeals.workers.dev/", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 96, "slug": "api.nextbike.net", "campo": "reliability", "valor_antigo": "68", "valor_novo": "62", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 95, "slug": "newswithoutpictures.com", "campo": "health", "valor_antigo": "90", "valor_novo": "84", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 94, "slug": "theofficeapi.dev", "campo": "health", "valor_antigo": "90", "valor_novo": "84", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 93, "slug": "ai-visibility.lastminutedealshq.com", "campo": "url", "valor_antigo": "https://ai-visibility.lastminutedealshq.com/openapi.json?src=tangent-fpa", "valor_novo": "https://ai-visibility.lastminutedealshq.com/openapi.json", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 92, "slug": "aplicious.com", "campo": "reliability", "valor_antigo": "93", "valor_novo": "100", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 91, "slug": "aplicious.com", "campo": "health", "valor_antigo": "79", "valor_novo": "85", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 90, "slug": "docs.pokemontcg.io", "campo": "reliability", "valor_antigo": "37", "valor_novo": "30", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 89, "slug": "docs.pokemontcg.io", "campo": "health", "valor_antigo": "27", "valor_novo": "22", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 88, "slug": "bevwire.com", "campo": "reliability", "valor_antigo": "87", "valor_novo": "100", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 87, "slug": "bevwire.com", "campo": "health", "valor_antigo": "85", "valor_novo": "95", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 86, "slug": "sanchardb.pages.dev", "campo": "descricao", "valor_antigo": "Sanchar DB transforms the Firebase Realtime Database into a simple and accessible REST API. It allows users to read, write, check, and delete data through straightforward HTTP requests without requiring SDKs or authentication headers.", "valor_novo": "Sanchar DB transforms your Firebase Realtime Database into a straightforward REST API, allowing users to read, write, check, and delete data through simple HTTP requests. It eliminates the need for SDKs or authentication headers, providing a clean interface available via Cloudflare Workers.", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 85, "slug": "fxmacrodata.com", "campo": "health", "valor_antigo": "84", "valor_novo": "89", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 84, "slug": "boomlify.com", "campo": "health", "valor_antigo": "82", "valor_novo": "87", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 83, "slug": "data.gov.hk", "campo": "url", "valor_antigo": "https://data.gov.hk/en-data/dataset/hk-td-tis_21-etakmb", "valor_novo": "https://data.gov.hk/en-data/dataset/hk-afcd-afcdlist-red-tide-location", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 82, "slug": "data.gov.hk", "campo": "descricao", "valor_antigo": "This API provides real-time arrival data for Kowloon Motor Bus and Long Win Bus services. It includes routes, stops, and the estimated time of arrival (ETA) for bus services based on live data updates.", "valor_novo": "This API provides updated information on red tides sighted in Hong Kong waters, including species and location. It facilitates access to datasets for both commercial and non-commercial use, ensuring transparency and availability of essential environmental data.", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 81, "slug": "data.gov.hk", "campo": "categoria", "valor_antigo": "Transporte & Logística", "valor_novo": "Desenvolvimento & DevOps", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 80, "slug": "data.gov.hk", "campo": "nome", "valor_antigo": "Real Time Bus Data", "valor_novo": "Red Tide Information", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 79, "slug": "app.telegasend.ru", "campo": "reliability", "valor_antigo": "18", "valor_novo": "10", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 78, "slug": "app.telegasend.ru", "campo": "health", "valor_antigo": "29", "valor_novo": "22", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 77, "slug": "netbait.org", "campo": "health", "valor_antigo": "87", "valor_novo": "92", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 76, "slug": "glpcompare.co", "campo": "health", "valor_antigo": "90", "valor_novo": "95", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 75, "slug": "eightballapi.com", "campo": "reliability", "valor_antigo": "50", "valor_novo": "41", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 74, "slug": "eightballapi.com", "campo": "health", "valor_antigo": "57", "valor_novo": "51", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 73, "slug": "api.tasta.space", "campo": "url", "valor_antigo": "https://api.tasta.space/stickers", "valor_novo": "https://api.tasta.space/dig", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 72, "slug": "api.tasta.space", "campo": "descricao", "valor_antigo": "Generate pop‑art stickers (comic bursts, speech balloons, rubber stamps and retro dialogs) as SVG or PNG via simple GET endpoints. The image is returned directly, or format=json returns a description with stable links.", "valor_novo": "Returns the antipode for any latitude/longitude and related facts: where you'd emerge, whether it's land, sea or Antarctic ice, nearest shore, tunnel length, fall time, top speed, and an image. Responses are JSON (default) or plain text, and an SVG/PNG cross-section image is available.", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 71, "slug": "api.tasta.space", "campo": "categoria", "valor_antigo": "Imagens, Vídeo & Design", "valor_novo": "Clima & Meio Ambiente", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 70, "slug": "api.tasta.space", "campo": "nome", "valor_antigo": "Tasta Sticker Shop", "valor_novo": "Dig to Other Side", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 69, "slug": "weather.gov", "campo": "health", "valor_antigo": "95", "valor_novo": "90", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 68, "slug": "aviationweather.gov", "campo": "health", "valor_antigo": "82", "valor_novo": "87", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 67, "slug": "uuidtools.com", "campo": "reliability", "valor_antigo": "97", "valor_novo": "90", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 66, "slug": "uuidtools.com", "campo": "health", "valor_antigo": "87", "valor_novo": "82", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 65, "slug": "nopunt.com", "campo": "health", "valor_antigo": "95", "valor_novo": "89", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 64, "slug": "openaxia.com", "campo": "health", "valor_antigo": "81", "valor_novo": "76", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 63, "slug": "kavel.readthedocs.io", "campo": "health", "valor_antigo": "85", "valor_novo": "90", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 62, "slug": "securitystartups.com", "campo": "reliability", "valor_antigo": "99", "valor_novo": "94", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 61, "slug": "edmedprices.com", "campo": "auth_tipo", "valor_antigo": "desconhecida", "valor_novo": "livre", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 60, "slug": "edmedprices.com", "campo": "descricao", "valor_antigo": "A free, read-only API that returns dated US cash prices for erectile dysfunction medications from online clinics and pharmacies. It exposes endpoints for prices, sellers, and medications and publishes an OpenAPI schema and MCP server; no API key required.", "valor_novo": "US cash prices for erectile dysfunction (ED) medicines at online clinics and pharmacies, each dated", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 59, "slug": "edmedprices.com", "campo": "categoria", "valor_antigo": "Desenvolvimento & DevOps", "valor_novo": "Saúde & Bem-estar", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 58, "slug": "edmedprices.com", "campo": "nome", "valor_antigo": "EDmedPrices API", "valor_novo": "EDmedPrices", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 57, "slug": "yiminshuju.com", "campo": "health", "valor_antigo": "95", "valor_novo": "90", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 56, "slug": "datos.gob.es", "campo": "reliability", "valor_antigo": "100", "valor_novo": "91", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 55, "slug": "datos.gob.es", "campo": "health", "valor_antigo": "90", "valor_novo": "83", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 54, "slug": "data.gov.au", "campo": "reliability", "valor_antigo": "77", "valor_novo": "63", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 53, "slug": "data.gov.au", "campo": "health", "valor_antigo": "62", "valor_novo": "52", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 52, "slug": "mypincode.live", "campo": "reliability", "valor_antigo": "23", "valor_novo": "10", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 51, "slug": "mypincode.live", "campo": "health", "valor_antigo": "32", "valor_novo": "22", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 50, "slug": "zenlesscodes.com", "campo": "reliability", "valor_antigo": "0", "valor_novo": "100", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 49, "slug": "zenlesscodes.com", "campo": "health", "valor_antigo": "0", "valor_novo": "95", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 48, "slug": "unicum.gg", "campo": "health", "valor_antigo": "89", "valor_novo": "84", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 47, "slug": "rblxdb.com", "campo": "health", "valor_antigo": "95", "valor_novo": "90", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 46, "slug": "narwhalthepong.github.io", "campo": "health", "valor_antigo": "95", "valor_novo": "100", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 45, "slug": "memesio.com", "campo": "health", "valor_antigo": "90", "valor_novo": "95", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 44, "slug": "docs.stophy.dev", "campo": "health", "valor_antigo": "95", "valor_novo": "90", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 43, "slug": "color.serialif.com", "campo": "health", "valor_antigo": "95", "valor_novo": "90", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 42, "slug": "agify.io", "campo": "health", "valor_antigo": "95", "valor_novo": "90", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 41, "slug": "coinlore.com", "campo": "reliability", "valor_antigo": "0", "valor_novo": "100", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 40, "slug": "coinlore.com", "campo": "health", "valor_antigo": "0", "valor_novo": "95", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 39, "slug": "coingecko.com", "campo": "health", "valor_antigo": "57", "valor_novo": "62", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 38, "slug": "bitpont.com", "campo": "auth_tipo", "valor_antigo": "desconhecida", "valor_novo": "livre", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 37, "slug": "bitpont.com", "campo": "descricao", "valor_antigo": "Public DeFi market data API from Bitpont that exposes market catalogs, order books, charts and other read-only resources. Many public endpoints work without an API key and are CORS-enabled for browser use.", "valor_novo": "DeFi lending reserves, yield maturities and perpetual markets across blockchains", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 36, "slug": "bitpont.com", "campo": "nome", "valor_antigo": "Bitpont Market Data", "valor_novo": "Bitpont Public Market Data", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 35, "slug": "date.nager.at", "campo": "health", "valor_antigo": "95", "valor_novo": "100", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 34, "slug": "calapi.inadiutorium.cz", "campo": "health", "valor_antigo": "100", "valor_novo": "95", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 33, "slug": "peoplesearch.im", "campo": "health", "valor_antigo": "77", "valor_novo": "70", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 32, "slug": "gurbanisoul.com", "campo": "auth_tipo", "valor_antigo": "desconhecida", "valor_novo": "livre", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 31, "slug": "gurbanisoul.com", "campo": "descricao", "valor_antigo": "Provides the daily Hukamnama from Sri Harmandir Sahib (Amritsar) as JSON, with each line of the shabad in Gurmukhi served verbatim. The API is free to use with no key or account and offers endpoints for today, specific dates, and publication status.", "valor_novo": "Daily Hukamnama from Sri Harmandir Sahib, Amritsar: verbatim Gurmukhi, cited by Ang", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 30, "slug": "gurbanisoul.com", "campo": "categoria", "valor_antigo": "Desenvolvimento & DevOps", "valor_novo": "Ciência & Educação", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 29, "slug": "gurbanisoul.com", "campo": "nome", "valor_antigo": "Hukamnama API", "valor_novo": "Gurbani Soul Hukamnama", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 28, "slug": "openbookrank.com", "campo": "reliability", "valor_antigo": "87", "valor_novo": "73", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 27, "slug": "openbookrank.com", "campo": "health", "valor_antigo": "85", "valor_novo": "74", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 26, "slug": "paintcolorhq.com", "campo": "reliability", "valor_antigo": "0", "valor_novo": "100", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 25, "slug": "paintcolorhq.com", "campo": "health", "valor_antigo": "0", "valor_novo": "90", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 24, "slug": "api.artic.edu", "campo": "reliability", "valor_antigo": "78", "valor_novo": "88", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 23, "slug": "api.artic.edu", "campo": "health", "valor_antigo": "78", "valor_novo": "86", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 22, "slug": "api.mangadex.org", "campo": "health", "valor_antigo": "94", "valor_novo": "88", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 21, "slug": "receiptedit.com", "campo": "auth_tipo", "valor_antigo": "desconhecida", "valor_novo": "livre", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 20, "slug": "receiptedit.com", "campo": "url", "valor_antigo": "https://receiptedit.com/developers", "valor_novo": "https://receiptedit.com/developers/mcp", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 19, "slug": "receiptedit.com", "campo": "descricao", "valor_antigo": "Free public JSON API and embeddable calculator that returns U.S. state sales tax rates and guidance. Covers all 50 states with dated base rates, combined averages, grocery tax status and example cities, but does not provide address-level rates or calculate tax liability.", "valor_novo": "Create invoice, receipt and EU e-invoice PDFs, validate e-invoices and look up US sales tax by ZIP", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 18, "slug": "receiptedit.com", "campo": "categoria", "valor_antigo": "Finanças & Cripto", "valor_novo": "IA & LLM", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
+{"id": 17, "slug": "receiptedit.com", "campo": "nome", "valor_antigo": "ReceiptEdit Sales Tax", "valor_novo": "ReceiptEdit", "detectado_em": "2026-12-25T21:22:07-03:00", "tipo": "mudanca"}
 {"id": 16, "slug": "quickchart.io", "campo": "url", "valor_antigo": "https://quickchart.io/", "valor_novo": "https://quickchart.io/qr?text=teste", "detectado_em": "2026-12-21T09:49:50-03:00", "tipo": "mudanca"}
 {"id": 15, "slug": "quickchart.io", "campo": "descricao", "valor_antigo": "Generate chart and graph images", "valor_novo": "Gera QR code e gráficos (Chart.js) como imagem via URL, sem chave.", "detectado_em": "2026-12-21T09:49:50-03:00", "tipo": "mudanca"}
 {"id": 14, "slug": "quickchart.io", "campo": "categoria", "valor_antigo": "Desenvolvimento & DevOps", "valor_novo": "Imagens, Vídeo & Design", "detectado_em": "2026-12-21T09:49:50-03:00", "tipo": "mudanca"}

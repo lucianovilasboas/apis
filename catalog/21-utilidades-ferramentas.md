@@ -1,15 +1,15 @@
 # Utilidades & Ferramentas
 
-61 APIs · atualizado em 22/12/2026 16:57
+62 APIs · atualizado em 25/12/2026 21:22
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
-| ⭐ | **Dogs** | Based on the Stanford Dogs Dataset | livre | 95 | VERIFICADA | [abrir](https://dog.ceo/dog-api/) |
+| ⭐ | **Dogs** | Based on the Stanford Dogs Dataset | livre | 94 | VERIFICADA | [abrir](https://dog.ceo/dog-api/) |
 |  | **Deed** | Publish an HTML file or folder to a permanent public URL with one PUT, no account | livre | 95 | VERIFICADA | [abrir](https://deed.page/docs) |
 |  | **Cat Facts** | Daily cat facts | livre | 76 | VERIFICADA | [abrir](https://alexwohlbruck.github.io/cat-facts/) |
-|  | **RandomFox** | Random pictures of foxes | livre | 87 | VERIFICADA | [abrir](https://randomfox.ca/floof/) |
+|  | **RandomFox** | Random pictures of foxes | livre | 84 | VERIFICADA | [abrir](https://randomfox.ca/floof/) |
 |  | **Pet Import Guide** | Pet import rules for 350 routes, checked against official sources | livre | 95 | VERIFICADA | [abrir](https://petimportguide.com/api/) |
-|  | **xeno-canto** | Bird recordings | livre | 58 | INSTAVEL | [abrir](https://xeno-canto.org/explore/api) |
+|  | **xeno-canto** | Bird recordings | livre | 59 | INSTAVEL | [abrir](https://xeno-canto.org/explore/api) |
 |  | **Revdoku** | Cloud file storage, version history, sharing and incoming email attachments | chave | http 206 | VERIFICADA | [abrir](https://revdoku.com/api.md) |
 |  | **The Null Pointer** | No-bullshit file hosting and URL shortening service | livre | http 500 | INSTAVEL | [abrir](https://0x0.st) |
 |  | **HTTP Dog** | Dogs for every HTTP response status code | livre | http 200 | VERIFICADA | [abrir](https://http.dog/) |
@@ -18,6 +18,7 @@
 |  | **Storj** | Decentralized Open-Source Cloud Storage | chave | http 206 | VERIFICADA | [abrir](https://docs.storj.io/dcs/) |
 |  | **imagg.cc** | Image hosting with direct image links and a free API key | chave | http 200 | VERIFICADA | [abrir](https://imagg.cc/api/) |
 |  | **Dog Image** | AI-generated images of nearly 300 dog breeds in the same nine views, free previews without a key | chave | http 200 | NOVA | [abrir](https://dogimage.dev/docs) |
+|  | **Petlium** | Animal species, breeds, coat colors and scientific names in multiple languages | livre | – | SEM_CHECK | [abrir](https://petlium.dev/docs/api) |
 |  | **Shrtcode** | URl Shortener with multiple Domains | livre | – | SEM_CHECK | [abrir](https://shrtco.de/docs) |
 |  | **owo** | A simple link obfuscator/shortener | livre | – | SEM_CHECK | [abrir](https://owo.vc/) |
 |  | **Mgnet.me** | Torrent URL shorten API | livre | – | SEM_CHECK | [abrir](http://mgnet.me/api.html) |

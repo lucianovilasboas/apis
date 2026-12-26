@@ -1,6 +1,6 @@
 # 🏆 Destaques — top 150 APIs curadas
 
-> Curadoria automática por relevância ao perfil (Brasil, IA local, Home Assistant, finanças, hardware, IFMG, automação) + qualidade da telemetria. Atualizado em 22/12/2026 16:57.
+> Curadoria automática por relevância ao perfil (Brasil, IA local, Home Assistant, finanças, hardware, IFMG, automação) + qualidade da telemetria. Atualizado em 25/12/2026 21:22.
 
 | # | API | O que faz | Categoria | Auth | Saúde | Uso sugerido | Link |
 |---|-----|-----------|-----------|------|-------|--------------|------|
@@ -17,7 +17,7 @@
 | 11 | **CNPJ.ws** | Consulta de CNPJ com sócios, CNAE e situação cadastral, plano gratuito. | Governo & Dados Públicos | livre | http 200 | Validar fornecedor no cadastro de contrato sem depender do site da Receita. | [abrir](https://publica.cnpj.ws/cnpj/19131243000197) |
 | 12 | **Nominatim (OpenStreetMap)** | Geocodificação e geocodificação reversa mundial, 1 req/s, sem chave. | Mapas & Geolocalização | livre | http 200 | Mapa dos alunos por município de origem; geocodificar endereços de eventos. | [abrir](https://nominatim.openstreetmap.org) |
 | 13 | **OSRM — rotas OSM** | Rotas, distâncias e tempos de viagem sobre a malha OSM (perfil carro/bike/pé). | Mapas & Geolocalização | livre | http 200 | Calcular diárias e roteiro de viagem a serviço com distância oficial. | [abrir](https://router.project-osrm.org/route/v1/driving/-43.35,-20.65;-43.30,-20.70?overview=false) |
-| 14 | **Overpass API** | Consulta SQL-like sobre dados OSM: POIs, escolas, hospitais, comércio por raio. | Mapas & Geolocalização | livre | http 502 | Levantar comércio e serviços no entorno do campus para extensão e parcerias. | [abrir](https://overpass-api.de/api/status) |
+| 14 | **Overpass API** | Consulta SQL-like sobre dados OSM: POIs, escolas, hospitais, comércio por raio. | Mapas & Geolocalização | livre | http 200 | Levantar comércio e serviços no entorno do campus para extensão e parcerias. | [abrir](https://overpass-api.de/api/status) |
 | 15 | **ntfy — push notification** | Notificação push por HTTP POST em tópico; app Android/iOS, self-host possível. | Comunicação & Mensageria | livre | http 200 | Segundo canal de alerta (além do Telegram) para crons críticos, com retry próprio. | [abrir](https://ntfy.sh) |
 | 16 | **Ollama — API local** | API compatível com OpenAI para modelos locais (gera, embeddings, visão). | IA & LLM | livre | http 200 | Backend local de IA do homelab: resumos e classificação sem custo por token. | [abrir](http://localhost:11434/api/tags) |
 | 17 | **Home Assistant — REST API** | REST + WebSocket para estados, serviços, histórico e automações do HA. | IA & LLM | chave | http 200 | Já em uso: dashboards e alertas do mapa de rastreio puxam estado por aqui. | [abrir](https://developers.home-assistant.io/docs/api/rest/) |
@@ -31,7 +31,7 @@
 | 25 | **Open-Meteo (API)** | This API provides comprehensive weather data including current conditions, hourly forecasts, and daily summari… | Clima & Meio Ambiente | desconhecida | 95 | Clima sem chave, 16 dias + histórico; integração nativa no Home Assistant. | [abrir](https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&daily=weather_code,temperature_2m_max,temperature_2m_min,apparent_temperature_max,apparent_temperature_min,wind_speed_10m_max,sunrise,sunset,daylight_duration,sunshine_duration,uv_index_max,uv_index_clear_sky_max,rain_sum,showers_sum,snowfall_sum,precipitation_hours,precipitation_sum,precipitation_probability_max,wind_gusts_10m_max,wind_direction_10m_dominant,shortwave_radiation_sum,et0_fao_evapotranspiration&hourly=temperature_2m,relative_humidity_2m,dew_point_2m,apparent_temperature,precipitation_probability,precipitation,rain,showers,snowfall,snow_depth,vapour_pressure_deficit,et0_fao_evapotranspiration,visibility,evapotranspiration,cloud_cover_high,cloud_cover_mid,cloud_cover_low,cloud_cover,surface_pressure,pressure_msl,weather_code,wind_speed_10m,wind_speed_80m,wind_speed_120m,wind_speed_180m,wind_direction_10m,wind_direction_80m,wind_direction_120m,wind_direction_180m,wind_gusts_10m,temperature_80m,temperature_120m,temperature_180m,soil_temperature_0cm,soil_temperature_6cm,soil_temperature_18cm,soil_temperature_54cm,soil_moisture_0_to_1cm,soil_moisture_1_to_3cm,soil_moisture_3_to_9cm,soil_moisture_9_to_27cm,soil_moisture_27_to_81cm&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,wind_speed_10m,wind_direction_10m,wind_gusts_10m,precipitation,rain,showers,snowfall,weather_code,cloud_cover,pressure_msl,surface_pressure&timezone=auto) |
 | 26 | **IBGE — localidades e SIDRA** | Aggregate services of IBGE (Brazilian Institute of Geography and Statistics) | Dados Abertos & Analytics | livre | http 403 | Localidades e agregados SIDRA: população, PIB, censo por município. | [abrir](https://servicodados.ibge.gov.br/api/docs/) |
 | 27 | **ViaCEP** | Brazil RESTful zip codes API | Mapas & Geolocalização | livre | 90 | CEP → endereço, zero fricção, 15+ anos no ar. | [abrir](https://viacep.com.br) |
-| 28 | **OpenRouter** | Unified API for 300+ LLMs from OpenAI, Anthropic, Meta, Mistral and more, with a free tier | IA & LLM | chave | 100 | Gateway único para dezenas de LLMs, inclusive gratuitos. | [abrir](https://openrouter.ai/docs/quick-start) |
+| 28 | **OpenRouter** | Unified API for 300+ LLMs from OpenAI, Anthropic, Meta, Mistral and more, with a free tier | IA & LLM | chave | 97 | Gateway único para dezenas de LLMs, inclusive gratuitos. | [abrir](https://openrouter.ai/docs/quick-start) |
 | 29 | **AwesomeAPI — câmbio** | Portuguese free currency prices and conversion with no rate limits | Finanças & Cripto | livre | http 200 | Câmbio BRL em tempo real, sem chave; ideal para alerta cron→Telegram. | [abrir](https://docs.awesomeapi.com.br/api-de-moedas) |
 | 30 | **nRouter** | OpenAI-compatible LLM gateway with routing, per-key budgets and request audit records | IA & LLM | chave | http 200 | Gateway único para dezenas de LLMs, inclusive gratuitos. | [abrir](https://nrouter.ai/docs) |
 | 31 | **Hugging Face** | AI model hub with inference API for NLP, computer vision, and audio | IA & LLM | chave | 90 | Modelos, datasets e inference API — hub do IA local. | [abrir](https://huggingface.co) |
@@ -42,7 +42,7 @@
 | 36 | **weather-api** | A RESTful free API to check the weather | Clima & Meio Ambiente | livre | 95 | Repos, issues e releases; monitorar projetos que você usa. | [abrir](https://github.com/robertoduessmann/weather-api) |
 | 37 | **Open Library** | Books, book covers and related data | Ciência & Educação | livre | 82 | Livros, ISBN e capas; bom para acervo e referência bibliográfica. | [abrir](https://openlibrary.org/developers/api) |
 | 38 | **Telegram MTProto** | Read and write Telegram data | Comunicação & Mensageria | oauth | 25 | API de bots — canal de entrega dos seus crons. | [abrir](https://core.telegram.org/api#getting-started) |
-| 39 | **CoinGecko** | Cryptocurrency Price, Market, and Developer/Social Data | Finanças & Cripto | livre | 57 | Preços de cripto sem chave com limite generoso. | [abrir](http://www.coingecko.com/api) |
+| 39 | **CoinGecko** | Cryptocurrency Price, Market, and Developer/Social Data | Finanças & Cripto | livre | 62 | Preços de cripto sem chave com limite generoso. | [abrir](http://www.coingecko.com/api) |
 | 40 | **Nominatim** | Provides worldwide forward / reverse geocoding | Mapas & Geolocalização | livre | 94 | Geocodificação OSM — ver também a versão manual na lista. | [abrir](https://nominatim.org/release-docs/latest/api/Overview/) |
 | 41 | **wttr.in** | Weather in your terminal, supports JSON output | Clima & Meio Ambiente | livre | http 200 | Clima em texto puro no terminal; ótimo para MOTD e status de dashboard. | [abrir](https://wttr.in/:help) |
 | 42 | **StackExchange API** | Q&A forum for developers | Desenvolvimento & DevOps | oauth | http 200 | Perguntas/respostas técnicas para diagnóstico de erro em código. | [abrir](https://api.stackexchange.com/) |
@@ -66,81 +66,81 @@
 | 60 | **Pollinations AI** | Pollinations AI is an open-source platform providing simple text and image generation APIs without the need fo… | IA & LLM | desconhecida | 95 | IA local | [abrir](https://pollinations.ai/) |
 | 61 | **User Agent Lookup API** | This API allows users to parse and retrieve information about user agents for free. It has no limitations or r… | IA & LLM | desconhecida | 95 | IA local | [abrir](https://www.useragentlookup.com/) |
 | 62 | **Energy Radio Stations** | Provides various radio stations with different music genres and themes. | Música & Áudio | desconhecida | 95 | Home Assistant | [abrir](https://energy.ch/stations/energy-bern/playlist) |
-| 63 | **Energy-Charts API** | Provides access to energy data. Allows users to retrieve and analyze energy consumption information. | Desenvolvimento & DevOps | desconhecida | 91 | Home Assistant | [abrir](https://api.energy-charts.info/) |
-| 64 | **UniRate API** | API for currency conversion and exchange rates. It provides endpoints to convert currencies, list available cu… | Finanças & Cripto | desconhecida | 95 | Finanças pessoais, Documentos & PDF | [abrir](https://unirateapi.com/apidocs/) |
-| 65 | **Stitch AI Design** | Stitch is an API that generates user interfaces for mobile and web applications, streamlining the design proce… | IA & LLM | desconhecida | 95 | IA local | [abrir](https://stitch.withgoogle.com/) |
-| 66 | **SLA Uptime Calculator** | The SLA Uptime Calculator API provides calculations for expected downtime based on specified uptime percentage… | Desenvolvimento & DevOps | desconhecida | 95 | Automação & alerta, Infra & rede | [abrir](https://uptime.is/about#api) |
-| 67 | **AI Background Remover** | This API allows users to instantly remove backgrounds from images using advanced AI technology. The tool is de… | IA & LLM | desconhecida | 95 | IA local | [abrir](https://www.aibackgroundremover.site/) |
-| 68 | **Neugeborenen Vornamen Kanton St.Gallen** | Provides dataset of newborn first names in the Canton of St.Gallen since 1987, based on official registry data… | Governo & Dados Públicos | desconhecida | 95 | Automação & alerta, Dados abertos | [abrir](https://daten.sg.ch/explore/dataset/vornamen-der-neugeborenen-kanton-stgallen-seit-1987/api/?disjunctive.geschlecht&disjunctive.geschlecht_label&disjunctive.vorname) |
-| 69 | **Dymo API Introduction** | The Dymo API provides a comprehensive solution for businesses by integrating security, AI, marketing, and anal… | IA & LLM | desconhecida | 95 | IA local | [abrir](https://tpe.li/D-DMAPI) |
-| 70 | **Shodan InternetDB** | Open ports, hostnames, CPEs, tags and known vulnerabilities for an IP address | Segurança & Rede | livre | 95 | Infra & rede | [abrir](https://internetdb.shodan.io/docs) |
-| 71 | **IP Address Details** | Find geolocation with ip address | Segurança & Rede | livre | 95 | Infra & rede | [abrir](https://ipinfo.io/) |
-| 72 | **IPify** | A simple IP Address API | Segurança & Rede | livre | 95 | Infra & rede | [abrir](https://www.ipify.org/) |
-| 73 | **Dogs** | Based on the Stanford Dogs Dataset | Utilidades & Ferramentas | livre | 95 | Dados abertos | [abrir](https://dog.ceo/dog-api/) |
-| 74 | **Country** | Get your visitor's country from their IP | Mapas & Geolocalização | livre | 95 | Infra & rede | [abrir](http://country.is/) |
-| 75 | **Nobel Prize Open Data** | Open data about nobel prizes and events | Dados Abertos & Analytics | livre | 92 | Dados abertos | [abrir](https://www.nobelprize.org/about/developer-zone-2/) |
-| 76 | **geoPlugin** | IP geolocation and currency conversion | Mapas & Geolocalização | livre | 25 | Finanças pessoais, Infra & rede, Documentos & PDF | [abrir](https://www.geoplugin.com) |
+| 63 | **Stitch AI Design** | Stitch is an API that generates user interfaces for mobile and web applications, streamlining the design proce… | IA & LLM | desconhecida | 95 | IA local | [abrir](https://stitch.withgoogle.com/) |
+| 64 | **UniRate API** | API for currency conversion and exchange rates. It provides endpoints to convert currencies, list available cu… | Finanças & Cripto | desconhecida | 94 | Finanças pessoais, Documentos & PDF | [abrir](https://unirateapi.com/apidocs/) |
+| 65 | **SLA Uptime Calculator** | The SLA Uptime Calculator API provides calculations for expected downtime based on specified uptime percentage… | Desenvolvimento & DevOps | desconhecida | 95 | Automação & alerta, Infra & rede | [abrir](https://uptime.is/about#api) |
+| 66 | **Neugeborenen Vornamen Kanton St.Gallen** | Provides dataset of newborn first names in the Canton of St.Gallen since 1987, based on official registry data… | Governo & Dados Públicos | desconhecida | 95 | Automação & alerta, Dados abertos | [abrir](https://daten.sg.ch/explore/dataset/vornamen-der-neugeborenen-kanton-stgallen-seit-1987/api/?disjunctive.geschlecht&disjunctive.geschlecht_label&disjunctive.vorname) |
+| 67 | **Dymo API Introduction** | The Dymo API provides a comprehensive solution for businesses by integrating security, AI, marketing, and anal… | IA & LLM | desconhecida | 95 | IA local | [abrir](https://tpe.li/D-DMAPI) |
+| 68 | **AI Background Remover** | This API allows users to instantly remove backgrounds from images using advanced AI technology. The tool is de… | IA & LLM | desconhecida | 92 | IA local | [abrir](https://www.aibackgroundremover.site/) |
+| 69 | **Shodan InternetDB** | Open ports, hostnames, CPEs, tags and known vulnerabilities for an IP address | Segurança & Rede | livre | 95 | Infra & rede | [abrir](https://internetdb.shodan.io/docs) |
+| 70 | **IP Address Details** | Find geolocation with ip address | Segurança & Rede | livre | 95 | Infra & rede | [abrir](https://ipinfo.io/) |
+| 71 | **IPify** | A simple IP Address API | Segurança & Rede | livre | 95 | Infra & rede | [abrir](https://www.ipify.org/) |
+| 72 | **Dogs** | Based on the Stanford Dogs Dataset | Utilidades & Ferramentas | livre | 94 | Dados abertos | [abrir](https://dog.ceo/dog-api/) |
+| 73 | **Country** | Get your visitor's country from their IP | Mapas & Geolocalização | livre | 95 | Infra & rede | [abrir](http://country.is/) |
+| 74 | **Nobel Prize Open Data** | Open data about nobel prizes and events | Dados Abertos & Analytics | livre | 91 | Dados abertos | [abrir](https://www.nobelprize.org/about/developer-zone-2/) |
+| 75 | **geoPlugin** | IP geolocation and currency conversion | Mapas & Geolocalização | livre | 25 | Finanças pessoais, Infra & rede, Documentos & PDF | [abrir](https://www.geoplugin.com) |
+| 76 | **Forex Trading API** | The Forex Trading API allows users to access the foreign exchange market for trading currencies and precious m… | Finanças & Cripto | desconhecida | 100 | Finanças pessoais | [abrir](https://www.swissquote.com/en-ch/private/trade/products/forex) |
 | 77 | **Bored API** | Get random activities based on type, participants, price, and accessibility ranges. | Compras & Produtos | desconhecida | 100 | Finanças pessoais | [abrir](https://www.boredapi.com/api/) |
 | 78 | **Open Government, Singapore** | Singapore Government Open Data | Governo & Dados Públicos | livre | 90 | Dados abertos | [abrir](https://data.gov.sg/) |
 | 79 | **Exchange Rates API** | The Exchange Rates API is a developer-friendly data service providing official Reserve Bank of Australia (RBA)… | Finanças & Cripto | desconhecida | 95 | Finanças pessoais | [abrir](https://docs.exchangeratesapi.com.au/) |
-| 80 | **Forex Trading API** | The Forex Trading API allows users to access the foreign exchange market for trading currencies and precious m… | Finanças & Cripto | desconhecida | 95 | Finanças pessoais | [abrir](https://www.swissquote.com/en-ch/private/trade/products/forex) |
-| 81 | **Open Government, Spain** | Spain Government Open Data | Governo & Dados Públicos | livre | 90 | Dados abertos | [abrir](https://datos.gob.es/en) |
-| 82 | **Launch Library 2** | Spaceflight launches and events database | Ciência & Educação | livre | 89 | IFMG / educação | [abrir](https://thespacedevs.com/llapi) |
-| 83 | **Serialif Color** | Color conversion, complementary, grayscale and contrasted text | Desenvolvimento & DevOps | livre | 95 | Documentos & PDF | [abrir](https://color.serialif.com/) |
-| 84 | **Chinese Text Project** | Online open-access digital library for pre-modern Chinese texts | Ciência & Educação | livre | 90 | IFMG / educação | [abrir](https://ctext.org/tools/api) |
-| 85 | **Check e-mail or username for a data brea…** | LeakCheck is a service that enables users and companies to ascertain whether their credentials have been compr… | Mapas & Geolocalização | desconhecida | 95 | Automação & alerta | [abrir](https://wiki.leakcheck.io/en/api/public) |
-| 86 | **IP Geolocation API** | The IP2Location API provides a RESTful interface for determining the geographical location of users based on t… | Mapas & Geolocalização | desconhecida | 95 | Infra & rede | [abrir](https://www.ip2location.io/ip2location-documentation) |
-| 87 | **IP Data API** | ipapi.is provides a comprehensive API for obtaining detailed information on IP addresses, including geolocatio… | Desenvolvimento & DevOps | desconhecida | 95 | Infra & rede | [abrir](https://ipapi.is/) |
-| 88 | **IP Proxy Detection** | GetIPIntel.net provides a free API that detects proxy, VPN, and malicious IP addresses to prevent fraud and ab… | Esportes & Fitness | desconhecida | 95 | Infra & rede | [abrir](https://getipintel.net/free-proxy-vpn-tor-detection-api/) |
-| 89 | **Arul's IP API** | Get your IP Address using this API | Mapas & Geolocalização | desconhecida | 95 | Infra & rede | [abrir](https://aruljohn.com/api/) |
-| 90 | **City, New York Open Data** | New York (US) City Open Data | Governo & Dados Públicos | livre | 74 | Dados abertos | [abrir](https://opendata.cityofnewyork.us/) |
-| 91 | **Church Calendar** | Catholic liturgical calendar | Documentos & Produtividade | livre | 100 | qualidade da telemetria | [abrir](http://calapi.inadiutorium.cz/) |
-| 92 | **Unshorten.me API** | Provides an easy method to unshorten a wide range of shortened URLs with rate limit and authorization header… | Desenvolvimento & DevOps | desconhecida | 95 | Automação & alerta | [abrir](https://unshorten.me/api) |
-| 93 | **7Timer!** | Weather, especially for Astroweather | Clima & Meio Ambiente | livre | 95 | qualidade da telemetria | [abrir](http://www.7timer.info/doc.php?lang=en) |
-| 94 | **TVMaze** | TV Show Data | Imagens, Vídeo & Design | livre | 95 | qualidade da telemetria | [abrir](http://www.tvmaze.com/api) |
-| 95 | **SWAPI** | All the Star Wars data you've ever wanted | Imagens, Vídeo & Design | livre | 95 | qualidade da telemetria | [abrir](https://swapi.dev/) |
-| 96 | **Transport for Switzerland** | Swiss public transport API | Transporte & Logística | livre | 95 | qualidade da telemetria | [abrir](https://transport.opendata.ch/) |
-| 97 | **Yes No** | Generate yes or no randomly | Desenvolvimento & DevOps | livre | 95 | qualidade da telemetria | [abrir](https://yesno.wtf/api) |
-| 98 | **NHL Records and Stats** | NHL historical data and statistics | Esportes & Fitness | livre | 95 | qualidade da telemetria | [abrir](https://gitlab.com/dword4/nhlapi) |
-| 99 | **City Bikes** | City Bikes around the world | Esportes & Fitness | livre | 95 | qualidade da telemetria | [abrir](https://api.citybik.es/v2/) |
-| 100 | **World Bank** | World Data | Ciência & Educação | livre | 95 | qualidade da telemetria | [abrir](https://datahelpdesk.worldbank.org/knowledgebase/topics/125589) |
-| 101 | **USGS Earthquake Hazards Program** | Earthquakes data real-time | Ciência & Educação | livre | 95 | qualidade da telemetria | [abrir](https://earthquake.usgs.gov/fdsnws/event/1/) |
-| 102 | **Sunrise and Sunset** | Sunset and sunrise times for a given latitude and longitude | Ciência & Educação | livre | 95 | qualidade da telemetria | [abrir](https://sunrise-sunset.org/api) |
-| 103 | **Lorem Picsum** | Images from Unsplash | Imagens, Vídeo & Design | livre | 95 | qualidade da telemetria | [abrir](https://picsum.photos/) |
-| 104 | **kanye.rest** | REST API for random Kanye West quotes | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://kanye.rest) |
-| 105 | **Advice Slip** | Generate random advice slips | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](http://api.adviceslip.com/) |
-| 106 | **Evil Insult Generator** | Evil Insults | Desenvolvimento & DevOps | livre | 95 | qualidade da telemetria | [abrir](https://evilinsult.com/api) |
-| 107 | **Datamuse** | Word-finding query engine | Desenvolvimento & DevOps | livre | 95 | qualidade da telemetria | [abrir](https://www.datamuse.com/api/) |
-| 108 | **Openwhyd** | Download curated playlists of streaming tracks (YouTube, SoundCloud, etc...) | Música & Áudio | livre | 95 | qualidade da telemetria | [abrir](https://openwhyd.github.io/openwhyd/API) |
-| 109 | **Bandsintown** | Music Events | Música & Áudio | livre | 95 | qualidade da telemetria | [abrir](https://app.swaggerhub.com/apis/Bandsintown/PublicAPI/3.0.0) |
-| 110 | **Federal Register** | The Daily Journal of the United States Government | Governo & Dados Públicos | livre | 95 | qualidade da telemetria | [abrir](https://www.federalregister.gov/reader-aids/developer-resources/rest-api) |
-| 111 | **Zippopotam.us** | Get information about place such as country, city, state, etc | Mapas & Geolocalização | livre | 95 | qualidade da telemetria | [abrir](http://www.zippopotam.us) |
-| 112 | **REST Countries** | Get information about countries via a RESTful API | Mapas & Geolocalização | livre | 95 | qualidade da telemetria | [abrir](https://restcountries.com) |
-| 113 | **Postcodes.io** | Postcode lookup & Geolocation for the UK | Mapas & Geolocalização | livre | 95 | qualidade da telemetria | [abrir](https://postcodes.io) |
-| 114 | **Rick and Morty** | All the Rick and Morty information, including images | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://rickandmortyapi.com) |
-| 115 | **GamerPower** | Game Giveaways Tracker | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://www.gamerpower.com/api-read) |
-| 116 | **FreeToGame** | Free-To-Play Games Database | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://www.freetogame.com/api-doc) |
-| 117 | **Disney** | Information of Disney characters | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://disneyapi.dev) |
-| 118 | **Fruityvice** | Data about all kinds of fruit | Compras & Produtos | livre | 95 | qualidade da telemetria | [abrir](https://www.fruityvice.com) |
-| 119 | **Coffee** | Random pictures of coffee | Compras & Produtos | livre | 95 | qualidade da telemetria | [abrir](https://coffee.alexflipnote.dev/) |
-| 120 | **Random Useless Facts** | Get useless, but true facts | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://uselessfacts.jsph.pl/) |
-| 121 | **Imgflip** | Gets an array of popular memes | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://imgflip.com/api) |
-| 122 | **chucknorris.io** | JSON API for hand curated Chuck Norris jokes | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://api.chucknorris.io) |
-| 123 | **Free Dictionary** | Definitions, phonetics, pronunciations, parts of speech, examples, synonyms | Ciência & Educação | livre | 95 | qualidade da telemetria | [abrir](https://dictionaryapi.dev/) |
-| 124 | **Agify.io** | Estimates the age from a first name | Desenvolvimento & DevOps | livre | 95 | qualidade da telemetria | [abrir](https://agify.io) |
-| 125 | **Nager.Date** | Public holidays for more than 90 countries | Documentos & Produtividade | livre | 95 | qualidade da telemetria | [abrir](https://date.nager.at) |
-| 126 | **The Color API** | Convert and generate color schemes | Imagens, Vídeo & Design | livre | 95 | qualidade da telemetria | [abrir](https://www.thecolorapi.com) |
-| 127 | **FakeStoreAPI** | Fake store rest API for your e-commerce or shopping website prototype | Desenvolvimento & DevOps | livre | 94 | qualidade da telemetria | [abrir](https://fakestoreapi.com/) |
-| 128 | **OpenF1** | Real-time and historical Formula 1 data including laps, car telemetry and positions | Esportes & Fitness | livre | 94 | qualidade da telemetria | [abrir](https://openf1.org/) |
-| 129 | **Coinpaprika** | Cryptocurrencies prices, volume and more | Finanças & Cripto | livre | 94 | qualidade da telemetria | [abrir](https://api.coinpaprika.com) |
-| 130 | **STAPI** | Information on all things Star Trek | Imagens, Vídeo & Design | livre | 95 | qualidade da telemetria | [abrir](http://stapi.co) |
+| 80 | **Launch Library 2** | Spaceflight launches and events database | Ciência & Educação | livre | 88 | IFMG / educação | [abrir](https://thespacedevs.com/llapi) |
+| 81 | **Open Government, Spain** | Spain Government Open Data | Governo & Dados Públicos | livre | 83 | Dados abertos | [abrir](https://datos.gob.es/en) |
+| 82 | **Chinese Text Project** | Online open-access digital library for pre-modern Chinese texts | Ciência & Educação | livre | 90 | IFMG / educação | [abrir](https://ctext.org/tools/api) |
+| 83 | **Check e-mail or username for a data brea…** | LeakCheck is a service that enables users and companies to ascertain whether their credentials have been compr… | Mapas & Geolocalização | desconhecida | 95 | Automação & alerta | [abrir](https://wiki.leakcheck.io/en/api/public) |
+| 84 | **IP Geolocation API** | The IP2Location API provides a RESTful interface for determining the geographical location of users based on t… | Mapas & Geolocalização | desconhecida | 95 | Infra & rede | [abrir](https://www.ip2location.io/ip2location-documentation) |
+| 85 | **IP Data API** | ipapi.is provides a comprehensive API for obtaining detailed information on IP addresses, including geolocatio… | Desenvolvimento & DevOps | desconhecida | 95 | Infra & rede | [abrir](https://ipapi.is/) |
+| 86 | **Serialif Color** | Color conversion, complementary, grayscale and contrasted text | Desenvolvimento & DevOps | livre | 90 | Documentos & PDF | [abrir](https://color.serialif.com/) |
+| 87 | **IP Proxy Detection** | GetIPIntel.net provides a free API that detects proxy, VPN, and malicious IP addresses to prevent fraud and ab… | Esportes & Fitness | desconhecida | 95 | Infra & rede | [abrir](https://getipintel.net/free-proxy-vpn-tor-detection-api/) |
+| 88 | **Arul's IP API** | Get your IP Address using this API | Mapas & Geolocalização | desconhecida | 95 | Infra & rede | [abrir](https://aruljohn.com/api/) |
+| 89 | **City, New York Open Data** | New York (US) City Open Data | Governo & Dados Públicos | livre | 74 | Dados abertos | [abrir](https://opendata.cityofnewyork.us/) |
+| 90 | **Nager.Date** | Public holidays for more than 90 countries | Documentos & Produtividade | livre | 100 | qualidade da telemetria | [abrir](https://date.nager.at) |
+| 91 | **Unshorten.me API** | Provides an easy method to unshorten a wide range of shortened URLs with rate limit and authorization header… | Desenvolvimento & DevOps | desconhecida | 95 | Automação & alerta | [abrir](https://unshorten.me/api) |
+| 92 | **7Timer!** | Weather, especially for Astroweather | Clima & Meio Ambiente | livre | 95 | qualidade da telemetria | [abrir](http://www.7timer.info/doc.php?lang=en) |
+| 93 | **TVMaze** | TV Show Data | Imagens, Vídeo & Design | livre | 95 | qualidade da telemetria | [abrir](http://www.tvmaze.com/api) |
+| 94 | **Transport for Switzerland** | Swiss public transport API | Transporte & Logística | livre | 95 | qualidade da telemetria | [abrir](https://transport.opendata.ch/) |
+| 95 | **Yes No** | Generate yes or no randomly | Desenvolvimento & DevOps | livre | 95 | qualidade da telemetria | [abrir](https://yesno.wtf/api) |
+| 96 | **OpenF1** | Real-time and historical Formula 1 data including laps, car telemetry and positions | Esportes & Fitness | livre | 95 | qualidade da telemetria | [abrir](https://openf1.org/) |
+| 97 | **NHL Records and Stats** | NHL historical data and statistics | Esportes & Fitness | livre | 95 | qualidade da telemetria | [abrir](https://gitlab.com/dword4/nhlapi) |
+| 98 | **City Bikes** | City Bikes around the world | Esportes & Fitness | livre | 95 | qualidade da telemetria | [abrir](https://api.citybik.es/v2/) |
+| 99 | **World Bank** | World Data | Ciência & Educação | livre | 95 | qualidade da telemetria | [abrir](https://datahelpdesk.worldbank.org/knowledgebase/topics/125589) |
+| 100 | **USGS Earthquake Hazards Program** | Earthquakes data real-time | Ciência & Educação | livre | 95 | qualidade da telemetria | [abrir](https://earthquake.usgs.gov/fdsnws/event/1/) |
+| 101 | **Sunrise and Sunset** | Sunset and sunrise times for a given latitude and longitude | Ciência & Educação | livre | 95 | qualidade da telemetria | [abrir](https://sunrise-sunset.org/api) |
+| 102 | **Lorem Picsum** | Images from Unsplash | Imagens, Vídeo & Design | livre | 95 | qualidade da telemetria | [abrir](https://picsum.photos/) |
+| 103 | **kanye.rest** | REST API for random Kanye West quotes | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://kanye.rest) |
+| 104 | **Advice Slip** | Generate random advice slips | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](http://api.adviceslip.com/) |
+| 105 | **Evil Insult Generator** | Evil Insults | Desenvolvimento & DevOps | livre | 95 | qualidade da telemetria | [abrir](https://evilinsult.com/api) |
+| 106 | **Datamuse** | Word-finding query engine | Desenvolvimento & DevOps | livre | 95 | qualidade da telemetria | [abrir](https://www.datamuse.com/api/) |
+| 107 | **Openwhyd** | Download curated playlists of streaming tracks (YouTube, SoundCloud, etc...) | Música & Áudio | livre | 95 | qualidade da telemetria | [abrir](https://openwhyd.github.io/openwhyd/API) |
+| 108 | **Bandsintown** | Music Events | Música & Áudio | livre | 95 | qualidade da telemetria | [abrir](https://app.swaggerhub.com/apis/Bandsintown/PublicAPI/3.0.0) |
+| 109 | **Federal Register** | The Daily Journal of the United States Government | Governo & Dados Públicos | livre | 95 | qualidade da telemetria | [abrir](https://www.federalregister.gov/reader-aids/developer-resources/rest-api) |
+| 110 | **Zippopotam.us** | Get information about place such as country, city, state, etc | Mapas & Geolocalização | livre | 95 | qualidade da telemetria | [abrir](http://www.zippopotam.us) |
+| 111 | **Postcodes.io** | Postcode lookup & Geolocation for the UK | Mapas & Geolocalização | livre | 95 | qualidade da telemetria | [abrir](https://postcodes.io) |
+| 112 | **Rick and Morty** | All the Rick and Morty information, including images | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://rickandmortyapi.com) |
+| 113 | **GamerPower** | Game Giveaways Tracker | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://www.gamerpower.com/api-read) |
+| 114 | **FreeToGame** | Free-To-Play Games Database | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://www.freetogame.com/api-doc) |
+| 115 | **Disney** | Information of Disney characters | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://disneyapi.dev) |
+| 116 | **Fruityvice** | Data about all kinds of fruit | Compras & Produtos | livre | 95 | qualidade da telemetria | [abrir](https://www.fruityvice.com) |
+| 117 | **Coffee** | Random pictures of coffee | Compras & Produtos | livre | 95 | qualidade da telemetria | [abrir](https://coffee.alexflipnote.dev/) |
+| 118 | **Random Useless Facts** | Get useless, but true facts | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://uselessfacts.jsph.pl/) |
+| 119 | **chucknorris.io** | JSON API for hand curated Chuck Norris jokes | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://api.chucknorris.io) |
+| 120 | **Free Dictionary** | Definitions, phonetics, pronunciations, parts of speech, examples, synonyms | Ciência & Educação | livre | 95 | qualidade da telemetria | [abrir](https://dictionaryapi.dev/) |
+| 121 | **Church Calendar** | Catholic liturgical calendar | Documentos & Produtividade | livre | 95 | qualidade da telemetria | [abrir](http://calapi.inadiutorium.cz/) |
+| 122 | **The Color API** | Convert and generate color schemes | Imagens, Vídeo & Design | livre | 95 | qualidade da telemetria | [abrir](https://www.thecolorapi.com) |
+| 123 | **FakeStoreAPI** | Fake store rest API for your e-commerce or shopping website prototype | Desenvolvimento & DevOps | livre | 94 | qualidade da telemetria | [abrir](https://fakestoreapi.com/) |
+| 124 | **REST Countries** | Get information about countries via a RESTful API | Mapas & Geolocalização | livre | 94 | qualidade da telemetria | [abrir](https://restcountries.com) |
+| 125 | **Coinpaprika** | Cryptocurrencies prices, volume and more | Finanças & Cripto | livre | 94 | qualidade da telemetria | [abrir](https://api.coinpaprika.com) |
+| 126 | **STAPI** | Information on all things Star Trek | Imagens, Vídeo & Design | livre | 95 | qualidade da telemetria | [abrir](http://stapi.co) |
+| 127 | **restful-api** | Fake REST API for testing and prototyping with CRUD endpoints | Desenvolvimento & DevOps | livre | 95 | qualidade da telemetria | [abrir](https://restful-api.dev) |
+| 128 | **Tempmail API** | The Tempmail API provides users with disposable email addresses that can be used for temporary registrations o… | Comunicação & Mensageria | desconhecida | 92 | Automação & alerta | [abrir](https://api.tempmail.lol/v2/) |
+| 129 | **SWAPI** | All the Star Wars data you've ever wanted | Imagens, Vídeo & Design | livre | 92 | qualidade da telemetria | [abrir](https://swapi.dev/) |
+| 130 | **Imgflip** | Gets an array of popular memes | Jogos & Cultura Pop | livre | 92 | qualidade da telemetria | [abrir](https://imgflip.com/api) |
 | 131 | **Scryfall** | Magic: The Gathering database | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://scryfall.com/docs/api) |
 | 132 | **Open Topo Data** | Elevation and ocean depth for a latitude and longitude | Mapas & Geolocalização | livre | 95 | qualidade da telemetria | [abrir](https://www.opentopodata.org) |
-| 133 | **Tempmail API** | The Tempmail API provides users with disposable email addresses that can be used for temporary registrations o… | Comunicação & Mensageria | desconhecida | 91 | Automação & alerta | [abrir](https://api.tempmail.lol/v2/) |
-| 134 | **Quotes on Design** | Inspirational Quotes | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://quotesondesign.com/api/) |
-| 135 | **Ziptastic** | Get the country, state, and city of any US zip-code | Mapas & Geolocalização | livre | 95 | qualidade da telemetria | [abrir](https://ziptasticapi.com/) |
-| 136 | **VATComply.com** | Exchange rates, geolocation and VAT number validation | Finanças & Cripto | livre | 94 | qualidade da telemetria | [abrir](https://www.vatcomply.com/documentation) |
-| 137 | **adresse.data.gouv.fr** | Address database of France, geocoding and reverse | Mapas & Geolocalização | livre | 95 | qualidade da telemetria | [abrir](https://adresse.data.gouv.fr) |
+| 133 | **Quotes on Design** | Inspirational Quotes | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://quotesondesign.com/api/) |
+| 134 | **Ziptastic** | Get the country, state, and city of any US zip-code | Mapas & Geolocalização | livre | 95 | qualidade da telemetria | [abrir](https://ziptasticapi.com/) |
+| 135 | **VATComply.com** | Exchange rates, geolocation and VAT number validation | Finanças & Cripto | livre | 94 | qualidade da telemetria | [abrir](https://www.vatcomply.com/documentation) |
+| 136 | **adresse.data.gouv.fr** | Address database of France, geocoding and reverse | Mapas & Geolocalização | livre | 95 | qualidade da telemetria | [abrir](https://adresse.data.gouv.fr) |
+| 137 | **Bacon Ipsum** | A Meatier Lorem Ipsum Generator | Desenvolvimento & DevOps | livre | 95 | qualidade da telemetria | [abrir](https://baconipsum.com/json-api/) |
 | 138 | **An API of Ice And Fire** | Game Of Thrones API | Imagens, Vídeo & Design | livre | 95 | qualidade da telemetria | [abrir](https://anapioficeandfire.com/) |
 | 139 | **xkcd** | Retrieve xkcd comics as JSON | Jogos & Cultura Pop | livre | 95 | qualidade da telemetria | [abrir](https://xkcd.com/json.html) |
 | 140 | **Colorado Information Marketplace** | Colorado State Government Open Data | Governo & Dados Públicos | livre | 82 | Dados abertos | [abrir](https://data.colorado.gov/) |
@@ -151,8 +151,8 @@
 | 145 | **Dungeons and Dragons** | Reference for 5th edition spells, classes, monsters, and more | Jogos & Cultura Pop | livre | 90 | qualidade da telemetria | [abrir](https://www.dnd5eapi.co/docs/) |
 | 146 | **Open Brewery DB** | Breweries, Cideries and Craft Beer Bottle Shops | Compras & Produtos | livre | 90 | qualidade da telemetria | [abrir](https://www.openbrewerydb.org) |
 | 147 | **Arbeitnow** | API for Job board aggregator in Europe / Remote | Trabalho & Carreira | livre | 90 | qualidade da telemetria | [abrir](https://documenter.getpostman.com/view/18545278/UVJbJdKh) |
-| 148 | **Phishin** | A web-based archive of legal live audio recordings of the improvisational rock band Phish | Música & Áudio | chave | 95 | qualidade da telemetria | [abrir](https://phish.in/api-docs) |
-| 149 | **TheMealDB** | Meal Recipes | Compras & Produtos | chave | 95 | qualidade da telemetria | [abrir](https://www.themealdb.com/api.php) |
-| 150 | **TheCocktailDB** | Cocktail Recipes | Compras & Produtos | chave | 95 | qualidade da telemetria | [abrir](https://www.thecocktaildb.com/api.php) |
+| 148 | **TheMealDB** | Meal Recipes | Compras & Produtos | chave | 95 | qualidade da telemetria | [abrir](https://www.themealdb.com/api.php) |
+| 149 | **TheCocktailDB** | Cocktail Recipes | Compras & Produtos | chave | 95 | qualidade da telemetria | [abrir](https://www.thecocktaildb.com/api.php) |
+| 150 | **Makeup** | Makeup Information | Saúde & Bem-estar | livre | 90 | qualidade da telemetria | [abrir](http://makeup-api.herokuapp.com/) |
 
 > Flag de cada API: ver `README.md`. Histórico de mudanças: `data/historico.jsonl`.

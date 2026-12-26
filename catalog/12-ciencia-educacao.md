@@ -1,12 +1,12 @@
 # Ciência & Educação
 
-123 APIs · atualizado em 22/12/2026 16:57
+127 APIs · atualizado em 25/12/2026 21:22
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
-| ⭐ | **Launch Library 2** | Spaceflight launches and events database | livre | 89 | VERIFICADA | [abrir](https://thespacedevs.com/llapi) |
-| ⭐ | **Chinese Text Project** | Online open-access digital library for pre-modern Chinese texts | livre | 90 | VERIFICADA | [abrir](https://ctext.org/tools/api) |
 | ⭐ | **Open Library** | Books, book covers and related data | livre | 82 | VERIFICADA | [abrir](https://openlibrary.org/developers/api) |
+| ⭐ | **Launch Library 2** | Spaceflight launches and events database | livre | 88 | VERIFICADA | [abrir](https://thespacedevs.com/llapi) |
+| ⭐ | **Chinese Text Project** | Online open-access digital library for pre-modern Chinese texts | livre | 90 | VERIFICADA | [abrir](https://ctext.org/tools/api) |
 | ⭐ | **World Bank** | World Data | livre | 95 | VERIFICADA | [abrir](https://datahelpdesk.worldbank.org/knowledgebase/topics/125589) |
 | ⭐ | **USGS Earthquake Hazards Program** | Earthquakes data real-time | livre | 95 | VERIFICADA | [abrir](https://earthquake.usgs.gov/fdsnws/event/1/) |
 | ⭐ | **Sunrise and Sunset** | Sunset and sunrise times for a given latitude and longitude | livre | 95 | VERIFICADA | [abrir](https://sunrise-sunset.org/api) |
@@ -14,30 +14,34 @@
 | ⭐ | **Crossref** | The Crossref REST API allows users to search and retrieve metadata for scholarly works, including DOIs, ISSNs, and funde… | desconhecida | 95 | VERIFICADA | [abrir](http://api.crossref.org/swagger-ui/index.html) |
 | ⭐ | **NASA InSight** | Mars weather data from InSight lander | chave | 85 | VERIFICADA | [abrir](https://api.nasa.gov/) |
 | ⭐ | **arXiv** | Curated research-sharing platform: physics, mathematics, quantitative finance, and economics | livre | http 200 | VERIFICADA | [abrir](https://info.arxiv.org/help/api/user-manual.html) |
+|  | **AuroraOval** | Live NOAA SWPC solar wind, Kp index and aurora cloud-cover forecasts for 500+ viewing hubs | livre | http 200 | NOVA | [abrir](https://auroraoval.com/docs) |
 |  | **Sovereign Logos** | Septuagint, KJV with Apocrypha, Geneva and WEB Bible text with citation links | livre | 90 | VERIFICADA | [abrir](https://sovereignlogos.com/developers) |
 |  | **TLE** | Satellite information | livre | 89 | VERIFICADA | [abrir](https://tle.ivanstanojevic.me/#/docs) |
 |  | **AU Business Days** | JSON endpoints for Australian statewide public holidays, business-day calculations, school terms, BAS due dates and ABN… | desconhecida | 95 | VERIFICADA | [abrir](https://au-holiday-api.pages.dev/) |
 |  | **isEven (humor)** | Check if a number is even | livre | 90 | VERIFICADA | [abrir](https://isevenapi.xyz/) |
-|  | **Cazimi** | Planetary retrograde stations, shadows and cazimi to the minute (JPL DE421) | livre | 95 | VERIFICADA | [abrir](https://cazimi.live/methodology#api) |
+|  | **Prop Firm Payout Data** | This API provides a public JSON dataset comparing modeled payout schedules for prop-firm trading profiles. It includes f… | desconhecida | 90 | NOVA | [abrir](https://edge.mypropguard.io/fast-payout-prop-firms) |
+|  | **Cazimi** | Planetary retrograde stations, shadows and cazimi to the minute (JPL DE421) | livre | 94 | VERIFICADA | [abrir](https://cazimi.live/methodology#api) |
 |  | **College ROI API** | This API provides free, keyless access to valuable data regarding the return on investment (ROI) for U.S. colleges and v… | desconhecida | 95 | VERIFICADA | [abrir](https://le-teen.com/api) |
 |  | **Wadifa Info API** | Public JSON API for Moroccan public-sector jobs, salaries and holidays. Endpoints return recruitment exams, civil-servic… | desconhecida | 95 | VERIFICADA | [abrir](https://www.wadifa-info.com/en/api) |
 |  | **Extinct Animals API** | This API provides information about animals that became extinct in the last 11,650 years, known as the Holocene extincti… | desconhecida | 95 | VERIFICADA | [abrir](https://cheba-apis.vercel.app/) |
 |  | **Kanji Data API** | This API provides JSON endpoints for accessing an extensive kanji dictionary with information on over 13,000 kanji. User… | desconhecida | 95 | VERIFICADA | [abrir](https://kanjiapi.dev/) |
 |  | **Math Function Parser** | This API provides functionalities to parse and resolve mathematical expressions. It includes endpoints to tokenize expre… | desconhecida | 95 | VERIFICADA | [abrir](https://math.oglimmer.com/swagger/ui) |
 |  | **Alan Perlis Quotes** | This API provides random epigrams by Alan Perlis, a notable figure in computer science. Users can programmatically acces… | desconhecida | 95 | VERIFICADA | [abrir](https://perl.is/) |
-|  | **Open Notify** | ISS astronauts, current location, etc | livre | 72 | VERIFICADA | [abrir](http://open-notify.org/Open-Notify-API/) |
 |  | **Solar System OpenData** | Data and facts on solar system bodies and planets | livre | http 200 | VERIFICADA | [abrir](https://api.le-systeme-solaire.net) |
 |  | **Readark** | Dark romance books with spice and darkness ratings, subgenres, tropes and authors | livre | 95 | VERIFICADA | [abrir](https://readark.app/developers/) |
-|  | **Free Dictionary API** | The Free Dictionary API provides access to dictionary data sourced from Wiktionary. It allows users to retrieve definiti… | desconhecida | 90 | VERIFICADA | [abrir](https://freedictionaryapi.com) |
+|  | **Open Notify** | ISS astronauts, current location, etc | livre | 70 | VERIFICADA | [abrir](http://open-notify.org/Open-Notify-API/) |
 |  | **MastersIndex API** | A public JSON API exposing MastersIndex’s global higher-education program and university records, including metadata and… | desconhecida | 80 | VERIFICADA | [abrir](https://mastersindex.com/api/v1/programs) |
+|  | **Free Dictionary API** | The Free Dictionary API provides access to dictionary data sourced from Wiktionary. It allows users to retrieve definiti… | desconhecida | 87 | VERIFICADA | [abrir](https://freedictionaryapi.com) |
 |  | **Gutendex** | Web-API for fetching data from Project Gutenberg Books Library | livre | 25 | SEM_CHECK | [abrir](https://gutendex.com/) |
+|  | **Gurbani Soul Hukamnama** | Daily Hukamnama from Sri Harmandir Sahib, Amritsar: verbatim Gurmukhi, cited by Ang | livre | 84 | MUDOU | [abrir](https://gurbanisoul.com/en/developers) |
 |  | **Toolalize** | Unit and live currency conversion with NIST SI factors, no key needed | livre | – | SEM_CHECK | [abrir](https://toolalize.com/openapi.json) |
-|  | **BookRank** | Book rankings from open reader ratings: books, series, reading orders and authors | livre | 85 | VERIFICADA | [abrir](https://openbookrank.com/en/open-data) |
 |  | **Astroletra** | Moon phase and sign, aspects, retrogrades and next lunation by time zone | livre | 57 | INSTAVEL | [abrir](https://astroletra.com/datos/api/) |
-|  | **Free Dictionary API** | Lookup English words for definitions, translations, word lists and a word-of-the-day. Responses are JSON, served over HT… | desconhecida | 90 | VERIFICADA | [abrir](https://api.suvankar.cc/docs/dictionary) |
+|  | **BookRank** | Book rankings from open reader ratings: books, series, reading orders and authors | livre | 74 | MUDOU | [abrir](https://openbookrank.com/en/open-data) |
+|  | **Free Dictionary API** | Lookup English words for definitions, translations, word lists and a word-of-the-day. Responses are JSON, served over HT… | desconhecida | 89 | VERIFICADA | [abrir](https://api.suvankar.cc/docs/dictionary) |
 |  | **Semantic Scholar** | Academic search engine for papers, authors, and citations | livre | http 200 | VERIFICADA | [abrir](https://api.semanticscholar.org/) |
+|  | **Shelf Book API** | Shelf Book API provides a searchable catalogue of books, authors, and series in 33 languages. Its JSON endpoints include… | desconhecida | 89 | VERIFICADA | [abrir](https://shlf.bid/api) |
 |  | **Chinese Character Web** | Chinese character definitions and pronunciations | livre | 25 | SEM_CHECK | [abrir](http://ccdb.hemiola.com/) |
-|  | **FXMacroData API** | FXMacroData delivers real-time and historical macroeconomic releases, FX reference rates, forecasts and market context t… | desconhecida | 84 | VERIFICADA | [abrir](https://fxmacrodata.com/documentation) |
+|  | **FXMacroData API** | FXMacroData delivers real-time and historical macroeconomic releases, FX reference rates, forecasts and market context t… | desconhecida | 89 | MUDOU | [abrir](https://fxmacrodata.com/documentation) |
 |  | **Unpaywall** | Open-access status and legal full-text links for scholarly articles | livre | – | SEM_CHECK | [abrir](https://unpaywall.org/products/api) |
 |  | **SHARE** | A free, open, dataset about research and scholarly activities | livre | – | SEM_CHECK | [abrir](https://share.osf.io/api/v2/) |
 |  | **DataCite** | Search and retrieve DOI metadata for research datasets and publications | livre | – | SEM_CHECK | [abrir](https://support.datacite.org/docs/rest-api) |

@@ -1,6 +1,6 @@
 # Segurança & Rede
 
-119 APIs · atualizado em 22/12/2026 16:57
+120 APIs · atualizado em 25/12/2026 21:22
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
@@ -20,13 +20,13 @@
 |  | **Tanod** | Pay-per-call scans of smart contracts, addresses and MCP/skill packages; small free daily tier | livre | – | SEM_CHECK | [abrir](https://tanod.dev/) |
 |  | **Agent Verifier** | Self-check for AI agents: verifies Web Bot Auth signatures and shows how a request looks | livre | – | SEM_CHECK | [abrir](https://packet.guru/agents/reference) |
 |  | **YotaWarp API** | The YotaWarp API generates real WireGuard configurations for Cloudflare WARP, including options for bypassing DPI. It al… | desconhecida | 80 | VERIFICADA | [abrir](https://yota-warp-self.vercel.app/) |
+|  | **CVEDB API** | The CVEDB API provides a quick and efficient way to look up information about vulnerabilities associated with specific C… | desconhecida | 80 | MUDOU | [abrir](https://cvedb.shodan.io/) |
 |  | **Rogue-Agent Defense** | Runtime defense for AI agents: injection guards & egress control | chave | – | SEM_CHECK | [abrir](https://rogue-defense.getingeniousai.com/openapi.json) |
 |  | **GreyNoise** | Query IPs in the GreyNoise dataset and retrieve a subset of the full IP context data | chave | – | SEM_CHECK | [abrir](https://docs.greynoise.io/reference/getcommunityip) |
 |  | **Domain Intelligence** | DNS, WHOIS/RDAP, SSL, subdomain enumeration, and email security in one parallel call | chave | – | SEM_CHECK | [abrir](https://oti-labs.com/domain-intelligence-api) |
-|  | **CVEDB API** | The CVEDB API provides a quick and efficient way to look up information about vulnerabilities associated with specific C… | desconhecida | 75 | VERIFICADA | [abrir](https://cvedb.shodan.io/) |
 |  | **Bewary** | Scam checks for links, domains, phone numbers, emails, crypto wallets and IBANs | chave | http 200 | VERIFICADA | [abrir](https://bewary.app/docs) |
+|  | **GeoNet API** | The GeoNet API allows developers to run common network tools from servers located around the world, facilitating the ide… | desconhecida | 22 | MORTA | [abrir](https://geonet.shodan.io/) |
 |  | **IPWhois.net Blacklist** | Community IP blacklist to check and report abusive IP addresses | livre | http 200 | VERIFICADA | [abrir](https://ipwhois.net/blacklist/docs) |
-|  | **GeoNet API** | The GeoNet API allows developers to run common network tools from servers located around the world, facilitating the ide… | desconhecida | 12 | MORTA | [abrir](https://geonet.shodan.io/) |
 |  | **CompliAPI** | Screen crypto addresses, emails, websites, IDs and countries against OFAC, EU, UK sanctions lists | chave | – | SEM_CHECK | [abrir](https://docs.compliapi.com) |
 |  | **CheckLeaked** | Data-breach search by email, username, phone or domain, plus free k-anonymity password checks | chave | http 200 | VERIFICADA | [abrir](https://checkleaked.cc/developers) |
 |  | **Civitai API** | REST API for accessing Civitai creators, images, models, model versions, and tags. Provides endpoints for retrieving spe… | desconhecida | 57 | INSTAVEL | [abrir](https://developer.civitai.com/docs/api/public-rest) |
@@ -34,8 +34,8 @@
 |  | **IPGuardian** | Check IP addresses against 140+ public threat intelligence blocklists | livre | – | SEM_CHECK | [abrir](https://ipguardian.net/docs) |
 |  | **EmailRep** | Email address threat and risk prediction | livre | – | SEM_CHECK | [abrir](https://docs.emailrep.io/) |
 |  | **Website Analysis APIs** | This suite of six free REST APIs provides tools for analyzing websites, including dead link checking, SEO audits, screen… | desconhecida | 25 | SEM_CHECK | [abrir](https://51-68-119-197.sslip.io/api) |
-|  | **Leadgen API** | Lookup Romanian companies from the official ONRC registry and related public datasets. Returns company profiles, recent… | desconhecida | 80 | VERIFICADA | [abrir](https://leadgen-api.adrianhomelab.com/en/docs) |
-|  | **Catchdoms Security API** | This API provides security verification to protect websites from malicious bots. It displays a challenge page while vali… | desconhecida | 75 | VERIFICADA | [abrir](https://catchdoms.com/api) |
+|  | **Catchdoms Security API** | This API provides security verification to protect websites from malicious bots. It displays a challenge page while vali… | desconhecida | 77 | VERIFICADA | [abrir](https://catchdoms.com/api) |
+|  | **Leadgen API** | Lookup Romanian companies from the official ONRC registry and related public datasets. Returns company profiles, recent… | desconhecida | 77 | VERIFICADA | [abrir](https://leadgen-api.adrianhomelab.com/en/docs) |
 |  | **SecurityTrails** | Domain and IP related information such as current and historical WHOIS and DNS records | chave | – | SEM_CHECK | [abrir](https://securitytrails.com/corp/apidocs) |
 |  | **IPScanner** | IP network class (residential, mobile, hosting, VPN, residential proxy, Tor) with a confidence score | chave | – | SEM_CHECK | [abrir](https://ipscanner.io/api-documentation) |
 |  | **SignOps** | Push notifications, login approval, passkeys, authenticator codes and email OTP on one API key | chave | http 200 | VERIFICADA | [abrir](https://signops.dev/docs/) |
@@ -69,6 +69,7 @@
 |  | **Classify** | Encrypting & decrypting text messages | livre | – | SEM_CHECK | [abrir](https://classify-web.herokuapp.com/#/api) |
 |  | **URLhaus** | Bulk queries and Download Malware Samples | livre | http 200 | VERIFICADA | [abrir](https://urlhaus-api.abuse.ch/) |
 |  | **ScanMalware** | Scan URLs in a sandboxed browser and search past scans by domain, IP, ASN, JARM or favicon hash | livre | http 200 | VERIFICADA | [abrir](https://scanmalware.com) |
+|  | **Scanify** | Checks links for phishing: redirects, domain age, look-alike brands, then allow, review or block | chave | – | SEM_CHECK | [abrir](https://scanify.to/developers) |
 |  | **WhereParcel** | Unified parcel tracking API across 60+ carriers worldwide (USPS, FedEx, UPS, DHL, etc.) | chave | – | SEM_CHECK | [abrir](https://whereparcel.com/docs) |
 |  | **WeCanTrack** | Automatically place subids in affiliate links to attribute affiliate conversions to click data | chave | – | SEM_CHECK | [abrir](https://docs.wecantrack.com) |
 |  | **UPS** | Shipment and Address information | chave | – | SEM_CHECK | [abrir](https://www.ups.com/upsdeveloperkit) |

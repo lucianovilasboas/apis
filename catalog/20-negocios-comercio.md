@@ -1,10 +1,10 @@
 # Negócios & Comércio
 
-61 APIs · atualizado em 22/12/2026 16:57
+62 APIs · atualizado em 25/12/2026 21:22
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
-|  | **PeopleSearch** | People and company search in plain English, with verified work emails and email verification | chave | 77 | VERIFICADA | [abrir](https://peoplesearch.im/developers) |
+|  | **PeopleSearch** | People and company search in plain English, with verified work emails and email verification | chave | 70 | MUDOU | [abrir](https://peoplesearch.im/developers) |
 |  | **Logoapi** | SVG logos by domain, stock ticker or crypto symbol, plus favicons and search by name. No signup | livre | http 200 | VERIFICADA | [abrir](https://logoapi.sh/docs) |
 |  | **Verif Entreprise FR** | French company checks by SIREN: status, insolvency (BODACC), VAT (VIES); free preview | livre | http 200 | VERIFICADA | [abrir](https://api-production-24833.up.railway.app) |
 |  | **KontragentPro** | Russian company data from state registers by INN or OGRN: profile, finances, timeline | livre | 62 | INSTAVEL | [abrir](https://kontragentpro.ru/api/v2/docs) |
@@ -22,6 +22,7 @@
 |  | **Legal Sandbox Georgia** | Find verified legal specialists in Georgia from natural-language queries | livre | http 200 | VERIFICADA | [abrir](https://legal.ge/api/openapi.json) |
 |  | **Kontoros** | Lithuanian company register: search by name or code, VAT codes, addresses, employees, financials | livre | http 200 | NOVA | [abrir](https://www.kontoros.lt/api) |
 |  | **Invovate** | Generate PDF, JSON & UBL invoices in 11 languages from one JSON POST | chave | http 200 | VERIFICADA | [abrir](https://invovate.com/api) |
+|  | **Gainflow** | Company logos by domain with a publishable token and a configurable fallback | chave | http 200 | NOVA | [abrir](https://docs.gainflow.ai/guides/company-logo-api) |
 |  | **Firmbase** | Belgian company register (KBO/CBE), Official Gazette notices and VAT validation | chave | http 200 | VERIFICADA | [abrir](https://firmbase.be/en/api/docs) |
 |  | **EInvoice Engine** | Validate, parse, convert and create EU e-invoices (XRechnung, ZUGFeRD, Peppol, KSeF), free sandbox | chave | http 200 | VERIFICADA | [abrir](https://einvoiceengine.com/docs/quickstart) |
 |  | **Deedz** | French company, director and trademark autocomplete with SIREN, SIRET, VAT number and activity | chave | http 200 | VERIFICADA | [abrir](https://www.deedz.fr/developpeurs) |

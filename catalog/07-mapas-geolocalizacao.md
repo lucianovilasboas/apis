@@ -1,70 +1,74 @@
 # Mapas & Geolocalização
 
-148 APIs · atualizado em 22/12/2026 16:57
+152 APIs · atualizado em 25/12/2026 21:22
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
 | ⭐ | **ViaCEP** | Brazil RESTful zip codes API | livre | 90 | VERIFICADA | [abrir](https://viacep.com.br) |
 | ⭐ | **Country** | Get your visitor's country from their IP | livre | 95 | VERIFICADA | [abrir](http://country.is/) |
 | ⭐ | **geoPlugin** | IP geolocation and currency conversion | livre | 25 | SEM_CHECK | [abrir](https://www.geoplugin.com) |
+| ⭐ | **Nominatim** | Provides worldwide forward / reverse geocoding | livre | 94 | VERIFICADA | [abrir](https://nominatim.org/release-docs/latest/api/Overview/) |
 | ⭐ | **Check e-mail or username for a data brea…** | LeakCheck is a service that enables users and companies to ascertain whether their credentials have been compromised. By… | desconhecida | 95 | VERIFICADA | [abrir](https://wiki.leakcheck.io/en/api/public) |
 | ⭐ | **IP Geolocation API** | The IP2Location API provides a RESTful interface for determining the geographical location of users based on their IP ad… | desconhecida | 95 | VERIFICADA | [abrir](https://www.ip2location.io/ip2location-documentation) |
 | ⭐ | **Arul's IP API** | Get your IP Address using this API | desconhecida | 95 | VERIFICADA | [abrir](https://aruljohn.com/api/) |
 | ⭐ | **Zippopotam.us** | Get information about place such as country, city, state, etc | livre | 95 | VERIFICADA | [abrir](http://www.zippopotam.us) |
-| ⭐ | **REST Countries** | Get information about countries via a RESTful API | livre | 95 | VERIFICADA | [abrir](https://restcountries.com) |
 | ⭐ | **Postcodes.io** | Postcode lookup & Geolocation for the UK | livre | 95 | VERIFICADA | [abrir](https://postcodes.io) |
-| ⭐ | **Nominatim** | Provides worldwide forward / reverse geocoding | livre | 94 | VERIFICADA | [abrir](https://nominatim.org/release-docs/latest/api/Overview/) |
+| ⭐ | **REST Countries** | Get information about countries via a RESTful API | livre | 94 | VERIFICADA | [abrir](https://restcountries.com) |
 | ⭐ | **Open Topo Data** | Elevation and ocean depth for a latitude and longitude | livre | 95 | VERIFICADA | [abrir](https://www.opentopodata.org) |
 | ⭐ | **Ziptastic** | Get the country, state, and city of any US zip-code | livre | 95 | VERIFICADA | [abrir](https://ziptasticapi.com/) |
 | ⭐ | **adresse.data.gouv.fr** | Address database of France, geocoding and reverse | livre | 95 | VERIFICADA | [abrir](https://adresse.data.gouv.fr) |
-| ⭐ | **Overpass API** | Consulta SQL-like sobre dados OSM: POIs, escolas, hospitais, comércio por raio. | livre | http 502 | INSTAVEL | [abrir](https://overpass-api.de/api/status) |
+| ⭐ | **Overpass API** | Consulta SQL-like sobre dados OSM: POIs, escolas, hospitais, comércio por raio. | livre | http 200 | VERIFICADA | [abrir](https://overpass-api.de/api/status) |
 | ⭐ | **OSRM — rotas OSM** | Rotas, distâncias e tempos de viagem sobre a malha OSM (perfil carro/bike/pé). | livre | http 200 | VERIFICADA | [abrir](https://router.project-osrm.org/route/v1/driving/-43.35,-20.65;-43.30,-20.70?overview=false) |
 | ⭐ | **Nominatim (OpenStreetMap)** | Geocodificação e geocodificação reversa mundial, 1 req/s, sem chave. | livre | http 200 | VERIFICADA | [abrir](https://nominatim.openstreetmap.org) |
-|  | **Prostitution Laws API** | Country-level data about prostitution and sex‑work laws worldwide, served as simple HTTPS JSON or CSV endpoints. Also av… | desconhecida | 95 | VERIFICADA | [abrir](https://prostitutionlaws.org/developers/) |
-|  | **WhatIsMyIPer** | IP geolocation, ASN, Tor/VPN/iCloud Private Relay checks, each field with its source and date | livre | 95 | VERIFICADA | [abrir](https://whatismyiper.com/api) |
+|  | **Arab Country Domains** | The Arab Country Domains API provides JSON data for 37 domain extensions across 22 Arab League countries, including exte… | desconhecida | 95 | NOVA | [abrir](https://arabyhost.com/en/arab-domains-api/) |
+|  | **Prostitution Laws API** | Country-level data about prostitution and sex‑work laws worldwide, served as simple HTTPS JSON or CSV endpoints. Also av… | desconhecida | 94 | VERIFICADA | [abrir](https://prostitutionlaws.org/developers/) |
 |  | **IPKit** | IP lookup with location, ASN/ISP and VPN/proxy/Tor signals | livre | 95 | VERIFICADA | [abrir](https://ipkit.dev/docs) |
+|  | **WhatIsMyIPer** | IP geolocation, ASN, Tor/VPN/iCloud Private Relay checks, each field with its source and date | livre | 92 | VERIFICADA | [abrir](https://whatismyiper.com/api) |
 |  | **ipgeolocation** | IP Geolocation AP with free plan 30k requests per month | chave | 95 | VERIFICADA | [abrir](https://ipgeolocation.io/) |
 |  | **IP-API.io** | IP geolocation with VPN/proxy/Tor detection, reputation and risk score | chave | 95 | VERIFICADA | [abrir](https://ip-api.io) |
-|  | **Throwaway Email API** | The Throwaway Email API allows users to check if an email address is from a disposable domain. It provides endpoints to… | desconhecida | 85 | VERIFICADA | [abrir](https://throwaway.cloud/api) |
 |  | **Kölner Adressen API** | This API provides access to a dataset containing addresses within the city of Cologne. It includes geospatial informatio… | desconhecida | 95 | VERIFICADA | [abrir](https://offenedaten-koeln.de/dataset/adressen-k%C3%B6ln) |
 |  | **ForLab Geo API** | Lookup countries, administrative units, boundaries, timezones, postal codes, nearby places and validate phone numbers fr… | desconhecida | 95 | VERIFICADA | [abrir](https://api.forlab.io/docs/geo) |
-|  | **EsimTao Open Data** | EsimTao provides machine-readable data about travel eSIM plan prices, destination coverage, hotspot support, and Fair Us… | desconhecida | 95 | NOVA | [abrir](https://esimtao.com/data) |
+|  | **IP Address API** | This API looks up IP addresses and connects them with information about networks, providers, locations, threats, reverse… | desconhecida | 94 | NOVA | [abrir](https://ip.tn3w.dev/docs) |
 |  | **IP Address API** | IpQuery is a versatile API that provides essential information about an IP address, including geolocation data and VPN d… | desconhecida | 90 | VERIFICADA | [abrir](https://ipquery.io) |
+|  | **Throwaway Email API** | The Throwaway Email API allows users to check if an email address is from a disposable domain. It provides endpoints to… | desconhecida | 78 | MUDOU | [abrir](https://throwaway.cloud/api) |
 |  | **bng2latlong** | Convert British OSGB36 easting and northing (British National Grid) to WGS84 latitude and longitude | livre | 95 | VERIFICADA | [abrir](https://www.getthedata.com/bng2latlong) |
-|  | **eSIM Data API** | Free, no-key REST endpoints and CSV/JSON datasets exposing live eSIM plans and prices worldwide. Provides country and pr… | desconhecida | 90 | VERIFICADA | [abrir](https://esimadvice.com/developers) |
+|  | **eSIM Data API** | Free, no-key REST endpoints and CSV/JSON datasets exposing live eSIM plans and prices worldwide. Provides country and pr… | desconhecida | 89 | VERIFICADA | [abrir](https://esimadvice.com/developers) |
 |  | **Onde City API** | Onde provides City and Country APIs for autocomplete, lookup, and reverse geocoding with timezone, flags, and localized… | desconhecida | 95 | VERIFICADA | [abrir](https://onde.earth/docs) |
 |  | **Free IP API** | The Free IP API provides fast and reliable geolocation information for IP addresses, including details like country, cit… | desconhecida | 95 | VERIFICADA | [abrir](https://freeipapi.com/) |
 |  | **Railway Station Photos** | OpenData project to collect railway station photos from many countries. More and more countries are added over time. Mos… | desconhecida | 95 | VERIFICADA | [abrir](https://api.railway-stations.org/openapi.yaml) |
 |  | **Free Elevation API** | This API provides access to elevation data for any point on Earth without any cost. Users can retrieve elevation informa… | desconhecida | 95 | VERIFICADA | [abrir](https://www.elevation-api.eu/) |
 |  | **bytEM API** | bytEM API exposes a public data index and tools for discovering, searching and requesting access to DEID-identified city… | desconhecida | 84 | VERIFICADA | [abrir](https://bytem.de.cities.app/openapi.json) |
+|  | **IP Reputation API** | The Netbait API provides an abuse score for any IPv4 address, indicating its maliciousness on a scale from 0 to 1. It al… | desconhecida | 92 | MUDOU | [abrir](https://netbait.org/docs) |
 |  | **Phone Number Validator** | This API validates phone numbers, providing details such as the local and international format. It identifies the countr… | desconhecida | 92 | VERIFICADA | [abrir](https://api.numlookupapi.com/v1/validate/01613950781?apikey=num_live_Nf2vjeM19tHdi42qQ2LaVVMg2IGk1ReU2BYBKnvm&country_code=BD) |
 |  | **PontoFato** | Brazilian postal codes (CEP) with IBGE coordinates, addresses and the companies registered there | livre | http 200 | VERIFICADA | [abrir](https://pontofato.com/api/) |
 |  | **ipgeolocationapi** | IP geolocation with ASN, timezone, currency and threat data, 5,000 keyless calls a day | livre | http 521 | INSTAVEL | [abrir](https://ipgeolocationapi.io/docs) |
 |  | **Cep.la** | Brazil RESTful API to find information about streets, zip codes, neighborhoods, cities and states | livre | – | SEM_CHECK | [abrir](http://cep.la/) |
+|  | **EsimTao Open Data** | EsimTao provides machine-readable data about travel eSIM plan prices, destination coverage, hotspot support, and Fair Us… | desconhecida | 83 | MUDOU | [abrir](https://esimtao.com/data) |
 |  | **Company Search API** | The Company Search API allows users to find a company, association, or public service in France using various search cri… | desconhecida | 95 | VERIFICADA | [abrir](https://recherche-entreprises.api.gouv.fr/docs/) |
 |  | **IIN Lookup API** | This API retrieves metadata about credit or debit cards based on the initial digits (IIN/BIN) of the card number. Users… | desconhecida | 95 | VERIFICADA | [abrir](https://iinapi.com/iin_api_specs.yaml) |
 |  | **LatLng** | Geocoding, reverse geocoding, places, and static maps | livre | 95 | VERIFICADA | [abrir](https://www.latlng.work/docs) |
 |  | **Hirak IP to Country** | Ip to location with country code, currency code & currency name, fast response, unlimited requests | chave | http 200 | VERIFICADA | [abrir](https://iplocation.hirak.site/) |
-|  | **IP Reputation API** | The Netbait API provides an abuse score for any IPv4 address, indicating its maliciousness on a scale from 0 to 1. It al… | desconhecida | 87 | VERIFICADA | [abrir](https://netbait.org/docs) |
+|  | **MileArc Flight API** | MileArc Flight API calculates distances for single- and multi-leg routes between airports, with results in miles, kilome… | desconhecida | 95 | NOVA | [abrir](https://flightmilecalculator.com/api) |
+|  | **ArabyBot Phone API** | ArabyBot Phone API checks phone numbers against numbering plans for 22 Arab countries. It returns validity, country, num… | desconhecida | 95 | NOVA | [abrir](https://arabybot.com/phone-api) |
 |  | **HackMyIP** | IP geolocation, ISP and privacy/VPN scoring, email breach checks, DNS and WHOIS lookups | livre | http 200 | VERIFICADA | [abrir](https://hackmyip.com/api) |
 |  | **Location Sharing API** | This API enables users to search for locations and share their coordinates easily. It includes features like reverse geo… | desconhecida | 85 | VERIFICADA | [abrir](https://mcinenews.net/LAT/) |
 |  | **ArcGIS Hub - World Countries Generalized** | The World Countries Generalized layer provides a simplified representation of global country boundaries, optimized for p… | desconhecida | 85 | VERIFICADA | [abrir](https://hub.arcgis.com/datasets/2b93b06dc0dc4e809d3c8db5cb96ba69_0/about) |
 |  | **Pandlens** | Dutch property, building, energy label, 3D roof/solar, parcel and neighbourhood data by postal code | chave | – | SEM_CHECK | [abrir](https://pandlens.nl/docs) |
-|  | **City Autocomplete API** | The Geomelon API provides a free service for city autocomplete functionality, allowing users to search for cities in var… | desconhecida | 95 | VERIFICADA | [abrir](https://geomelon.dev/free-city-autocomplete-api/) |
 |  | **GeoDescription API** | This API provides a service for reverse geocoding, converting geographic coordinates into human-readable address-like lo… | desconhecida | 85 | VERIFICADA | [abrir](https://geodescription.com) |
 |  | **Top News API** | This API provides the top news articles from a specified country in a specific language for a given date. The news artic… | desconhecida | 56 | INSTAVEL | [abrir](https://worldnewsapi.com/docs/top-news/) |
+|  | **City Autocomplete API** | The Geomelon API provides a free service for city autocomplete functionality, allowing users to search for cities in var… | desconhecida | 92 | VERIFICADA | [abrir](https://geomelon.dev/free-city-autocomplete-api/) |
 |  | **Hello as Service** | This API allows developers to greet visitors in their native language by utilizing their IP address or browser language… | desconhecida | 25 | SEM_CHECK | [abrir](https://hellosalut.stefanbohacek.dev/hello/) |
 |  | **My IP API** | This API allows users to programmatically retrieve their IP address along with the country it is located in and the corr… | desconhecida | 25 | SEM_CHECK | [abrir](https://www.miip.my/api-docs/) |
 |  | **Japan Places** | Japan POI datasets and derived signals: municipality census, station catchments, chains, grants | livre | http 200 | VERIFICADA | [abrir](https://japan-places.local-connect-design.trade/) |
 |  | **17NAS** | Free IP geolocation API with IPv4/IPv6 detection, ASN and country info, no auth required | livre | http 200 | VERIFICADA | [abrir](https://17nas.com) |
 |  | **NYC GeoSearch** | City-hosted geosearch and autocomplete for New York City addresses and places, returning results as GeoJSON. It’s a Peli… | desconhecida | 90 | VERIFICADA | [abrir](https://geosearch.planninglabs.nyc/docs/) |
-|  | **My Geocode** | Geocoding and location API that converts addresses and IPs to coordinates, and provides reverse geocoding, address autoc… | desconhecida | 90 | VERIFICADA | [abrir](https://www.mygeocode.com/docs/) |
 |  | **Las Vegas City API** | This API provides access to various city services, resources, and information for residents, visitors, and businesses in… | desconhecida | 85 | VERIFICADA | [abrir](https://www.lasvegasnevada.gov/) |
 |  | **IP Address Lookup** | This API provides the public IP address of a user along with their network information. It allows users to easily find a… | desconhecida | 25 | SEM_CHECK | [abrir](https://ipty.org) |
+|  | **My Geocode** | Geocoding and location API that converts addresses and IPs to coordinates, and provides reverse geocoding, address autoc… | desconhecida | 89 | VERIFICADA | [abrir](https://www.mygeocode.com/docs/) |
 |  | **IPIDB** | IP geolocation, ASN, blacklist and MAC vendor lookup | chave | http 200 | VERIFICADA | [abrir](https://ipidb.com/docs) |
 |  | **GeoIPHub** | IP geolocation, ASN, VPN/proxy/Tor detection, threat flags and a rules-based 0-100 fraud score | chave | http 200 | VERIFICADA | [abrir](https://help.geoiphub.com/docs/api?utm_source=public-apis&utm_medium=directory&utm_campaign=listings) |
 |  | **FindIP** | IP geolocation with VPN, proxy, Tor, datacenter and malicious IP detection, free | chave | http 200 | VERIFICADA | [abrir](https://www.findip.net/Docs/api-response) |
-|  | **Aptologia Datos Abiertos** | Nightly-updated JSON API of rental market statistics in Colombia, with medians, quartiles, counts and 30-day series by c… | desconhecida | 82 | VERIFICADA | [abrir](https://www.aptologia.com/datos-abiertos) |
+|  | **Aptologia Datos Abiertos** | Nightly-updated JSON API of rental market statistics in Colombia, with medians, quartiles, counts and 30-day series by c… | desconhecida | 87 | MUDOU | [abrir](https://www.aptologia.com/datos-abiertos) |
 |  | **Unblock Master IP** | IP geolocation plus datacenter and VPN detection for any IPv4 or IPv6 address | livre | http 200 | VERIFICADA | [abrir](https://www.unblockmaster.com/free-ip-api/) |
 |  | **ipwhois** | IP geolocation with country, city, coordinates, ISP, timezone and flag data | livre | http 200 | VERIFICADA | [abrir](https://ipwhois.io/documentation) |
 |  | **IPSnapshot** | IP geolocation, ASN and ISP, plus VPN, datacenter and Tor detection for IPv4 and IPv6 | livre | http 200 | VERIFICADA | [abrir](https://ipsnapshot.com/ip-lookup-api) |
@@ -91,7 +95,7 @@
 |  | **ApogeoAPI** | Bundled API for countries, states, cities, IP geolocation, and live exchange rates | chave | http 200 | VERIFICADA | [abrir](https://apogeoapi.com) |
 |  | **ipapi.com** | Real-time Geolocation & Reverse IP Lookup REST API | chave | http 200 | VERIFICADA | [abrir](https://ipapi.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers) |
 |  | **ipstack** | Locate and identify website visitors by IP address | chave | http 200 | VERIFICADA | [abrir](https://ipstack.com/) |
-|  | **MyPincode** | Indian PIN code and postal office lookup | livre | 32 | MORTA | [abrir](https://mypincode.live) |
+|  | **MyPincode** | Indian PIN code and postal office lookup | livre | 22 | MORTA | [abrir](https://mypincode.live) |
 |  | **World Time API** | Simple JSON/plain-text API to obtain the current time in, and related data about, a timezone. | desconhecida | 25 | SEM_CHECK | [abrir](https://worldtimeapi.org/pages/examples) |
 |  | **Oldest People Records API** | This API provides information about the oldest living person and the oldest person ever recorded. It manages local data… | desconhecida | 25 | SEM_CHECK | [abrir](https://whoistheoldest.com/) |
 |  | **Zornade** | Cadastral parcels, geocoding, OMI valuations, risk and demographics for Italy (88M parcels) | chave | http 200 | VERIFICADA | [abrir](https://app.zornade.com/api/) |

@@ -1,45 +1,48 @@
 # Finanças & Cripto
 
-359 APIs · atualizado em 22/12/2026 16:57
+366 APIs · atualizado em 25/12/2026 21:22
 
 | ⭐ | API | O que faz | Auth | Saúde | Flag | Link |
 |---|-----|-----------|------|-------|------|------|
 | ⭐ | **ExchangeRate-API** | Free currency conversion | chave | 100 | VERIFICADA | [abrir](https://www.exchangerate-api.com) |
 | ⭐ | **FIPE (parallelum)** | Tabela FIPE por marca/modelo/ano, com histórico de preços de veículos. | livre | http 200 | VERIFICADA | [abrir](https://fipe.parallelum.com.br/api/v2/cars/brands) |
-| ⭐ | **UniRate API** | API for currency conversion and exchange rates. It provides endpoints to convert currencies, list available currencies… | desconhecida | 95 | VERIFICADA | [abrir](https://unirateapi.com/apidocs/) |
+| ⭐ | **UniRate API** | API for currency conversion and exchange rates. It provides endpoints to convert currencies, list available currencies… | desconhecida | 94 | VERIFICADA | [abrir](https://unirateapi.com/apidocs/) |
+| ⭐ | **CoinGecko** | Cryptocurrency Price, Market, and Developer/Social Data | livre | 62 | INSTAVEL | [abrir](http://www.coingecko.com/api) |
+| ⭐ | **Forex Trading API** | The Forex Trading API allows users to access the foreign exchange market for trading currencies and precious metals. It… | desconhecida | 100 | MUDOU | [abrir](https://www.swissquote.com/en-ch/private/trade/products/forex) |
 | ⭐ | **Exchange Rates API** | The Exchange Rates API is a developer-friendly data service providing official Reserve Bank of Australia (RBA) exchange… | desconhecida | 95 | VERIFICADA | [abrir](https://docs.exchangeratesapi.com.au/) |
-| ⭐ | **Forex Trading API** | The Forex Trading API allows users to access the foreign exchange market for trading currencies and precious metals. It… | desconhecida | 95 | VERIFICADA | [abrir](https://www.swissquote.com/en-ch/private/trade/products/forex) |
-| ⭐ | **CoinGecko** | Cryptocurrency Price, Market, and Developer/Social Data | livre | 57 | INSTAVEL | [abrir](http://www.coingecko.com/api) |
+| ⭐ | **Banco Central — Olinda/PTAX** | Séries do BC em OData: câmbio PTAX, Selic, IPCA, expectativas Focus, inadimplência. | livre | http 200 | VERIFICADA | [abrir](https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata) |
 | ⭐ | **Coinpaprika** | Cryptocurrencies prices, volume and more | livre | 94 | VERIFICADA | [abrir](https://api.coinpaprika.com) |
 | ⭐ | **VATComply.com** | Exchange rates, geolocation and VAT number validation | livre | 94 | VERIFICADA | [abrir](https://www.vatcomply.com/documentation) |
-| ⭐ | **Banco Central — Olinda/PTAX** | Séries do BC em OData: câmbio PTAX, Selic, IPCA, expectativas Focus, inadimplência. | livre | http 200 | VERIFICADA | [abrir](https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata) |
 | ⭐ | **AwesomeAPI — câmbio** | Portuguese free currency prices and conversion with no rate limits | livre | http 200 | VERIFICADA | [abrir](https://docs.awesomeapi.com.br/api-de-moedas) |
+|  | **Copy.top API** | Read-only REST API that returns crypto copy-trading data (leaderboards, trader profiles, trades, and coin flows) from fo… | desconhecida | 91 | MUDOU | [abrir](https://copy.top/developers) |
 |  | **PNL Trading Data API** | PNL provides social and on-chain crypto trading data, including trader profiles, positions, performance, token activity… | desconhecida | 95 | VERIFICADA | [abrir](https://pnl.social/docs) |
-|  | **Copy.top API** | Read-only REST API that returns crypto copy-trading data (leaderboards, trader profiles, trades, and coin flows) from fo… | desconhecida | 86 | VERIFICADA | [abrir](https://copy.top/developers) |
-|  | **Agent Gateway API** | Agent Gateway API provides a unified interface to over 39 production-ready services designed for AI agents. These servic… | desconhecida | 65 | INSTAVEL | [abrir](https://agent-gateway-kappa.vercel.app) |
-|  | **Lone Trail Gear API** | Read-only API for Lone Trail hunting gear that returns product facts, fit checks for binoculars and rangefinders, access… | desconhecida | 95 | VERIFICADA | [abrir](https://lonetrail.co/pages/gear-api) |
 |  | **Taxley Corporation Tax API** | Provides open JSON endpoints, an MCP server and embeddable calculators for UK corporation tax and related company-tax to… | desconhecida | 95 | VERIFICADA | [abrir](https://taxley.co.uk/developers) |
 |  | **Free Tax Data API** | A free JSON API and MCP server that returns state-level tax figures (phone bills, essentials sales tax, alcohol taxes) a… | desconhecida | 95 | VERIFICADA | [abrir](https://www.receiptmakercompany.com/developers) |
+|  | **Lone Trail Gear API** | Read-only API for Lone Trail hunting gear that returns product facts, fit checks for binoculars and rangefinders, access… | desconhecida | 94 | VERIFICADA | [abrir](https://lonetrail.co/pages/gear-api) |
+|  | **Agent Gateway API** | Agent Gateway API provides a unified interface to over 39 production-ready services designed for AI agents. These servic… | desconhecida | 54 | INSTAVEL | [abrir](https://agent-gateway-kappa.vercel.app) |
 |  | **CoinXview** | Real-time crypto prices aggregated from 22 exchanges, OHLC, market stats, Fear & Greed | livre | 95 | VERIFICADA | [abrir](https://coinxview.com/en/api-mien-phi) |
 |  | **SLDX** | Brazilian B3 stock quotes, dividends, fundamentals, FIIs, investment funds and exchange rates | chave | http 200 | VERIFICADA | [abrir](https://api.sldx.com.br/docs/) |
 |  | **FCA Authorisation Fees** | Public dataset of FCA authorisation and registration fee figures for crypto businesses, compiled by FSMACrypto. Data is… | desconhecida | 95 | VERIFICADA | [abrir](https://fsmacrypto.co.uk/datasets/fca-authorisation-fees/) |
-|  | **Licence Fee Table** | A machine-readable dataset of published crypto licence and application fees compiled from regulator pages. Provides down… | desconhecida | 95 | VERIFICADA | [abrir](https://cryptolicencecosts.com/datasets/licence-fee-table/) |
 |  | **Plaxswap Swap API** | Quote and create on-chain crypto swaps from your app or site, with payouts sent directly to users' wallets. The docs cov… | desconhecida | 94 | VERIFICADA | [abrir](https://plaxswap.com/developers) |
+|  | **Licence Fee Table** | A machine-readable dataset of published crypto licence and application fees compiled from regulator pages. Provides down… | desconhecida | 94 | VERIFICADA | [abrir](https://cryptolicencecosts.com/datasets/licence-fee-table/) |
 |  | **CryptoKeyhole** | On-chain and market metrics for Bitcoin, Ethereum and more, computed from self-hosted nodes | livre | 90 | VERIFICADA | [abrir](https://cryptokeyhole.com/data-access/) |
 |  | **Sharpe API** | Sharpe provides real-time crypto derivatives and market data through a REST API, MCP server, and CLI. It publishes fundi… | desconhecida | 25 | SEM_CHECK | [abrir](https://www.sharpe.ai/docs) |
 |  | **Crypto Vision** | Free crypto news aggregator with market context, JSON REST and RSS | livre | http 200 | VERIFICADA | [abrir](https://cryptocurrency.cv/developers) |
 |  | **AutoPay24hr API** | A public, keyless REST API for live crypto swaps: list supported coins, get quotes, create swap orders and check order s… | desconhecida | 90 | VERIFICADA | [abrir](https://autopay24hr.com/api-docs) |
 |  | **MintMe** | Crypto exchange and token creator: open market summary, ticker, order book and trades | livre | 85 | NOVA | [abrir](https://www.mintme.com/dev/documentation/v2) |
+|  | **Mercado Bitcoin API** | The Mercado Bitcoin API provides a comprehensive interface for accessing cryptocurrency market data, managing user accou… | desconhecida | 89 | MUDOU | [abrir](https://api.mercadobitcoin.net/api/v4/docs) |
+|  | **Bitpont Public Market Data** | DeFi lending reserves, yield maturities and perpetual markets across blockchains | livre | 84 | MUDOU | [abrir](https://www.bitpont.com/developers/free-access/) |
 |  | **Degenscan Intel Macro** | U.S. Treasury auctions, stablecoin supply, Brazil crypto-dollar premium vs BCB PTAX; free trial key | chave | http 200 | VERIFICADA | [abrir](https://intel.degenscan.io/docs) |
 |  | **XOOMAR** | US market data from SEC, FINRA, CFTC and the Fed: filings, insiders, earnings dates, short interest | livre | 90 | VERIFICADA | [abrir](https://xoomar.com/markets/api) |
 |  | **CurrencyFreaks** | Provides current and historical currency exchange rates with free plan 1K requests/month | chave | 95 | VERIFICADA | [abrir](https://currencyfreaks.com/) |
 |  | **x402 List API** | This API provides programmatic access to the x402 List directory, which includes services, uptime data, and network stat… | desconhecida | 95 | VERIFICADA | [abrir](https://x402-list.com/api) |
-|  | **Mercado Bitcoin API** | The Mercado Bitcoin API provides a comprehensive interface for accessing cryptocurrency market data, managing user accou… | desconhecida | 80 | VERIFICADA | [abrir](https://api.mercadobitcoin.net/api/v4/docs) |
 |  | **CryptoLabel API** | The CryptoLabel API allows users to resolve blockchain addresses, identify their types, and retrieve associated labels a… | desconhecida | 95 | VERIFICADA | [abrir](https://cryptolabel.io/docs) |
-|  | **FinEdge API** | FinEdge provides Indian-market financial data — company financial statements, ratios, real-time and historical stock pri… | desconhecida | 95 | VERIFICADA | [abrir](https://www.finedgeapi.com/) |
+|  | **FlashAlpha Options API** | FlashAlpha provides a REST API for options analytics, including gamma exposure, key price levels, Greeks, implied volati… | desconhecida | 95 | NOVA | [abrir](https://flashalpha.com/docs/lab-api-reference) |
+|  | **CryptoCard API** | CryptoCard provides read-only data about crypto payment cards, including fees, cashback, availability, and recorded term… | desconhecida | 95 | NOVA | [abrir](https://cryptocard.cv/agents) |
 |  | **Ticker Logos** | Ticker Logos is a free CDN that serves high-quality company logos by website domain or stock ticker. You get a direct im… | desconhecida | 95 | VERIFICADA | [abrir](https://www.allinvestview.com/tools/ticker-logos/) |
 |  | **Alpha (Mossland)** | Korean crypto channel stance + RAG Q&A + canonical entity/topic/event store | livre | http 200 | VERIFICADA | [abrir](https://alpha.moss.land/developers) |
 |  | **SecretPass MCP** | SecretPass MCP exposes a read-only API that lets AI assistants and apps search public shopping offers and voucher listin… | desconhecida | 90 | VERIFICADA | [abrir](https://secretpass.com/mcp-api-docs) |
+|  | **FinEdge API** | FinEdge provides Indian-market financial data — company financial statements, ratios, real-time and historical stock pri… | desconhecida | 90 | MUDOU | [abrir](https://www.finedgeapi.com/) |
 |  | **Sugra** | One API for market data, economics, commodities, climate, and global news. LLM-ready JSON | chave | http 200 | VERIFICADA | [abrir](https://sugra.ai) |
 |  | **Boleto.Cloud** | A api to generate boletos in Brazil | chave | http 206 | VERIFICADA | [abrir](https://boleto.cloud/) |
 |  | **Gasrent** | TRON energy and bandwidth rental aggregator with public price and health endpoints | chave | http 200 | VERIFICADA | [abrir](https://gasrent.click/api.html) |
@@ -48,38 +51,40 @@
 |  | **Zornado Crypto Swap** | Zornado provides keyless HTTP cross-chain cryptocurrency swaps and live rate feeds across many assets (Monero, Zcash, BT… | desconhecida | 95 | VERIFICADA | [abrir](https://zornado.cash/openapi.json) |
 |  | **SentimentFeed** | Hourly machine-readable stock-market sentiment feed that scores news coverage for tickers, sectors and themes and publis… | desconhecida | 95 | VERIFICADA | [abrir](https://sentimentfeed.com/feed.json) |
 |  | **Godric Bitcoin Data** | Programmatic JSON and CSV endpoints for Bitcoin market indicators, price history, network activity and derivatives. Fixe… | desconhecida | 95 | VERIFICADA | [abrir](https://godric.io/data.json) |
-|  | **Bitpont Market Data** | Public DeFi market data API from Bitpont that exposes market catalogs, order books, charts and other read-only resources… | desconhecida | 84 | VERIFICADA | [abrir](https://www.bitpont.com/developers/free-access/) |
 |  | **FXpeek** | Source-linked historical reference exchange rates with CSV, JSON and an MCP server | livre | http 200 | VERIFICADA | [abrir](https://fxpeek.com/en/api) |
 |  | **IP Geo Currency API** | This API provides geolocation information and currency data based on a user's IP address. It allows developers to retrie… | desconhecida | 25 | SEM_CHECK | [abrir](https://apip.cc/docs.html) |
 |  | **ScriptMasterLabs MCP** | Model Context Protocol server with web search, social search & LLM chat paid via x402 | chave | http 200 | VERIFICADA | [abrir](https://mcp-x402.onrender.com) |
 |  | **GCC Corporate Tax** | Machine-readable dataset publishing corporate tax rates across GCC countries. Provides JSON and CSV downloads with each… | desconhecida | 95 | VERIFICADA | [abrir](https://uaecorporatetaxcalculator.com/datasets/gcc-corporate-tax-comparison/) |
 |  | **School Choice Compass** | Read-only JSON files of U.S. private school choice programs, participating schools, published tuition figures, and the f… | desconhecida | 95 | VERIFICADA | [abrir](https://schoolchoicecompass.com/open-data/) |
 |  | **UK CGT Rates** | Public, machine-readable dataset of UK Capital Gains Tax rates, annual exempt amounts and related allowances by tax year… | desconhecida | 95 | VERIFICADA | [abrir](https://exitvaluecalculator.com/datasets/uk-cgt-rates-allowances/) |
-|  | **SettleDate** | SettleDate returns trading-day calendars, session hours and settlement dates for exchanges, countries and payment rails… | desconhecida | 95 | VERIFICADA | [abrir](https://settledate.dev/docs) |
-|  | **UK Tax Rates API** | Free static JSON and CSV endpoints with UK tax figures (income tax, National Insurance, student loans, dividends, VAT, m… | desconhecida | 95 | VERIFICADA | [abrir](https://straightsums.co.uk/uk-tax-rates-api) |
-|  | **ReceiptEdit Sales Tax** | Free public JSON API and embeddable calculator that returns U.S. state sales tax rates and guidance. Covers all 50 state… | desconhecida | 91 | VERIFICADA | [abrir](https://receiptedit.com/developers) |
+|  | **UK Tax Rates API** | Free static JSON and CSV endpoints with UK tax figures (income tax, National Insurance, student loans, dividends, VAT, m… | desconhecida | 94 | VERIFICADA | [abrir](https://straightsums.co.uk/uk-tax-rates-api) |
 |  | **SurgeFlow Member API** | Read-only stock research API that serves market snapshots, hotlists, factor and macro indicators across four equity mark… | desconhecida | 81 | VERIFICADA | [abrir](https://surgeflows.capital/membership/api) |
+|  | **Pagetag QR API** | Pagetag’s QR API creates QR code images from text or ready-made formats such as Wi-Fi logins, contact cards, payment lin… | desconhecida | 95 | NOVA | [abrir](https://pagetag.ai/qr-api) |
 |  | **Numbers, Singapore** | Singapore SORA, T-bills, COE, CPF, tax and SGD exchange rates, each with its source and date | livre | http 200 | VERIFICADA | [abrir](https://numbers.sg/developers/) |
 |  | **KmalServico Gold Price Dataset** | Current gold price per gram at 6 purities for 188 countries, JSON, no auth | livre | – | SEM_CHECK | [abrir](https://www.kmalservico.com/data) |
 |  | **SoloLuck** | Bitcoin solo mining pool stats, per-address miner stats and an open dataset of solo-mined blocks | livre | http 200 | VERIFICADA | [abrir](https://sololuck.io/api) |
+|  | **US Freelancer Tax** | 2026 US self-employment tax, quarterly estimates, QBI, mileage and home office deductions | livre | 100 | MUDOU | [abrir](https://narwhalthepong.github.io/gumroad-license-check/free-tax-finance-api) |
 |  | **Frankfurter** | Exchange rates, currency conversion and time series | livre | http 200 | VERIFICADA | [abrir](https://frankfurter.dev) |
 |  | **TronEnergyFrog** | TRON Energy rental prices with 7-day history and the TRX burn they replace | livre | http 200 | NOVA | [abrir](https://api.tronenergyfrog.com/v1/docs) |
-|  | **US Freelancer Tax** | 2026 US self-employment tax, quarterly estimates, QBI, mileage and home office deductions | livre | 95 | VERIFICADA | [abrir](https://narwhalthepong.github.io/gumroad-license-check/free-tax-finance-api) |
+|  | **Quotelinks SEC Fundamentals** | Standardized financial statements, profiles and filings for 21,000+ companies from SEC EDGAR | livre | 95 | VERIFICADA | [abrir](https://www.quotelinks.com/api/sec-fundamentals/) |
 |  | **Exchangerate.dev** | Live & historical FX, 168 pairs back to 1999, Frankfurter-compatible, free 10k/mo | livre | 95 | VERIFICADA | [abrir](https://exchangerate.dev/docs) |
-|  | **Quotelinks SEC Fundamentals** | Standardized financial statements, profiles and filings for 21,000+ companies from SEC EDGAR | livre | 94 | VERIFICADA | [abrir](https://www.quotelinks.com/api/sec-fundamentals/) |
+|  | **Coinlore** | Cryptocurrencies prices, volume and more | livre | 95 | MUDOU | [abrir](https://www.coinlore.com/cryptocurrency-data-api) |
+|  | **SettleDate** | SettleDate returns trading-day calendars, session hours and settlement dates for exchanges, countries and payment rails… | desconhecida | 89 | MUDOU | [abrir](https://settledate.dev/docs) |
 |  | **Yahoo Finance** | Real time low latency Yahoo Finance API for stock market, crypto currencies, and currency exchange | chave | – | SEM_CHECK | [abrir](https://www.yahoofinanceapi.com/) |
 |  | **IEX Cloud** | Realtime & Historical Stock and Market Data | chave | – | SEM_CHECK | [abrir](https://iexcloud.io/docs/api/) |
-|  | **AllRatesToday** | Official exchange rates published by 121 central banks and tax authorities, keyless latest table | livre | 78 | VERIFICADA | [abrir](https://allratestoday.com/central-bank-rates-api/) |
+|  | **AllRatesToday** | Official exchange rates published by 121 central banks and tax authorities, keyless latest table | livre | 76 | VERIFICADA | [abrir](https://allratestoday.com/central-bank-rates-api/) |
 |  | **Banco do Brasil** | All Banco do Brasil financial transaction APIs | oauth | http 403 | BLOQUEADA | [abrir](https://developers.bb.com.br/home) |
 |  | **Valinvo API** | Turns a single JSON invoice into validated EU e-invoice files and validates existing invoice XML or PDF files against of… | desconhecida | 95 | VERIFICADA | [abrir](https://valinvo.bmk-hub.com/openapi.json) |
 |  | **Euro Rates API** | This API provides free access to real-time exchange rates for EUR from the European Central Bank. It allows developers t… | desconhecida | 25 | SEM_CHECK | [abrir](https://euroratesapi.dev/documentation) |
-|  | **Financial Evidence API** | Open, read-only financial research API that returns bank funding, capital markets, liquidity and related dataset views… | desconhecida | 80 | VERIFICADA | [abrir](https://beepboop2025.github.io/financial-evidence-skills/api/) |
 |  | **Central Bank of Uzbekistan** | Official exchange rates and currency conversion | livre | – | SEM_CHECK | [abrir](https://cbu.uz/uz/arkhiv-kursov-valyut/) |
 |  | **Bank of Russia** | Exchange rates and currency conversion | livre | http 200 | VERIFICADA | [abrir](https://www.cbr.ru/development/SXML/) |
 |  | **TWZRD Agent Intel** | Solana on-chain agent trust scoring via MCP; 4 free tools to score, resolve and verify AI agent wallets | livre | http 200 | VERIFICADA | [abrir](https://intel.twzrd.xyz) |
+|  | **Financial Evidence API** | Open, read-only financial research API that returns bank funding, capital markets, liquidity and related dataset views… | desconhecida | 79 | VERIFICADA | [abrir](https://beepboop2025.github.io/financial-evidence-skills/api/) |
 |  | **Financial Data API** | This API provides access to a wide range of financial data including market data, company fundamentals, and alternative… | desconhecida | 25 | SEM_CHECK | [abrir](https://financialdata.net/documentation) |
 |  | **Currency Exchange API** | Provides daily currency exchange rates and performs conversions between a wide range of global currencies and cryptos. T… | desconhecida | 25 | SEM_CHECK | [abrir](https://www.juheapi.com/api-catalog/exchange-rate) |
 |  | **Kekkai Currency API** | Kekkai is an open-source API that allows you to collect and save historical currency data from various sources. It suppo… | desconhecida | 25 | SEM_CHECK | [abrir](https://kekkai.redume.su/docs) |
+|  | **CapTicker** | Crypto prices from 13 exchanges, why coins moved, whale positions, liquidation levels, ETF flows | livre | http 200 | NOVA | [abrir](https://capticker.com/developers) |
+|  | **Bitcoin Holding Difficulty** | Live 0-100 score of how hard it is to hold bitcoin, from 22 on-chain and market factors | livre | http 200 | NOVA | [abrir](https://hollandparkcap.com/holding-difficulty-index) |
 |  | **FairBill** | Split bills equally, by shares or by item, with tax, tip and currency-aware rounding | livre | http 200 | NOVA | [abrir](https://fairbill.nuttakul-sv.workers.dev/) |
 |  | **DolarKaç** | Turkish lira exchange rates, gold and crypto prices from the Istanbul free market | livre | http 200 | VERIFICADA | [abrir](https://dolarkac.com/gelistirici-api) |
 |  | **CROZAX** | Pakistan gold, silver, USD/PKR, open-market currency and petrol rates in PKR | livre | http 200 | VERIFICADA | [abrir](https://crozax.com/press#api) |
@@ -107,6 +112,7 @@
 |  | **CoinStats** | Crypto prices, market data, wallet balances and news | chave | http 200 | VERIFICADA | [abrir](https://coinstats.app/api-docs) |
 |  | **Coinmico** | Crypto prices, volume and liquidity measured from real trades on 50+ exchanges and DEXs | chave | http 200 | VERIFICADA | [abrir](https://docs.coinmico.com) |
 |  | **Coinbell** | Live USDT P2P rates in 28 currencies, crypto prices, funding, liquidations and whale transfers | chave | http 200 | VERIFICADA | [abrir](https://coinbell.org/developers) |
+|  | **Open Banking API** | The Open Banking API enables users to connect their bank accounts securely and access transaction data without needing p… | desconhecida | 95 | MUDOU | [abrir](https://open-banking.io/en/developers) |
 |  | **2026 Tax Figures API** | This API provides access to the 2026 US retirement and tax figures, including contribution limits for various retirement… | desconhecida | 95 | VERIFICADA | [abrir](https://planomy.net/data/) |
 |  | **US Freelancer Tax API** | Calculates US self-employment and quarterly estimated taxes for freelancers and contractors. Also provides mileage, home… | desconhecida | 95 | VERIFICADA | [abrir](https://us-freelancer-tax-api.narwhalapis.workers.dev) |
 |  | **Invoice Payment Validator** | Validates IBANs and returns parsed IBAN parts plus a boolean validity check. The endpoint is a keyless demo with daily l… | desconhecida | 95 | VERIFICADA | [abrir](https://invoice-validator.mohamed-bahaa53000.workers.dev/demo/v1/iban?value=DE89370400440532013000) |
@@ -138,8 +144,6 @@
 |  | **Bitcoin Halving** | Halving era, block reward, and schedule arithmetic for any Bitcoin block height | livre | http 200 | VERIFICADA | [abrir](https://why21million.com/halving-api/) |
 |  | **BitcoinCharts** | Financial and Technical Data related to the Bitcoin Network | livre | – | SEM_CHECK | [abrir](https://bitcoincharts.com/about/exchanges/) |
 |  | **Chainpoint** | Chainpoint is a global network for anchoring data to the Bitcoin blockchain | livre | http 206 | VERIFICADA | [abrir](https://tierion.com/chainpoint/) |
-|  | **Open Banking API** | The Open Banking API enables users to connect their bank accounts securely and access transaction data without needing p… | desconhecida | 90 | VERIFICADA | [abrir](https://open-banking.io/en/developers) |
-|  | **Crypto Data API** | Provides prices, volumes and market caps for 12 major cryptocurrencies plus global market stats, a fear & greed index an… | desconhecida | 24 | MORTA | [abrir](https://satgas.ai.id/crypto/api/) |
 |  | **Twelve Data** | Stock market data (real-time & historical) | chave | http 200 | VERIFICADA | [abrir](https://twelvedata.com/) |
 |  | **TILLA** | Crypto, US stocks, FX, macro and spot ETF flows on one UTC clock, with 280,675 derived indicators | chave | http 200 | VERIFICADA | [abrir](https://tillacrypto.com/docs) |
 |  | **TickerLayer** | Real-time and historical market data for stocks, forex, crypto and more | chave | http 200 | VERIFICADA | [abrir](https://tickerlayer.com) |
@@ -178,9 +182,10 @@
 |  | **Bitculator** | Crypto prices, OHLCV history, sentiment, technical indicators, exchanges and liquidations | chave | http 200 | VERIFICADA | [abrir](https://bitculator.com/en/documentation/api/v1) |
 |  | **BitcoinAverage** | Digital Asset Price Data for the blockchain industry | chave | – | SEM_CHECK | [abrir](https://apiv2.bitcoinaverage.com/) |
 |  | **Coinlayer** | Real-time Crypto Currency Exchange Rates | chave | http 200 | VERIFICADA | [abrir](https://coinlayer.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers) |
+|  | **Crypto Data API** | Provides prices, volumes and market caps for 12 major cryptocurrencies plus global market stats, a fear & greed index an… | desconhecida | 17 | MORTA | [abrir](https://satgas.ai.id/crypto/api/) |
 |  | **Tradier** | US equity/option market data (delayed, intraday, historical) | oauth | http 206 | VERIFICADA | [abrir](https://developer.tradier.com) |
-|  | **Compound Mint API** | A free JSON API that runs Compound Mint’s personal‑finance calculators and returns results, plain‑English explanations a… | desconhecida | 53 | INSTAVEL | [abrir](https://compoundmint.com/money-calculator-api/) |
 |  | **XRates** | Latest and historical exchange rates aggregated from ECB, CBR and open data feeds, 300+ currencies | chave | http 200 | VERIFICADA | [abrir](https://xratesapi.com/docs) |
+|  | **Compound Mint API** | A free JSON API that runs Compound Mint’s personal‑finance calculators and returns results, plain‑English explanations a… | desconhecida | 40 | MORTA | [abrir](https://compoundmint.com/money-calculator-api/) |
 |  | **Bank Logos API** | The Bank Logos API provides high-resolution logos for thousands of banks worldwide with a single API call, perfect for f… | desconhecida | 25 | SEM_CHECK | [abrir](https://bankconv.com/bank-logos-api#doc) |
 |  | **HAI Composite** | Daily history for an equal-weighted index of 53 AI stocks and its constituents | livre | http 200 | VERIFICADA | [abrir](https://happyai.today/developers/) |
 |  | **Grizzly Bulls** | U.S. GDP, CPI, unemployment, and payroll history | livre | http 200 | VERIFICADA | [abrir](https://grizzlybulls.com/economic-data-api) |
@@ -211,6 +216,8 @@
 |  | **Cosmos Pay** | Stablecoin payment links, checkout and swaps on Stellar, Solana and Monad | chave | http 200 | VERIFICADA | [abrir](https://dev.cosmospay.lat/docs/api/) |
 |  | **Alchemy Ethereum** | Ethereum Node-as-a-Service Provider | chave | http 200 | VERIFICADA | [abrir](https://www.alchemy.com/docs/) |
 |  | **Carbium** | Solana JSON-RPC, DAS, WebSocket and a quote API, with a free plan and a no-key endpoint | chave | http 200 | VERIFICADA | [abrir](https://carbium.sh/docs) |
+|  | **Sheru Wealth** | Fundamentals, ratios, shareholding and filings for 2,650 NSE (India) companies as free JSON | livre | – | SEM_CHECK | [abrir](https://www.sheruwealth.com/api-docs) |
+|  | **TraderMarketCap** | Prices, market caps and volume for 600+ coins, each market with its public source URL | livre | – | SEM_CHECK | [abrir](https://tradermarketcap.com/api) |
 |  | **Zelothorn** | Plain-English explanations of US public companies with SEC filings and earnings data | livre | http 200 | VERIFICADA | [abrir](https://zelothorn.com/developers) |
 |  | **VoxOdds** | Polymarket and Kalshi odds, all-in executable quotes, EV checks and audited forecast scores | livre | http 404 | URL_BASE | [abrir](https://voxodds.com/api) |
 |  | **US Mortgage Calculator** | Mortgage payment, amortization, affordability and 50-state property tax data | livre | http 206 | VERIFICADA | [abrir](https://www.usmortgagecalc.com/developers/api) |
@@ -269,7 +276,6 @@
 |  | **CryptoCompare** | Cryptocurrencies Comparison | livre | http 200 | VERIFICADA | [abrir](https://www.cryptocompare.com/api#) |
 |  | **CryptingUp** | Cryptocurrency data | livre | http 403 | BLOQUEADA | [abrir](https://www.cryptingup.com/apidoc/#introduction) |
 |  | **CryptAPI** | Cryptocurrency Payment Processor | livre | http 200 | VERIFICADA | [abrir](https://docs.cryptapi.io/) |
-|  | **Coinlore** | Cryptocurrencies prices, volume and more | livre | http 200 | VERIFICADA | [abrir](https://www.coinlore.com/cryptocurrency-data-api) |
 |  | **CoinCap** | Real time Cryptocurrency prices through a RESTful API | livre | http 206 | VERIFICADA | [abrir](https://docs.coincap.io/) |
 |  | **Block Lottos** | On-chain lottery, draw history, jackpot and advertising endpoints | livre | http 206 | VERIFICADA | [abrir](https://blocklottos.com/openapi.json) |
 |  | **bilbop** | Solana USDC x402 pay-per-call tools for agents: SPL mint info, token brief, text summarize, Piper TTS, brand feedback | livre | – | SEM_CHECK | [abrir](https://api.bilbop.org) |
@@ -286,6 +292,7 @@
 |  | **OptimistFi Perps** | Funding, open interest, prices and leverage caps for perps on 40+ venues, in one schema | livre | http 200 | VERIFICADA | [abrir](https://optimistfi.com/perps/data) |
 |  | **DexPaprika API** | DexPaprika provides access to comprehensive decentralized exchange (DEX) data, including real-time token prices, liquidi… | desconhecida | 25 | SEM_CHECK | [abrir](https://docs.dexpaprika.com/) |
 |  | **Invoice Extraction API** | The Invoice Extraction API is designed to process and extract data from invoices submitted in various formats. It parses… | desconhecida | 25 | SEM_CHECK | [abrir](https://invoiceextract.com.mx/#docs) |
+|  | **SleuthXBT** | Onchain answers in plain English: token safety, wallet funding trails, Hyperliquid positions | chave | – | SEM_CHECK | [abrir](https://sleuthxbt.com/docs) |
 |  | **YieldTerminal Pro** | Quarterly revenue, net income and EPS read from company results filings, each with its SEC link | chave | http 200 | VERIFICADA | [abrir](https://yieldterminalpro.com/developers) |
 |  | **XFINLAB** | Market events, sentiment, technical analysis and macro data for stocks | chave | http 206 | VERIFICADA | [abrir](https://www.xfinlab.com/intelligence-api.html) |
 |  | **tickstream** | CME futures ticks, order book, OPRA options chains with Greeks and dealer gamma (GEX) | chave | http 200 | VERIFICADA | [abrir](https://tick-stream.xyz/docs) |
